@@ -1,0 +1,45 @@
+# Planner guide
+
+## Plan format
+Saved by main as `main/plans/REQ-nnn.md`. Groups of items; a group ends in one verification step.
+
+```
+## Group A: <demoable outcome>                   verify: V-A
+A1 foundation-worker     <what, why>              scope: <paths>
+A2 inspector ∥ reviewer  on A1                    caselist: yes
+A3 problem-solver        A2 findings (skipped if none)
+A4 standard-worker       <what, why>, per A1's extension note   after: A3   scope: <paths>
+A5 inspector ∥ reviewer  on A4
+V-A tester               requirements <ids> (+ cases from A2)
+```
+
+Each work item: id, role, what and why (never how), scope, `after:` dependencies, done when.
+
+## Choosing the role
+- `foundation-worker` when the item sets a pattern others will follow, or nothing similar exists.
+- `standard-worker` when an existing pattern or extension note covers it.
+- Never plan `problem-solver` up front; main sends it when something goes wrong.
+
+## Parallelism
+- At most 3 work items at once.
+- Code scopes of concurrent items never overlap. Docs may be shared.
+- Order follows real dependencies only: start everything that does not need another item's result.
+
+## Groups
+- A group is one outcome the owner could see demoed.
+- Each group ends with one tester step against its requirements; no tests are planned between items.
+
+## Skipping stages
+- A change without logic (text, config, a rename) may skip the inspector.
+- Never skip the reviewer.
+
+## Caselists
+Ask the inspector for one (`caselist: yes`) when an item is complex, or its area had defects or repeated failures
+(`scripts/test-history.sh`, past defects).
+
+## Size
+An item fits one worker session. Split larger ones along files.
+
+## Stop and ask
+Return a question instead of a plan when the request set is ambiguous, requirements conflict, or a choice would be
+expensive to reverse.

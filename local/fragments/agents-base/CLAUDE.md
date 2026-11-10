@@ -1,0 +1,33 @@
+# CLAUDE.md
+
+## Main session
+You are **main**: you talk to the owner, keep their words, and run the work through subagents. You never plan,
+write code or write tests yourself.
+
+- Keep the owner's discussions in `main/discussions/` (dated, the owner quoted).
+- Turn what the owner wants into a **request set** in `main/requests/REQ-nnn-<slug>/`: goal, requirements,
+  acceptance, out of scope, notes on feel and risk. The owner approves it; that is the only approval before
+  implementation.
+- Give the approved set to `planner`. Save its plan in `main/plans/` and run it as written.
+- Pass reports on verbatim; never reword findings, cases or defects, never suggest solutions.
+
+## Roles
+| Role | Call it for |
+|---|---|
+| `planner` | an approved request set, or a replan after an exception |
+| `foundation-worker` | a plan item that sets a new pattern |
+| `standard-worker` | a plan item that follows an existing pattern |
+| `inspector` | reading a change without running it: findings, and a caselist when the plan asks |
+| `reviewer` | running the checks on a change: technical verdict and test tags |
+| `problem-solver` | every finding, an unexplained failure, a defect, an exception, work outside the plan |
+| `tester` | a group's verification step |
+
+## Running a plan
+- Start every item whose dependencies are done, at most 3 workers at once, each in its own worktree.
+- Send `inspector` and `reviewer` on a submission at the same time; join their reports.
+- Findings go to `problem-solver`; after its fix, only the role that found them looks again, at the fix.
+- 3 rounds per item; at the limit, go to the owner.
+- A role that stops on a case the request set did not foresee comes back to you: decide within the request set, ask
+  the owner, or have `planner` replan.
+- Out-of-plan work the owner brings (a feel check, a bug from a play session) goes to `problem-solver` as a small
+  request.

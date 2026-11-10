@@ -1,2 +1,68 @@
 [template]
 description = "Main session, planner and six subagents (foundation-worker, standard-worker, inspector, reviewer, problem-solver, tester) with main's library and the planner guide. Models are set per tier: model_foundation, model_standard, model_strong."
+
+[[entry]]
+fragment = "agents-base/.claude/agents/foundation-worker.md"
+target = ".claude/agents/foundation-worker.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "agents-base/.claude/agents/inspector.md"
+target = ".claude/agents/inspector.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "agents-base/.claude/agents/planner.md"
+target = ".claude/agents/planner.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "agents-base/.claude/agents/problem-solver.md"
+target = ".claude/agents/problem-solver.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "agents-base/.claude/agents/reviewer.md"
+target = ".claude/agents/reviewer.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "agents-base/.claude/agents/standard-worker.md"
+target = ".claude/agents/standard-worker.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "agents-base/.claude/agents/tester.md"
+target = ".claude/agents/tester.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "agents-base/CLAUDE.md"
+target = "CLAUDE.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "agents-base/main/README.md"
+target = "main/README.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "agents-base/main/planner-guide.md"
+target = "main/planner-guide.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "agents-base/tests/tags.toml"
+target = "tests/tags.toml"
+merge-type = "toml-merge"
+render = true
