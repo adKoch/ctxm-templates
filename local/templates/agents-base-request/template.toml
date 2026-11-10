@@ -1,2 +1,32 @@
 [template]
 description = "REQ-001: the request set for agents-base, with main's discussion notes. Draft, for reading."
+
+[[entry]]
+fragment = "agents-base-request/main/discussions/2026-11-10-agent-templates.md"
+target = "main/discussions/2026-11-10-agent-templates.md"
+merge-type = "markdown-merge"
+
+[[entry]]
+fragment = "agents-base-request/main/requests/REQ-001-agents-base/flow.md"
+target = "main/requests/REQ-001-agents-base/flow.md"
+merge-type = "markdown-merge"
+
+[[entry]]
+fragment = "agents-base-request/main/requests/REQ-001-agents-base/request.md"
+target = "main/requests/REQ-001-agents-base/request.md"
+merge-type = "markdown-merge"
+
+[[entry]]
+fragment = "agents-base-request/main/requests/REQ-001-agents-base/roles.md"
+target = "main/requests/REQ-001-agents-base/roles.md"
+merge-type = "markdown-merge"
+
+[[entry]]
+fragment = "agents-base-request/main/requests/REQ-001-agents-base/template.md"
+target = "main/requests/REQ-001-agents-base/template.md"
+merge-type = "markdown-merge"
+
+[[entry]]
+fragment = "agents-base-request/main/requests/REQ-001-agents-base/testing.md"
+target = "main/requests/REQ-001-agents-base/testing.md"
+merge-type = "markdown-merge"
