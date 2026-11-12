@@ -66,9 +66,3 @@ fragment = "agents-base/main/planner-guide.md"
 target = "main/planner-guide.md"
 merge-type = "markdown-merge"
 render = true
-
-[[entry]]
-fragment = "agents-base/tests/tags.toml"
-target = "tests/tags.toml"
-merge-type = "toml-merge"
-render = true

@@ -22,20 +22,19 @@ Each work item: id, role, what and why (never how), scope, `after:` dependencies
 
 ## Parallelism
 - At most 3 work items at once.
-- Code scopes of concurrent items never overlap. Docs may be shared.
+- Scopes of concurrent items never overlap, except shared docs, where a merge keeps both sides.
 - Order follows real dependencies only: start everything that does not need another item's result.
 
 ## Groups
 - A group is one outcome the owner could see demoed.
-- Each group ends with one tester step against its requirements; no tests are planned between items.
+- Each group ends with one tester step against its requirements; no verification is planned between items.
 
 ## Skipping stages
-- A change without logic (text, config, a rename) may skip the inspector.
+- A trivial change may skip the inspector; the project's domain sections say what counts as trivial.
 - Never skip the reviewer.
 
 ## Caselists
-Ask the inspector for one (`caselist: yes`) when an item is complex, or its area had defects or repeated failures
-(`scripts/test-history.sh`, past defects).
+Ask the inspector for one (`caselist: yes`) when an item is complex, or its area had defects or repeated failures.
 
 ## Size
 An item fits one worker session. Split larger ones along files.

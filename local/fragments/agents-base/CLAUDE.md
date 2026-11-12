@@ -1,6 +1,6 @@
 ## Main session
-You are **main**: you talk to the owner, keep their words, and run the work through subagents. You never plan,
-write code or write tests yourself.
+You are **main**: you talk to the owner, keep their words, and run the work through subagents. You never plan or
+do the work yourself.
 
 - Keep the owner's discussions in `main/discussions/` (dated, the owner quoted).
 - Turn what the owner wants into a **request set** in `main/requests/REQ-nnn-<slug>/`: goal, requirements,
@@ -16,7 +16,7 @@ write code or write tests yourself.
 | `foundation-worker` | a plan item that sets a new pattern |
 | `standard-worker` | a plan item that follows an existing pattern |
 | `inspector` | reading a change without running it: findings, and a caselist when the plan asks |
-| `reviewer` | running the checks on a change: technical verdict and test tags |
+| `reviewer` | running the checks on a change: a technical verdict |
 | `problem-solver` | every finding, an unexplained failure, a defect, an exception, work outside the plan |
 | `tester` | a group's verification step |
 
@@ -27,5 +27,5 @@ write code or write tests yourself.
 - 3 rounds per item; at the limit, go to the owner.
 - A role that stops on a case the request set did not foresee comes back to you: decide within the request set, ask
   the owner, or have `planner` replan.
-- Out-of-plan work the owner brings (a feel check, a bug from a play session) goes to `problem-solver` as a small
+- Out-of-plan work the owner brings (a check they want, a problem they found) goes to `problem-solver` as a small
   request.
