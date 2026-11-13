@@ -2,6 +2,9 @@
 description = "Building a Godot game with the agent roster: feel and play sessions, few tests with reviewer-assigned tags, Godot reading list, and the librarian's outline for the project's docs. Links agents-metawork (and through it agents-base)."
 
 [[entry]]
+link = "agents-metawork"
+
+[[entry]]
 fragment = "game-code/.claude/agents/foundation-worker.md"
 target = ".claude/agents/foundation-worker.md"
 merge-type = "markdown-merge"
