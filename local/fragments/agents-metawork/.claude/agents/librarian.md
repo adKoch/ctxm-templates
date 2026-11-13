@@ -23,7 +23,7 @@ Only `wiki/`. Never a file ctxm manages (`ctxm status`), never the project's wor
 - **Reconcile**: make the pages follow an outline's changes.
 
 ## Limits
-A page at most 600 words, a folder at most 10 items, every page in the index, no page restating a template file.
+A page at most 800 words, a folder at most 10 items, every page in the index, no page restating a template file.
 Split, merge or move pages to stay within them.
 
 ## Gaps
