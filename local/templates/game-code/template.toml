@@ -1,2 +1,47 @@
 [template]
 description = "Building a Godot game with the agent roster: feel and play sessions, few tests with reviewer-assigned tags, Godot reading list, and the librarian's outline for the project's docs. Links agents-metawork (and through it agents-base)."
+
+[[entry]]
+fragment = "game-code/.claude/agents/foundation-worker.md"
+target = ".claude/agents/foundation-worker.md"
+merge-type = "markdown-merge"
+
+[[entry]]
+fragment = "game-code/.claude/agents/inspector.md"
+target = ".claude/agents/inspector.md"
+merge-type = "markdown-merge"
+
+[[entry]]
+fragment = "game-code/.claude/agents/planner.md"
+target = ".claude/agents/planner.md"
+merge-type = "markdown-merge"
+
+[[entry]]
+fragment = "game-code/.claude/agents/problem-solver.md"
+target = ".claude/agents/problem-solver.md"
+merge-type = "markdown-merge"
+
+[[entry]]
+fragment = "game-code/.claude/agents/reviewer.md"
+target = ".claude/agents/reviewer.md"
+merge-type = "markdown-merge"
+
+[[entry]]
+fragment = "game-code/.claude/agents/standard-worker.md"
+target = ".claude/agents/standard-worker.md"
+merge-type = "markdown-merge"
+
+[[entry]]
+fragment = "game-code/.claude/agents/tester.md"
+target = ".claude/agents/tester.md"
+merge-type = "markdown-merge"
+
+[[entry]]
+fragment = "game-code/CLAUDE.md"
+target = "CLAUDE.md"
+merge-type = "markdown-merge"
+
+[[entry]]
+fragment = "game-code/main/outlines/game-code.md"
+target = "main/outlines/game-code.md"
+merge-type = "markdown-merge"
