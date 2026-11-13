@@ -45,6 +45,6 @@ target = "CLAUDE.md"
 merge-type = "markdown-merge"
 
 [[entry]]
-fragment = "game-code/main/outlines/game-code.md"
-target = "main/outlines/game-code.md"
+fragment = "game-code/ctxm/outlines/game-code.md"
+target = "ctxm/outlines/game-code.md"
 merge-type = "markdown-merge"

@@ -60,3 +60,9 @@ fragment = "agents-metawork/CLAUDE.md"
 target = "CLAUDE.md"
 merge-type = "markdown-merge"
 render = true
+
+[[entry]]
+fragment = "agents-metawork/ctxm/README.md"
+target = "ctxm/README.md"
+merge-type = "markdown-merge"
+render = true

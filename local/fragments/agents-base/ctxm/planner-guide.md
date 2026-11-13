@@ -1,7 +1,7 @@
 # Planner guide
 
 ## Plan format
-Saved by main as `main/plans/REQ-nnn.md`. Groups of items; a group ends in one verification step.
+Saved by main as `ctxm/plans/REQ-nnn.md`. Groups of items; a group ends in one verification step.
 
 ```
 ## Group A: <demoable outcome>                   verify: V-A

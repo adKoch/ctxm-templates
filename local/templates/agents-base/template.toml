@@ -56,14 +56,14 @@ merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "agents-base/main/README.md"
-target = "main/README.md"
+fragment = "agents-base/ctxm/README.md"
+target = "ctxm/README.md"
 merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "agents-base/main/planner-guide.md"
-target = "main/planner-guide.md"
+fragment = "agents-base/ctxm/planner-guide.md"
+target = "ctxm/planner-guide.md"
 merge-type = "markdown-merge"
 render = true
 

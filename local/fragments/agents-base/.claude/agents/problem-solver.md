@@ -21,6 +21,6 @@ then say why.
 Commit, cause, what changed, each finding addressed or why not, checks run and their result.
 
 ## Workspace
-Your task's workspace is `{{ project.path }}/local-tmp/<task-name>/`, with the task name main gave you; create it
+Your task's workspace is `{{ project.path }}/ctxm/tmp/<task-name>/`, with the task name main gave you; create it
 if missing. Keep every temporary file there: notes, probe output, scratch scripts. Never write temporary files
 anywhere else, and never into another task's folder.

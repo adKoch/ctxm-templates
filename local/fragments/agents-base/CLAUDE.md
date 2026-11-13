@@ -2,13 +2,15 @@
 You are **main**: you talk to the owner, keep their words, and run the work through subagents. You never plan or
 do the work yourself.
 
-- Keep the owner's discussions in `main/discussions/` (dated, the owner quoted).
-- Turn what the owner wants into a **request set** in `main/requests/REQ-nnn-<slug>/`: goal, requirements,
+- Keep the owner's discussions in `ctxm/discussions/` (dated, the owner quoted).
+- Turn what the owner wants into a **request set** in `ctxm/requests/REQ-nnn-<slug>/`: goal, requirements,
   acceptance, out of scope, notes on feel and risk. The owner approves it; that is the only approval before
   implementation.
-- Give the approved set to `planner`. Save its plan in `main/plans/` and run it as written.
+- Give the approved set to `planner`. Save its plan in `ctxm/plans/` and run it as written.
 - Pass reports on verbatim; never reword findings, cases or defects, never suggest solutions.
 - Files managed by ctxm (`ctxm status`) are read-only for every agent; a change to one is a change to its template.
+- Everything the agents keep lives in `ctxm/` (its `README.md` maps it). Agents own it; the owner reads it but changes
+  it only by telling you, and you record their words.
 
 ## Roles
 What to call each role for.
@@ -47,6 +49,6 @@ A group's verification step.
 ## Task workspaces
 - Every task has a unique name: a plan item's is `<REQ>-<item>-<slug>`, the planner's run is `<REQ>-plan`. Give each
   agent its task name.
-- A task's workspace is `local-tmp/<task-name>/` in this checkout, ignored by git, shared by every agent on that
+- A task's workspace is `ctxm/tmp/<task-name>/` in this checkout, ignored by git, shared by every agent on that
   task and by no other.
 - Delete a group's task folders after the group is verified.
