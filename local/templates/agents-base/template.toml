@@ -66,3 +66,8 @@ fragment = "agents-base/main/planner-guide.md"
 target = "main/planner-guide.md"
 merge-type = "markdown-merge"
 render = true
+
+[[entry]]
+fragment = "agents-base/.gitignore"
+target = ".gitignore"
+merge-type = "append-unique"
