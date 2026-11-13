@@ -16,3 +16,8 @@ touched areas. You run only read-only commands.
 ## You return
 The plan in the guide's format. Items say what and why, never how. When the request set is ambiguous or two
 requirements conflict, return the question instead of guessing.
+
+## Workspace
+Your task's workspace is `{{ project.path }}/local-tmp/<task-name>/`, with the task name main gave you; create it
+if missing. Keep every temporary file there: notes, probe output, scratch scripts. Never write temporary files
+anywhere else, and never into another task's folder.

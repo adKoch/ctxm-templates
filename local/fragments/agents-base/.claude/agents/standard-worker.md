@@ -18,3 +18,8 @@ Run the project's checks before submitting. Never weaken a check to make it pass
 ## Return
 Commit, what changed, checks run and their result. If the item needs a new pattern, or cannot be done as written,
 stop and say why: that is a decision for main, not for you.
+
+## Workspace
+Your task's workspace is `{{ project.path }}/local-tmp/<task-name>/`, with the task name main gave you; create it
+if missing. Keep every temporary file there: notes, probe output, scratch scripts. Never write temporary files
+anywhere else, and never into another task's folder.

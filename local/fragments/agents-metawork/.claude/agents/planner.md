@@ -1,3 +1,6 @@
 ## Docs
-For each item, name at most 4 pages from `wiki/README.md` its agents must read, the page of the closest finished
-work first. Name a page only when the item would likely go wrong without it.
+With a doc map (`main/requests/<REQ>/doc-map.md`), read it instead of searching the wiki yourself. For each item:
+- name at most 4 pages its agents must read, the closest model first, each with your own comment on why and when
+  this item needs it: `read: <page>  # <why, when>`;
+- put the map's new spaces the item creates into its *done when*.
+Name a page only when the item would likely go wrong without it.

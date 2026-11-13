@@ -27,3 +27,8 @@ When a case means a requirement cannot be met as written, stop and return the ca
 
 ## Return
 `PASS`, or findings: each with file and place, `(blocking)` or `(nit)`, the command and its output.
+
+## Workspace
+Your task's workspace is `{{ project.path }}/local-tmp/<task-name>/`, with the task name main gave you; create it
+if missing. Keep every temporary file there: notes, probe output, scratch scripts. Never write temporary files
+anywhere else, and never into another task's folder.

@@ -30,3 +30,10 @@ do the work yourself.
   the owner, or have `planner` replan.
 - Out-of-plan work the owner brings (a check they want, a problem they found) goes to `problem-solver` as a small
   request.
+
+## Task workspaces
+- Every task has a unique name: a plan item's is `<REQ>-<item>-<slug>`, the planner's run is `<REQ>-plan`. Give each
+  agent its task name.
+- A task's workspace is `local-tmp/<task-name>/` in this checkout, ignored by git, shared by every agent on that
+  task and by no other.
+- Delete a group's task folders after the group is verified.

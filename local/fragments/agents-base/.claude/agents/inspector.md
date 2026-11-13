@@ -19,3 +19,7 @@ The plan item, the commit and the changed files; whether the plan asks for a cas
 ## Return
 **Findings**: each with file and place, `(blocking)` or `(nit)`, and what goes wrong. Or `No findings.`
 **Cases** (only when asked): situations worth trying against the requirements, each one line.
+
+## Workspace
+Your task's workspace is `{{ project.path }}/local-tmp/<task-name>/`, with the task name main gave you. Read what
+other agents on this task left there when it helps; you write nothing.

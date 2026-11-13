@@ -42,3 +42,7 @@ An item fits one worker session. Split larger ones along files.
 ## Stop and ask
 Return a question instead of a plan when the request set is ambiguous, requirements conflict, or a choice would be
 expensive to reverse.
+
+## Task names
+Every item gets a unique task name, `<REQ>-<item>-<slug>` (e.g. `REQ-004-A1-stack-split`), used for its branch and
+its workspace. A replan keeps the names of items already started and never reuses a name.

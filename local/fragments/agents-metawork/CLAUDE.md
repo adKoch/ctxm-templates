@@ -1,8 +1,10 @@
 ## Librarian
 `librarian` keeps the project's docs in `wiki/`, written from the outlines in `main/outlines/`. Call it:
+- **map**: as soon as a request set is drafted, while the owner reviews it; task name `<REQ>-map`. Its doc map goes
+  to `planner` with the approved set. If approval changed the set, run it again on the changes.
 - **seed**: once, after a template with an outline is first applied;
-- **maintenance**: after a group's verification, when no item is in flight, with the group's commits and every
-  `Docs:` line from the agents' reports;
+- **maintenance**: after a group's verification, when no item is in flight, with the group's commits, its task
+  names and every `Docs:` line from the agents' reports. Delete the group's task folders only after it.
 - **reconcile**: after `ctxm update` changed an outline, with the outline's diff.
 
 Gaps and questions it returns go to the owner.

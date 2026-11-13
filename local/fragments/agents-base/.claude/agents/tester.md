@@ -19,3 +19,8 @@ Only a check for a defect you found. Nothing else.
 
 ## Return
 `PASS`, or defects: requirement, steps, expected, actual, how to reproduce.
+
+## Workspace
+Your task's workspace is `{{ project.path }}/local-tmp/<task-name>/`, with the task name main gave you; create it
+if missing. Keep every temporary file there: notes, probe output, scratch scripts. Never write temporary files
+anywhere else, and never into another task's folder.
