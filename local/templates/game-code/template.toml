@@ -1,5 +1,5 @@
 [template]
-description = "Building a Godot game with the agent roster: feel and play sessions, few tests with reviewer-assigned tags, Godot reading list, and the librarian's outline for the project's docs. Links agents-metawork (and through it agents-base)."
+description = "Building a Godot game with the agent roster: levers and feel play sessions, few tests tagged by what they protect, Godot reading list, and the librarian's outline for the project's docs. Links agents-metawork (and through it agents-base)."
 
 [[entry]]
 link = "agents-metawork"
@@ -48,3 +48,9 @@ merge-type = "markdown-merge"
 fragment = "game-code/ctxm/outlines/game-code.md"
 target = "ctxm/outlines/game-code.md"
 merge-type = "markdown-merge"
+
+[[entry]]
+fragment = "game-code/.claude/agents/librarian.md"
+target = ".claude/agents/librarian.md"
+merge-type = "markdown-merge"
+render = true
