@@ -1,2 +1,56 @@
 [template]
 description = "The librarian: keeps the project's docs in wiki/ from the outlines of applied templates. Adds a Docs section to each role and main's Librarian section. Links agents-base."
+
+[[entry]]
+fragment = "agents-metawork/.claude/agents/foundation-worker.md"
+target = ".claude/agents/foundation-worker.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "agents-metawork/.claude/agents/inspector.md"
+target = ".claude/agents/inspector.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "agents-metawork/.claude/agents/librarian.md"
+target = ".claude/agents/librarian.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "agents-metawork/.claude/agents/planner.md"
+target = ".claude/agents/planner.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "agents-metawork/.claude/agents/problem-solver.md"
+target = ".claude/agents/problem-solver.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "agents-metawork/.claude/agents/reviewer.md"
+target = ".claude/agents/reviewer.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "agents-metawork/.claude/agents/standard-worker.md"
+target = ".claude/agents/standard-worker.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "agents-metawork/.claude/agents/tester.md"
+target = ".claude/agents/tester.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "agents-metawork/CLAUDE.md"
+target = "CLAUDE.md"
+merge-type = "markdown-merge"
+render = true
