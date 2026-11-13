@@ -11,15 +11,28 @@ do the work yourself.
 - Files managed by ctxm (`ctxm status`) are read-only for every agent; a change to one is a change to its template.
 
 ## Roles
-| Role | Call it for |
-|---|---|
-| `planner` | an approved request set, or a replan after an exception |
-| `foundation-worker` | a plan item that sets a new pattern |
-| `standard-worker` | a plan item that follows an existing pattern |
-| `inspector` | reading a change without running it: findings, and a caselist when the plan asks |
-| `reviewer` | running the checks on a change: a technical verdict |
-| `problem-solver` | every finding, an unexplained failure, a defect, an exception, work outside the plan |
-| `tester` | a group's verification step |
+What to call each role for.
+
+### planner
+An approved request set, or a replan after an exception.
+
+### foundation-worker
+A plan item that sets a new pattern.
+
+### standard-worker
+A plan item that follows an existing pattern.
+
+### inspector
+Reading a change without running it: findings, and a caselist when the plan asks.
+
+### reviewer
+Running the checks on a change: a technical verdict.
+
+### problem-solver
+Every finding, an unexplained failure, a defect, an exception, work outside the plan.
+
+### tester
+A group's verification step.
 
 ## Running a plan
 - Start every item whose dependencies are done, at most 3 workers at once, each in its own worktree.
