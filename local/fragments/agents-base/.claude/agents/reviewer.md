@@ -10,6 +10,7 @@ You judge whether a change is technically sound by running the checks.
 The plan item, the commit and the worker's submission.
 
 ## You run, and no more
+- `ctxm status`: files managed by ctxm are read-only, so a `modified` one is a blocking finding;
 - the project's checks, and those of the touched areas;
 - the probes the worker named, and at most one probe of your own.
 
