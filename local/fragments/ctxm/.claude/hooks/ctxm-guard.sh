@@ -8,8 +8,8 @@ project="${CLAUDE_PROJECT_DIR:-$PWD}"
 state_file="$project/ctxm/tmp/.ctxm-guard"
 
 managed_states() {
-  command -v ctxm >/dev/null 2>&1 || return 3
   [ -d "$project/.ctxm" ] || return 3
+  command -v ctxm >/dev/null 2>&1 || { echo "ctxm is not on PATH, so managed files cannot be checked"; return 4; }
   ctxm -C "$project" status --porcelain 2>&1
 }
 
@@ -47,7 +47,9 @@ report_changes() {
   local status rc findings
   status="$(managed_states)"; rc=$?
   [ "$rc" -eq 3 ] && exit 0
-  if [ "$rc" -ne 0 ]; then
+  if [ "$rc" -eq 4 ]; then
+    findings="$status"
+  elif [ "$rc" -ne 0 ]; then
     findings="ctxm status failed (exit $rc): $status"
   else
     findings="$(printf '%s\n' "$status" | awk -F '\t' '$1 == "file" && ($3 == "modified" || $3 == "missing" || $3 == "unreadable") { print "  " $3 ": " $2 " (" $4 ")" }')"
