@@ -1,2 +1,14 @@
 [template]
-description = "Placeholder. A Nix flake as the only toolchain: nix develop, pinned inputs, every step runnable from the host or the dev shell."
+description = "A Nix flake as the only toolchain: pinned inputs, every step a script that enters the dev shell, time budgets, artifacts built by nix build. Rules and an outline only; links nothing."
+
+[[entry]]
+fragment = "nix/.claude/rules/nix.md"
+target = ".claude/rules/nix.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "nix/ctxm/outlines/nix.md"
+target = "ctxm/outlines/nix.md"
+merge-type = "markdown-merge"
+render = true

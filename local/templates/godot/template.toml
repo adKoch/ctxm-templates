@@ -1,5 +1,53 @@
 [template]
-description = "Placeholder. Godot games on top of coding: engine rules, scenes, logic apart from the view, headless runs. Links coding."
+description = "Godot 4 with GDScript and GUT on top of coding: a rules core free of the scene tree, fixed steps and seeds, typed GDScript, gdtoolkit limits, headless GUT runs, worktree imports. Links coding."
 
 [[entry]]
 link = "coding"
+
+[[entry]]
+fragment = "godot/.claude/agents/foundation-worker.md"
+target = ".claude/agents/foundation-worker.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "godot/.claude/agents/inspector.md"
+target = ".claude/agents/inspector.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "godot/.claude/agents/planner.md"
+target = ".claude/agents/planner.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "godot/.claude/agents/problem-solver.md"
+target = ".claude/agents/problem-solver.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "godot/.claude/agents/reviewer.md"
+target = ".claude/agents/reviewer.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "godot/.claude/agents/standard-worker.md"
+target = ".claude/agents/standard-worker.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "godot/.claude/rules/godot.md"
+target = ".claude/rules/godot.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "godot/ctxm/outlines/godot.md"
+target = "ctxm/outlines/godot.md"
+merge-type = "markdown-merge"
+render = true

@@ -1,2 +1,65 @@
 [template]
-description = "Placeholder. How code is written, for any language: one purpose per function at one level with no secondary effects, readable and testable code, tests tagged by what they protect, a script- and task-centred workflow."
+description = "How code is written, any language: one purpose per function with no secondary effects, effects at the edges, readable names, a script-centred workflow, and few tests tagged by what they protect (behaviour, def, rule) behind a four-question gate. Links agents-metawork."
+
+[[entry]]
+link = "agents-metawork"
+
+[[entry]]
+fragment = "coding/.claude/agents/foundation-worker.md"
+target = ".claude/agents/foundation-worker.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "coding/.claude/agents/inspector.md"
+target = ".claude/agents/inspector.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "coding/.claude/agents/librarian.md"
+target = ".claude/agents/librarian.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "coding/.claude/agents/planner.md"
+target = ".claude/agents/planner.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "coding/.claude/agents/problem-solver.md"
+target = ".claude/agents/problem-solver.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "coding/.claude/agents/reviewer.md"
+target = ".claude/agents/reviewer.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "coding/.claude/agents/standard-worker.md"
+target = ".claude/agents/standard-worker.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "coding/CLAUDE.md"
+target = "CLAUDE.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "coding/.claude/rules/clean-code.md"
+target = ".claude/rules/clean-code.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "coding/ctxm/outlines/coding.md"
+target = "ctxm/outlines/coding.md"
+merge-type = "markdown-merge"
+render = true

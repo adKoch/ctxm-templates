@@ -1,5 +1,47 @@
 [template]
-description = "Placeholder. Command-line tools on top of coding: exit codes, stable machine-readable output, dry run before writing, asking first. Links coding."
+description = "Command-line tools on top of coding: exit-code table, stdout and stderr, machine-readable records, escaping, plans with dry run and confirmation, all-or-nothing writes, sandboxed binary tests. Links coding."
 
 [[entry]]
 link = "coding"
+
+[[entry]]
+fragment = "cli/.claude/agents/foundation-worker.md"
+target = ".claude/agents/foundation-worker.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "cli/.claude/agents/inspector.md"
+target = ".claude/agents/inspector.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "cli/.claude/agents/planner.md"
+target = ".claude/agents/planner.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "cli/.claude/agents/reviewer.md"
+target = ".claude/agents/reviewer.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "cli/.claude/agents/standard-worker.md"
+target = ".claude/agents/standard-worker.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "cli/.claude/rules/cli.md"
+target = ".claude/rules/cli.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "cli/ctxm/outlines/cli.md"
+target = "ctxm/outlines/cli.md"
+merge-type = "markdown-merge"
+render = true

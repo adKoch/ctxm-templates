@@ -1,5 +1,59 @@
 [template]
-description = "Placeholder. Network-facing code on top of coding: validation at trust boundaries, secrets, auth, security review and verification. Links coding."
+description = "Network-facing code on top of coding: trust boundaries, input validation, loopback servers with tokens and origin checks, secrets, path resolution, code-running files, dependencies, and abuse-case verification. Links coding."
 
 [[entry]]
 link = "coding"
+
+[[entry]]
+fragment = "network-security/.claude/agents/foundation-worker.md"
+target = ".claude/agents/foundation-worker.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "network-security/.claude/agents/inspector.md"
+target = ".claude/agents/inspector.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "network-security/.claude/agents/planner.md"
+target = ".claude/agents/planner.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "network-security/.claude/agents/problem-solver.md"
+target = ".claude/agents/problem-solver.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "network-security/.claude/agents/reviewer.md"
+target = ".claude/agents/reviewer.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "network-security/.claude/agents/standard-worker.md"
+target = ".claude/agents/standard-worker.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "network-security/CLAUDE.md"
+target = "CLAUDE.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "network-security/.claude/rules/network-security.md"
+target = ".claude/rules/network-security.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "network-security/ctxm/outlines/network-security.md"
+target = "ctxm/outlines/network-security.md"
+merge-type = "markdown-merge"
+render = true

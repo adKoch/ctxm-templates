@@ -1,5 +1,53 @@
 [template]
-description = "Placeholder. Systems of several components on top of coding: boundaries, dependency direction, contracts between components and their tests. Links coding."
+description = "Systems of several components on top of coding: hexagonal core with ports, inward dependencies, contracts as checked documents, shared vocabulary, versioned contract changes, tests on each side. Links coding."
 
 [[entry]]
 link = "coding"
+
+[[entry]]
+fragment = "multi-component/.claude/agents/foundation-worker.md"
+target = ".claude/agents/foundation-worker.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "multi-component/.claude/agents/inspector.md"
+target = ".claude/agents/inspector.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "multi-component/.claude/agents/planner.md"
+target = ".claude/agents/planner.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "multi-component/.claude/agents/problem-solver.md"
+target = ".claude/agents/problem-solver.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "multi-component/.claude/agents/reviewer.md"
+target = ".claude/agents/reviewer.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "multi-component/.claude/agents/standard-worker.md"
+target = ".claude/agents/standard-worker.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "multi-component/.claude/rules/multi-component.md"
+target = ".claude/rules/multi-component.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "multi-component/ctxm/outlines/multi-component.md"
+target = "ctxm/outlines/multi-component.md"
+merge-type = "markdown-merge"
+render = true

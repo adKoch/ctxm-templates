@@ -1,56 +1,62 @@
 [template]
-description = "Building a Godot game with the agent roster and releases: levers and feel play sessions, few tests tagged by what they protect, Godot reading list, and the librarian's outline for the project's docs. Links release-planning."
+description = "Game design for a Godot game with releases: interaction levers as the game's behaviours, feel requirements and play sessions, replays and probes, art handover. Links release-planning and godot."
 
 [[entry]]
 link = "release-planning"
 
 [[entry]]
+link = "godot"
+
+[[entry]]
 fragment = "game-code/.claude/agents/foundation-worker.md"
 target = ".claude/agents/foundation-worker.md"
 merge-type = "markdown-merge"
+render = true
 
 [[entry]]
-fragment = "game-code/.claude/agents/inspector.md"
-target = ".claude/agents/inspector.md"
+fragment = "game-code/.claude/agents/librarian.md"
+target = ".claude/agents/librarian.md"
 merge-type = "markdown-merge"
+render = true
 
 [[entry]]
 fragment = "game-code/.claude/agents/planner.md"
 target = ".claude/agents/planner.md"
 merge-type = "markdown-merge"
+render = true
 
 [[entry]]
 fragment = "game-code/.claude/agents/problem-solver.md"
 target = ".claude/agents/problem-solver.md"
 merge-type = "markdown-merge"
-
-[[entry]]
-fragment = "game-code/.claude/agents/reviewer.md"
-target = ".claude/agents/reviewer.md"
-merge-type = "markdown-merge"
-
-[[entry]]
-fragment = "game-code/.claude/agents/standard-worker.md"
-target = ".claude/agents/standard-worker.md"
-merge-type = "markdown-merge"
+render = true
 
 [[entry]]
 fragment = "game-code/.claude/agents/release-tester.md"
 target = ".claude/agents/release-tester.md"
 merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "game-code/.claude/agents/reviewer.md"
+target = ".claude/agents/reviewer.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "game-code/.claude/agents/standard-worker.md"
+target = ".claude/agents/standard-worker.md"
+merge-type = "markdown-merge"
+render = true
 
 [[entry]]
 fragment = "game-code/CLAUDE.md"
 target = "CLAUDE.md"
 merge-type = "markdown-merge"
+render = true
 
 [[entry]]
 fragment = "game-code/ctxm/outlines/game-code.md"
 target = "ctxm/outlines/game-code.md"
-merge-type = "markdown-merge"
-
-[[entry]]
-fragment = "game-code/.claude/agents/librarian.md"
-target = ".claude/agents/librarian.md"
 merge-type = "markdown-merge"
 render = true
