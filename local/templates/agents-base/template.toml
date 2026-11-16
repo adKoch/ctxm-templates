@@ -1,5 +1,5 @@
 [template]
-description = "Main session, planner and six subagents (foundation-worker, standard-worker, inspector, reviewer, problem-solver, tester) with main's library and the planner guide. Models are set per tier: model_foundation, model_standard, model_strong."
+description = "Main session, planner and five subagents (foundation-worker, standard-worker, inspector, reviewer, problem-solver), one plan per request set, task workspaces and the planner guide under ctxm/. Models are set per tier: model_foundation, model_standard, model_strong."
 
 [variables]
 model_foundation = "claude-fable-5-2"
