@@ -1,5 +1,5 @@
 ---
-name: tester
+name: release-tester
 description: Verifies a release by trying it - each milestone after its items are merged, and the whole release scope before the RC. Use for milestone tests and the final test.
 model: {{ model_standard }}
 tools: Read, Grep, Glob, Edit, Write, Bash

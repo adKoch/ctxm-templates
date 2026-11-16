@@ -4,7 +4,7 @@
 Must cover: one command each for the minimal check, tests by tag, tagging a test, listing dormant tests by age, a
 replay, a probe, a screenshot, running the game, the failure history; what each takes and how long it may run.
 Assumed: every command runs headless and within 5 minutes.
-Read by: all workers, reviewer, tester, problem-solver
+Read by: all workers, reviewer, release-tester, problem-solver
 
 ## Domains and levers
 Must cover: the domains (one per code folder of the game's model) and the wiki and test folders that mirror them;
@@ -19,7 +19,7 @@ Must cover: the layers and their folders (`<layer>/<domain>/`) and when each run
 becomes tagged; re-tagging after a lever or rule is retired; the cleanup of tests untagged through two releases.
 Assumed: only the reviewer writes tags; untagged tests do not run; a check group over its time budget splits by
 domain.
-Read by: workers, reviewer, tester, problem-solver
+Read by: workers, reviewer, release-tester, problem-solver
 
 ## Failure history
 Must cover: what a run logs, how to query it, the classes `new`, `caught`, `edited`, `flaky`, `regression on main`.
@@ -30,7 +30,7 @@ Read by: reviewer, problem-solver, planner
 Must cover: how a scenario is recorded (seed, input), replayed and checked (state digest); how a probe is described
 and run; when a probe becomes a committed replay (only when it found a defect).
 Assumed: game logic runs headless and deterministically from a seed.
-Read by: tester, problem-solver, reviewer
+Read by: release-tester, problem-solver, reviewer
 
 ## Code rules
 Must cover: the split between logic and view, the project's GDScript conventions, the lint setup, the Godot smells

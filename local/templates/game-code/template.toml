@@ -35,8 +35,8 @@ target = ".claude/agents/standard-worker.md"
 merge-type = "markdown-merge"
 
 [[entry]]
-fragment = "game-code/.claude/agents/tester.md"
-target = ".claude/agents/tester.md"
+fragment = "game-code/.claude/agents/release-tester.md"
+target = ".claude/agents/release-tester.md"
 merge-type = "markdown-merge"
 
 [[entry]]

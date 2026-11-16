@@ -1,14 +1,14 @@
 ## Roles
 
-### tester
+### release-tester
 A milestone test after a milestone's items are merged, and the final test once the release scope is merged.
 
 ## Releases
 - Versions follow SemVer. The owner assigns approved request sets to a release; `planner` keeps one plan per release.
-- **Milestone:** when its items are merged, send `tester` with the milestone's requirements, acceptance, caselists and
-  the commit, never the submissions or findings. Defects go to `problem-solver` as fix items, retested at the next
-  milestone test or the final test.
-- **Final test:** when the release scope is merged, send `tester` with every requirement of the release.
+- **Milestone:** when its items are merged, send `release-tester` with the milestone's requirements, acceptance,
+  caselists and the commit, never the submissions or findings. Defects go to `problem-solver` as fix items, retested
+  at the next milestone test or the final test.
+- **Final test:** when the release scope is merged, send `release-tester` with every requirement of the release.
 - **RC:** after the final test passes and the librarian's maintenance batch has run, tag `v<x.y.z>-rc.<n>` and write
   `ctxm/releases/v<x.y.z>-rc.<n>.md`:
   - what changed, in the owner's terms, before and after;
