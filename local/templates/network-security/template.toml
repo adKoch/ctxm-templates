@@ -1,2 +1,5 @@
 [template]
 description = "Placeholder. Network-facing code on top of coding: validation at trust boundaries, secrets, auth, security review and verification. Links coding."
+
+[[entry]]
+link = "coding"

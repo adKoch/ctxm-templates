@@ -1,2 +1,5 @@
 [template]
 description = "Placeholder. Command-line tools on top of coding: exit codes, stable machine-readable output, dry run before writing, asking first. Links coding."
+
+[[entry]]
+link = "coding"

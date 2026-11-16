@@ -1,2 +1,5 @@
 [template]
 description = "Placeholder. Systems of several components on top of coding: boundaries, dependency direction, contracts between components and their tests. Links coding."
+
+[[entry]]
+link = "coding"

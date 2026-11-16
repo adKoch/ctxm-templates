@@ -1,2 +1,5 @@
 [template]
 description = "Placeholder. Release-based planning: plan groups as milestones, the tester and its verification steps, final testing, RC tags, the acceptance checklist and the release. Links agents-metawork."
+
+[[entry]]
+link = "agents-metawork"
