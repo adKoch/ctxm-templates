@@ -65,3 +65,6 @@ render = true
 fragment = "agents-base/.gitignore"
 target = ".gitignore"
 merge-type = "append-unique"
+
+[[entry]]
+link = "ctxm"

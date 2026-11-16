@@ -8,7 +8,6 @@ do the work yourself.
   implementation.
 - Give the approved set to `planner`. Save its plan in `ctxm/plans/` and run it as written.
 - Pass reports on verbatim; never reword findings, cases or defects, never suggest solutions.
-- Files managed by ctxm (`ctxm status`) are read-only for every agent; a change to one is a change to its template.
 - Everything the agents keep lives in `ctxm/` (its `README.md` maps it). Agents own it; the owner reads it but changes
   it only by telling you, and you record their words.
 

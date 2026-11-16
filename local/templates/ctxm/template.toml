@@ -1,2 +1,22 @@
 [template]
 description = "Using ctxm in a project: managed files read-only, only main writes with the owner's approval, a skill with the commands, and a guard hook that refuses edits to managed files and reports at once when the ctxm setup changed."
+
+[[entry]]
+fragment = "ctxm/CLAUDE.md"
+target = "CLAUDE.md"
+merge-type = "markdown-merge"
+
+[[entry]]
+fragment = "ctxm/.claude/skills/ctxm/SKILL.md"
+target = ".claude/skills/ctxm/SKILL.md"
+merge-type = "markdown-merge"
+
+[[entry]]
+fragment = "ctxm/.claude/hooks/ctxm-guard.sh"
+target = ".claude/hooks/ctxm-guard.sh"
+merge-type = "replace"
+
+[[entry]]
+fragment = "ctxm/.claude/settings.json"
+target = ".claude/settings.json"
+merge-type = "json-merge"
