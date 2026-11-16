@@ -1,0 +1,2 @@
+[template]
+description = "Placeholder. A Nix flake as the only toolchain: nix develop, pinned inputs, every step runnable from the host or the dev shell."
