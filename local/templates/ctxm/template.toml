@@ -1,0 +1,2 @@
+[template]
+description = "Using ctxm in a project: managed files read-only, only main writes with the owner's approval, a skill with the commands, and a guard hook that refuses edits to managed files and reports at once when the ctxm setup changed."
