@@ -16,7 +16,7 @@ Read by: main, planner, librarian, reviewer, workers
 ## Tests and tags
 Must cover: the layers and their folders (`<layer>/<domain>/`) and when each runs; the three tags (`lever:`, `def:`,
 `rule:`) and where they live; the four-question gate; what dormant means; the `catches:` line; how a candidate
-becomes tagged; re-tagging after a lever or rule is retired; the cleanup of tests untagged through two finished plans.
+becomes tagged; re-tagging after a lever or rule is retired; the cleanup of tests untagged through two releases.
 Assumed: only the reviewer writes tags; untagged tests do not run; a check group over its time budget splits by
 domain.
 Read by: workers, reviewer, tester, problem-solver

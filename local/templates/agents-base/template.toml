@@ -44,12 +44,6 @@ merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "agents-base/.claude/agents/tester.md"
-target = ".claude/agents/tester.md"
-merge-type = "markdown-merge"
-render = true
-
-[[entry]]
 fragment = "agents-base/CLAUDE.md"
 target = "CLAUDE.md"
 merge-type = "markdown-merge"

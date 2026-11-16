@@ -1,16 +1,16 @@
 # Planner guide
 
 ## Plan format
-Saved by main as `ctxm/plans/REQ-nnn.md`. Groups of items; a group ends in one verification step.
+Saved by main as `ctxm/plans/REQ-nnn.md`, one plan per request set. Groups of items; a group is done when its items
+are merged.
 
 ```
-## Group A: <demoable outcome>                   verify: V-A
+## Group A: <demoable outcome>
 A1 foundation-worker     <what, why>              scope: <paths>
-A2 inspector ∥ reviewer  on A1                    caselist: yes
+A2 inspector ∥ reviewer  on A1
 A3 problem-solver        A2 findings (skipped if none)
 A4 standard-worker       <what, why>, per A1's extension note   after: A3   scope: <paths>
 A5 inspector ∥ reviewer  on A4
-V-A tester               requirements <ids> (+ cases from A2)
 ```
 
 Each work item: id, role, what and why (never how), scope, `after:` dependencies, done when.
@@ -26,15 +26,11 @@ Each work item: id, role, what and why (never how), scope, `after:` dependencies
 - Order follows real dependencies only: start everything that does not need another item's result.
 
 ## Groups
-- A group is one outcome the owner could see demoed.
-- Each group ends with one tester step against its requirements; no verification is planned between items.
+A group is one outcome the owner could see demoed. Order groups so each one shows something.
 
 ## Skipping stages
 - A trivial change may skip the inspector; the project's domain sections say what counts as trivial.
 - Never skip the reviewer.
-
-## Caselists
-Ask the inspector for one (`caselist: yes`) when an item is complex, or its area had defects or repeated failures.
 
 ## Size
 An item fits one worker session. Split larger ones along files.

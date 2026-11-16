@@ -25,16 +25,13 @@ A plan item that sets a new pattern.
 A plan item that follows an existing pattern.
 
 ### inspector
-Reading a change without running it: findings, and a caselist when the plan asks.
+Reading a change without running it: findings.
 
 ### reviewer
 Running the checks on a change: a technical verdict.
 
 ### problem-solver
 Every finding, an unexplained failure, a defect, an exception, work outside the plan.
-
-### tester
-A group's verification step.
 
 ## Running a plan
 - Start every item whose dependencies are done, at most 3 workers at once, each in its own worktree.
@@ -45,10 +42,11 @@ A group's verification step.
   the owner, or have `planner` replan.
 - Out-of-plan work the owner brings (a check they want, a problem they found) goes to `problem-solver` as a small
   request.
+- When the plan's last item is merged, give the owner a short summary of what changed and how to see it.
 
 ## Task workspaces
 - Every task has a unique name: a plan item's is `<REQ>-<item>-<slug>`, the planner's run is `<REQ>-plan`. Give each
   agent its task name.
 - A task's workspace is `ctxm/tmp/<task-name>/` in this checkout, ignored by git, shared by every agent on that
   task and by no other.
-- Delete a group's task folders after the group is verified.
+- Delete a group's task folders when the group is done.

@@ -1,5 +1,35 @@
 [template]
-description = "Placeholder. Release-based planning: plan groups as milestones, the tester and its verification steps, final testing, RC tags, the acceptance checklist and the release. Links agents-metawork."
+description = "Release-based planning: one plan per release, milestones ending in the tester's milestone test, the final test, RC records with an acceptance checklist, SemVer tags. Links agents-metawork."
 
 [[entry]]
 link = "agents-metawork"
+
+[[entry]]
+fragment = "release-planning/.claude/agents/tester.md"
+target = ".claude/agents/tester.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "release-planning/.claude/agents/inspector.md"
+target = ".claude/agents/inspector.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "release-planning/ctxm/planner-guide.md"
+target = "ctxm/planner-guide.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "release-planning/ctxm/README.md"
+target = "ctxm/README.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "release-planning/CLAUDE.md"
+target = "CLAUDE.md"
+merge-type = "markdown-merge"
+render = true

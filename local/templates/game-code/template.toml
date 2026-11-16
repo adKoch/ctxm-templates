@@ -1,8 +1,8 @@
 [template]
-description = "Building a Godot game with the agent roster: levers and feel play sessions, few tests tagged by what they protect, Godot reading list, and the librarian's outline for the project's docs. Links agents-metawork (and through it agents-base)."
+description = "Building a Godot game with the agent roster and releases: levers and feel play sessions, few tests tagged by what they protect, Godot reading list, and the librarian's outline for the project's docs. Links release-planning."
 
 [[entry]]
-link = "agents-metawork"
+link = "release-planning"
 
 [[entry]]
 fragment = "game-code/.claude/agents/foundation-worker.md"
