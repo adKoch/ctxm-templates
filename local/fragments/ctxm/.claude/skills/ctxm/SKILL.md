@@ -7,6 +7,10 @@ description: How to use ctxm in this project - reading which files it manages an
 ctxm applies templates from a library to this project and keeps their history in `.ctxm/`. The files it wrote are
 **managed**: read-only for agents. `ctxm status` lists them.
 
+## Setup
+ctxm is installed once per user and runs from the host, not from the project's dev shell; the project's flake does not
+pin it. When it is missing from PATH, the guard reports it once.
+
 ## Reading (any role)
 - `ctxm status`: each managed file and its state: `unchanged`, `modified` (changed since ctxm wrote it), `missing`,
   `conflicted` (an update left conflict markers) or `unreadable`. `--porcelain` gives tab-separated lines for scripts:

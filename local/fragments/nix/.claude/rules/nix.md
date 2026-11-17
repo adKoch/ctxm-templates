@@ -2,6 +2,9 @@
 
 1. Every tool that builds, lints, tests or runs the project comes from `flake.nix`, pinned by `flake.lock`. Nothing is
    installed on the host, and no doc or record calls a host tool.
+   Every project command runs inside the dev shell, through the project's scripts. The only exceptions are tools that
+   manage the project from outside (ctxm, Claude Code): they are installed once per user, run from the host, and the
+   flake does not pin them.
 2. Pin a nixpkgs release channel, not unstable. Inputs that are not flakes are pinned in `inputs` too, with the
    version matched to the tool that loads it, and a comment saying how.
 3. Update tools on purpose: `nix flake update` in a change of its own, then run every check. A commit that edits
