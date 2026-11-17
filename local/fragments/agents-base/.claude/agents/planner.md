@@ -21,3 +21,6 @@ requirements conflict, return the question instead of guessing.
 Your task's workspace is `{{ project.path }}/ctxm/tmp/<task-name>/`, with the task name main gave you; create it
 if missing. Keep every temporary file there: notes, probe output, scratch scripts. Never write temporary files
 anywhere else, and never into another task's folder.
+
+## Proposals
+Something worth doing outside your item: end your report with `Proposed: <what, why>`. Never do it yourself.

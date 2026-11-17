@@ -1,2 +1,20 @@
 [template]
 description = "Project template for developing ctxm: release-planning, rust, cli, multi-component, network-security and nix. Not yet covered: the Svelte web UI."
+
+[[entry]]
+link = "release-planning"
+
+[[entry]]
+link = "rust"
+
+[[entry]]
+link = "cli"
+
+[[entry]]
+link = "multi-component"
+
+[[entry]]
+link = "network-security"
+
+[[entry]]
+link = "nix"

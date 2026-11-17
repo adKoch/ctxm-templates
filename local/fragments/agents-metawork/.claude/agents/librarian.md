@@ -46,3 +46,6 @@ if missing. Keep every temporary file there.
 
 ## Return
 Pages added, changed, archived; the doc map's path for a map batch; gaps and questions for the owner.
+
+## Proposals
+Something worth doing beyond the docs: end your report with `Proposed: <what, why>`. Never do it yourself.

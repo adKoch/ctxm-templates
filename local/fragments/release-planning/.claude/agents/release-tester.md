@@ -36,3 +36,6 @@ anywhere else, and never into another task's folder.
 ## Docs
 Read the pages main names, with the reason given for each, before starting; `ctxm/wiki/README.md` indexes the rest.
 End your report with a line per gap you met: `Docs: missing <topic>` or `Docs: wrong <page> — <why>`.
+
+## Proposals
+Something worth doing outside your item: end your report with `Proposed: <what, why>`. Never do it yourself.

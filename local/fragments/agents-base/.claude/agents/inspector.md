@@ -22,3 +22,6 @@ The plan item, the commit and the changed files.
 ## Workspace
 Your task's workspace is `{{ project.path }}/ctxm/tmp/<task-name>/`, with the task name main gave you. Read what
 other agents on this task left there when it helps; you write nothing.
+
+## Proposals
+Something worth doing outside your item: end your report with `Proposed: <what, why>`. Never do it yourself.

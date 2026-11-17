@@ -1,2 +1,8 @@
 [template]
 description = "Project template for a Godot game: game-code (release-planning, godot, coding, the agents) and nix. Not yet covered: Python check tooling, game art."
+
+[[entry]]
+link = "game-code"
+
+[[entry]]
+link = "nix"

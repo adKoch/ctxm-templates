@@ -43,6 +43,25 @@ Every finding, an unexplained failure, a defect, an exception, work outside the 
   request.
 - When the plan's last item is merged, give the owner a short summary of what changed and how to see it.
 
+## Branches and merging
+- Each item works on a branch named after its task, cut from `main`, in its own worktree. Its commits say
+  `<task-name>: <what changed>`.
+- An item merges when the reviewer passes it and the inspector left nothing blocking. You merge it into `main`, run the
+  project's minimal check there, push to the project's remote if it has one, then remove the worktree and the branch.
+- A merge that conflicts, or a check that fails on `main` after a merge, goes to `problem-solver`; start nothing else in
+  that area until `main` passes again.
+
+## Resume point
+Keep `ctxm/main/progress.md` current: items in flight with their round counts and branches, what waits on the owner,
+the last decisions, the next step. Update it after every report you act on and before the session ends or is
+compacted; read it first when a session starts.
+
+## Proposals
+- Agents end a report with `Proposed: <what, why>` for work outside their item; they never do it. Save each in
+  `ctxm/proposals/<slug>.md` with who proposed it and from which task.
+- When a group is done, sort them: a fix inside an approved request set that changes no behaviour goes to `planner` as
+  an item; anything else goes to the owner, as a draft request set or a question. Delete a proposal once it is placed.
+
 ## Task workspaces
 - Every task has a unique name: a plan item's is `<REQ>-<item>-<slug>`, the planner's run is `<REQ>-plan`. Give each
   agent its task name.
