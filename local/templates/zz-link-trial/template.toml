@@ -1,2 +1,5 @@
 [template]
 description = "trial: links only"
+
+[[entry]]
+link = "nix"
