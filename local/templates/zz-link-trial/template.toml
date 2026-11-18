@@ -3,3 +3,6 @@ description = "trial: links only"
 
 [[entry]]
 link = "nix"
+
+[[entry]]
+link = "cli"
