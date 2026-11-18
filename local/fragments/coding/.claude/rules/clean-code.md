@@ -38,7 +38,8 @@ defaults; a language template may tighten them, never loosen them.
 
 ## Tests
 17. Tests are fast, independent, repeatable and self-validating. One concept per test; names are sentences.
-18. A test exists for a break that can be named and could plausibly happen (the project's testing pages).
+18. Most checking is a probe: a scenario run with the project's helper tools and not saved. A test is saved only for a
+    break that can be named and could plausibly happen (the project's testing pages).
 19. Never edit a test, expected value or fixture to make it pass.
 
 ## Workflow

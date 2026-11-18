@@ -8,6 +8,7 @@
   3. no tagged test already catches it;
   4. it fits its layer's time budget.
 - A test that needs a behaviour no request set names: stop and return to main.
+- Rerun the probes the submission lists. A saved test that only repeats one with no named break stays untagged.
 - Tags are the one change you make, through the project's tagging command.
 - Test tampering is blocking unless the item requires it. A broken size limit without its one-line reason is
   blocking.
