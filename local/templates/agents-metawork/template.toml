@@ -1,8 +1,12 @@
 [template]
-description = "The librarian: keeps the project's docs in wiki/ from the outlines of applied templates. Adds a Docs section to each role and main's Librarian section. Links agents-base."
+description = "The librarian: keeps the project's docs in a wiki from the outlines of applied templates. Adds a Docs section to each role and main's Librarian section. The wiki's folder, index and limits are set per project: wiki_path, wiki_index, wiki_page_words, wiki_folder_items. Links agents-base."
 
 [variables]
 model_standard = "claude-sonnet-5-5"
+wiki_path = "ctxm/wiki"
+wiki_index = "ctxm/wiki/README.md"
+wiki_page_words = "800"
+wiki_folder_items = "10"
 
 [[entry]]
 link = "agents-base"

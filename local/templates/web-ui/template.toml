@@ -1,0 +1,47 @@
+[template]
+description = "Browser UIs on top of coding: outside text never rendered as markup, a strict CSP, one API client and a contract stub, tokens in both themes with tested contrast, keyboard and phone width, confirmed writes, component tests in an emulated DOM. Links coding."
+
+[[entry]]
+link = "coding"
+
+[[entry]]
+fragment = "web-ui/.claude/agents/foundation-worker.md"
+target = ".claude/agents/foundation-worker.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "web-ui/.claude/agents/inspector.md"
+target = ".claude/agents/inspector.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "web-ui/.claude/agents/planner.md"
+target = ".claude/agents/planner.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "web-ui/.claude/agents/reviewer.md"
+target = ".claude/agents/reviewer.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "web-ui/.claude/agents/standard-worker.md"
+target = ".claude/agents/standard-worker.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "web-ui/.claude/rules/web-ui.md"
+target = ".claude/rules/web-ui.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "web-ui/ctxm/outlines/web-ui.md"
+target = "ctxm/outlines/web-ui.md"
+merge-type = "markdown-merge"
+render = true
