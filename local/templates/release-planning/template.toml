@@ -2,7 +2,7 @@
 description = "Release-based planning: one plan per release, milestones ending in the release-tester's milestone test, the final test, RC records with an acceptance checklist, SemVer tags. Links agents-metawork."
 
 [[entry]]
-link = "agents-metawork"
+link = "agents-metawork@0.1.0"
 
 [[entry]]
 fragment = "release-planning/.claude/agents/release-tester.md"
