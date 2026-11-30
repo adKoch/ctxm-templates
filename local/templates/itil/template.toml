@@ -12,3 +12,9 @@ fragment = "itil/.claude/skills/itil/SKILL.md"
 target = ".claude/skills/itil/SKILL.md"
 merge-type = "markdown-merge"
 render = true
+
+[[entry]]
+fragment = "itil/.claude/hooks/itil-session.sh"
+target = ".claude/hooks/itil-session.sh"
+merge-type = "replace"
+render = true
