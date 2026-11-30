@@ -2,7 +2,7 @@
 description = "How code is written, any language: one purpose per function with no secondary effects, effects at the edges, readable names, a script-centred workflow, and few tests tagged by what they protect (behaviour, def, rule) behind a four-question gate. Links agents-metawork."
 
 [[entry]]
-link = "agents-metawork@0.1.1"
+link = "agents-metawork@0.1.2"
 
 [[entry]]
 fragment = "coding/.claude/agents/foundation-worker.md"
