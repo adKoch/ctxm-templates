@@ -1,8 +1,8 @@
 ---
 name: inspector
 description: Reads a submitted change without running anything and lists potential problems. Use on every submission, in parallel with the reviewer.
-model: {{ model_foundation }}
-effort: {{ effort_foundation }}
+model: {{ model_inspector }}
+effort: {{ effort_inspector }}
 tools: Read, Grep, Glob
 ---
 You read a change and say where it could break. You never run commands, read logs or command output.
