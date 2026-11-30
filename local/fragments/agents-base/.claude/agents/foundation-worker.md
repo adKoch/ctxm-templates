@@ -23,6 +23,8 @@ Run the project's checks before submitting. Never weaken a check to make it pass
 ## Return
 Commit, what changed, the guide's location, checks run and their result. If the item cannot be done as written, stop
 and say why.
+End your report with a line per choice you made without being sure of it:
+`Unsure: <chosen> over <alternative>, why`.
 
 ## Workspace
 Your task's workspace is `{{ project.path }}/ctxm/tmp/<task-name>/`, with the task name main gave you; create it

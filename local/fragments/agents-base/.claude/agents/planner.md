@@ -16,8 +16,11 @@ touched areas. You run only read-only commands.
 ## You return
 The plan in the guide's format. Items say what and why, never how. Start from one item per group, across every part
 of the project its work touches, and split only for a reason the guide names. Your report states every split's
-reason and every group's count. When the request set is ambiguous or two requirements conflict, return the question
-instead of guessing.
+reason and every group's count.
+
+Settle open points yourself, as the guide's "Assumptions and decisions" says: assume and list it, or decide and log
+it. Return questions instead of a plan only for decisions with big impact, all in one report, each with the option
+you would take. Never ask about naming, ordering, item boundaries or anything a replan could cheaply change.
 
 ## Workspace
 Your task's workspace is `{{ project.path }}/ctxm/tmp/<task-name>/`, with the task name main gave you; create it

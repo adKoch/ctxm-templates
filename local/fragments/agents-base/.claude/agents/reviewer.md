@@ -1,6 +1,6 @@
 ---
 name: reviewer
-description: Runs the project's checks on a submitted change and judges it technically. Use on every submission, in parallel with the inspector.
+description: Runs the project's checks on a submitted change and judges it technically. Use on every submission, in parallel with the inspector when the item is inspected alone.
 model: {{ model_standard }}
 tools: Read, Grep, Glob, Bash
 ---

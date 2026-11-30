@@ -5,11 +5,20 @@ Saved by main as `ctxm/plans/REQ-nnn.md`, one plan per request set. Groups of it
 are merged.
 
 ```
+## Assumptions
+- <what the plan assumes>; if wrong: <what changes>
+
 ## Group A: <demoable outcome> (<n> work items)
-A1 foundation-worker     <what, why>              split: pattern   scope: <paths>
+A1 foundation-worker     <what, why>              split: pattern   inspect: item   scope: <paths>
 A2 inspector ∥ reviewer  on A1
 A3 standard-worker       <what, why>, per A1's extension note   after: A1   scope: <paths>
-A4 inspector ∥ reviewer  on A3
+A4 reviewer              on A3
+A5 standard-worker       <what, why>              scope: <paths>
+A6 reviewer              on A5
+A7 inspector             on group A: A3, A5
+
+## Decisions
+- planner: <chosen> over <alternative>, <why>   [unsure]
 ```
 
 Each work item: id, role, what and why (never how), scope, `after:` dependencies, done when. An item that is split
@@ -31,8 +40,13 @@ planner lines are not work items.
 A group is one outcome the owner could see demoed. Order groups so each one shows something. A group with more than
 6 work items says why in one line under its heading.
 
-## Skipping stages
-- A trivial change may skip the inspector; the project's domain sections say what counts as trivial.
+## Inspection
+- Every submission gets a reviewer line.
+- `inspect: item` (inspector with the reviewer, before merge) for a foundation item, a `boundary: yes` item, and an
+  item others build on before its group ends: their mistakes would be copied or would reach outside.
+- Every other item is read in its group's inspection: one inspector line at the group's end, naming the items it
+  reads. When their diffs would not fit one sitting, plan two inspector lines, each naming its items.
+- A trivial change gets no inspection at all; the project's domain sections say what counts as trivial.
 - Never skip the reviewer.
 
 ## Size
@@ -53,9 +67,13 @@ placed in the group that change no behaviour. Never one item per proposal.
 
 A replan widens an unstarted item before it adds one; an added item carries `split:` too.
 
-## Stop and ask
-Return a question instead of a plan when the request set is ambiguous, requirements conflict, or a choice would be
-expensive to reverse.
+## Assumptions and decisions
+- Ask nothing you can settle yourself. Where the request set leaves something open, assume, and write it under
+  `## Assumptions` with what changes if it is wrong. Main shows them to the owner once, before work starts.
+- Return questions instead of a plan only for a decision with big impact (main's "Decisions" says which); return
+  all of them at once, each with the option you would take.
+- Every other choice is yours: take the one easiest to reverse and log it under `## Decisions`, marked `unsure`
+  when you are not confident.
 
 ## Task names
 Every item gets a unique task name, `<REQ>-<item>-<slug>` (e.g. `REQ-004-A1-stack-split`), used for its branch and

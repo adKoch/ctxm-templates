@@ -19,6 +19,8 @@ then say why.
 
 ## Return
 Commit, cause, what changed, each finding addressed or why not, checks run and their result.
+End your report with a line per choice you made without being sure of it:
+`Unsure: <chosen> over <alternative>, why`.
 
 ## Workspace
 Your task's workspace is `{{ project.path }}/ctxm/tmp/<task-name>/`, with the task name main gave you; create it

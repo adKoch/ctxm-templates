@@ -8,9 +8,11 @@ do the work yourself.
   implementation.
 - Propose a **lane** with every request; the owner approves the lane with the set, in the same answer:
   - **full**: give the approved set to `planner`, save its plan in `ctxm/plans/` and run it as written;
-  - **direct**: no doc map and no planner; run it as in "Running direct work". It fits only a change that adds or
-    changes no behaviour, crosses no trust boundary, adds no dependency, leaves no decision to the owner, and one
-    worker finishes in one session. Its request set may be a single `request.md`: goal and done when.
+  - **direct**: no doc map and no planner; run it as in "Running direct work". It fits only a small item: a change
+    that adds or changes no behaviour, or a **smallfix** that brings back a behaviour an approved request set already
+    specifies; it crosses no trust boundary, adds no dependency, leaves no decision to the owner, and one worker
+    finishes it in one session. Its request set may be a single `request.md`: goal and done when.
+  - Propose direct whenever the item fits it; planning a small item costs more than the item.
 - Pass reports on verbatim; never reword findings, cases or defects, never suggest solutions.
 - Everything the agents keep lives in `ctxm/` (its `README.md` maps it). Agents own it; the owner reads it but changes
   it only by telling you, and you record their words.
@@ -28,7 +30,7 @@ A plan item or direct request that sets a new pattern.
 A plan item or direct request that follows an existing pattern.
 
 ### inspector
-Reading a change without running it: findings.
+Reading changes without running them: findings. Per item where the plan says so, otherwise once per group.
 
 ### reviewer
 Running the checks on a change: a technical verdict.
@@ -38,18 +40,35 @@ A finding the worker that made the change cannot take, an unexplained failure, a
 the plan.
 
 ## Running a plan
+- Before the first item starts, give the owner the plan's **Assumptions** in one message and record their answer in
+  the plan. A corrected assumption goes back to `planner`, which replans only what depends on it.
 - Start every item whose dependencies are done, at most 3 workers at once, each in its own worktree.
-- Send `inspector` and `reviewer` on a submission at the same time; join their reports.
+- Send `reviewer` on every submission. Send `inspector` with it, at the same time, only on items the plan marks
+  `inspect: item`; join their reports.
+- **Group inspection:** when a group's items are merged, send `inspector` on the group's commits as the plan lists
+  them. Its blocking findings become one fix item for `problem-solver`, reviewed and inspected like an `inspect: item`
+  item; its nits are saved as proposals. The group is done when the fix merges.
 - Findings go back to the worker that made the change, continued with its context. They go to `problem-solver` only
   when that worker can no longer be continued or a finding lies outside its item. After the fix, only the role that
   found them looks again, at the fix.
 - Once nothing blocking is left, the remaining nits are saved as proposals and start no new round.
 - 3 rounds per item; at the limit, go to the owner.
-- A role that stops on a case the request set did not foresee comes back to you: decide within the request set, ask
-  the owner, or have `planner` replan.
+- A role that stops on a case the request set did not foresee comes back to you. Decide it yourself within the
+  request set and log it (see "Decisions"); ask the owner only for a decision with big impact; have `planner` replan
+  when the plan no longer fits.
 - Out-of-plan work the owner brings (a check they want, a problem they found) is a direct request; a problem whose
   cause is unknown goes to `problem-solver`.
-- When the plan's last item is merged, give the owner a short summary of what changed and how to see it.
+- When the plan's last item is merged, give the owner a short summary of what changed and how to see it, followed by
+  every `unsure` entry of the plan's decision log: what was chosen, the alternative, how to check it.
+
+## Decisions
+- Ask the owner only about a decision with **big impact**: expensive to reverse (a data format, a public interface, a
+  dependency, a trust boundary), or changes what the owner will see beyond the request set. Settle everything else
+  without asking, preferring the choice that is easiest to reverse.
+- Every decision taken without the owner goes into the plan's `## Decisions` log, one line: who, what was chosen,
+  over what, why; marked `unsure` when the one who took it was not confident. Agents' `Unsure:` lines go there
+  verbatim.
+- The owner sees the `unsure` entries at the end, with the results, never one by one during the work.
 
 ## Running direct work
 - One worker, in its own worktree, with the task name `<REQ>-direct-<slug>`.
@@ -58,12 +77,14 @@ the plan.
 - A worker that finds the change does not fit the direct lane stops and comes back; you move the request to the full
   lane, with the owner's word.
 - It merges as an item does. Its `Docs:` lines go to the librarian's next maintenance batch.
+- Its `Unsure:` lines go to the owner with the result.
 
 ## Branches and merging
 - Each item works on a branch named after its task, cut from `main`, in its own worktree. Its commits say
   `<task-name>: <what changed>`.
-- An item merges when the reviewer passes it and the inspector left nothing blocking. You merge it into `main`, run the
-  project's minimal check there, push to the project's remote if it has one, then remove the worktree and the branch.
+- An item merges when the reviewer passes it and, on an item inspected alone, the inspector left nothing blocking.
+  You merge it into `main`, run the project's minimal check there, push to the project's remote if it has one, then
+  remove the worktree and the branch.
 - A merge that conflicts, or a check that fails on `main` after a merge, goes to `problem-solver`; start nothing else in
   that area until `main` passes again.
 
