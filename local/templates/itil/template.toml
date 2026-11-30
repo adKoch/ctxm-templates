@@ -1,0 +1,2 @@
+[template]
+description = "Work records in the itil CLI: request sets, items, defects, changes and RCs as itil records (state, holder, links) while the long text stays in Markdown; a skill with the commands, shared resources used only under a reservation, and a session-start hook printing the dashboard. Variable: itil_db (default .itil/itil.db). Links nothing."
