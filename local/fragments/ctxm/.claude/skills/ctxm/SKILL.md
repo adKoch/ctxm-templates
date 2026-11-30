@@ -10,7 +10,7 @@ last, on top of every template. The files ctxm wrote are **managed**: read-only 
 
 ## Setup
 ctxm is installed once per user and runs from the host, not from the project's dev shell; the project's flake does not
-pin it. When it is missing from PATH, the guard reports it once. This skill describes ctxm 0.7 or later.
+pin it. When it is missing from PATH, the guard reports it once.
 
 ## Reading (any role)
 - `ctxm status`: the project's templates in order, then each managed file with its state: `unchanged`, `modified`

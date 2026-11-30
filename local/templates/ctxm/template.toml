@@ -1,5 +1,5 @@
 [template]
-description = "Using ctxm 0.7 in a project: managed files read-only, project-specific parts in the project's own layer through a draft, only main writes with the owner's approval, a skill with the commands (drafts, several templates, taking one out), and a guard hook that refuses edits to managed files and reports at once when the ctxm setup changed."
+description = "Using ctxm in a project: managed files read-only, project-specific parts in the project's own layer through a draft, only main writes with the owner's approval, a skill with the commands (drafts, several templates, taking one out), and a guard hook that refuses edits to managed files and reports at once when the ctxm setup changed."
 
 [[entry]]
 fragment = "ctxm/CLAUDE.md"
