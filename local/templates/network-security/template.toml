@@ -2,7 +2,7 @@
 description = "Network-facing code on top of coding: trust boundaries, input validation, loopback servers with tokens and origin checks, secrets, path resolution, code-running files, dependencies, and abuse-case verification. Links coding."
 
 [[entry]]
-link = "coding"
+link = "coding@0.1.1"
 
 [[entry]]
 fragment = "network-security/.claude/agents/foundation-worker.md"
