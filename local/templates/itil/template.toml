@@ -23,3 +23,8 @@ render = true
 fragment = "itil/.claude/settings.json"
 target = ".claude/settings.json"
 merge-type = "json-merge"
+
+[[entry]]
+fragment = "itil/.gitignore"
+target = ".gitignore"
+merge-type = "append-unique"
