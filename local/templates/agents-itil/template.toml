@@ -5,7 +5,7 @@ description = "The agents' work in itil records: request sets, items, direct wor
 link = "agents-base@0.3.0"
 
 [[entry]]
-link = "itil"
+link = "itil@0.2.0"
 
 [[entry]]
 fragment = "agents-itil/CLAUDE.md"
