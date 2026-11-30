@@ -1,0 +1,50 @@
+[template]
+description = "The agents' work in itil records: request sets, items, direct work, rounds, defects, group-inspection fixes and releases mapped onto itil types and states; main creates and moves every record, the other roles read and reserve shared resources; progress.md keeps only decisions and the next step. Links agents-base and itil."
+
+[[entry]]
+link = "agents-base@0.3.0"
+
+[[entry]]
+link = "itil"
+
+[[entry]]
+fragment = "agents-itil/CLAUDE.md"
+target = "CLAUDE.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "agents-itil/.claude/agents/foundation-worker.md"
+target = ".claude/agents/foundation-worker.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "agents-itil/.claude/agents/inspector.md"
+target = ".claude/agents/inspector.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "agents-itil/.claude/agents/planner.md"
+target = ".claude/agents/planner.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "agents-itil/.claude/agents/problem-solver.md"
+target = ".claude/agents/problem-solver.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "agents-itil/.claude/agents/reviewer.md"
+target = ".claude/agents/reviewer.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "agents-itil/.claude/agents/standard-worker.md"
+target = ".claude/agents/standard-worker.md"
+merge-type = "markdown-merge"
+render = true
