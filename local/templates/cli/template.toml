@@ -2,7 +2,7 @@
 description = "Command-line tools on top of coding: exit-code table, stdout and stderr, machine-readable records, escaping, plans with dry run and confirmation, all-or-nothing writes, sandboxed binary tests. Links coding."
 
 [[entry]]
-link = "coding@0.1.0"
+link = "coding"
 
 [[entry]]
 fragment = "cli/.claude/agents/foundation-worker.md"
