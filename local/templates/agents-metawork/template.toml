@@ -9,7 +9,7 @@ wiki_page_words = "800"
 wiki_folder_items = "10"
 
 [[entry]]
-link = "agents-base@0.1.0"
+link = "agents-base"
 
 [[entry]]
 fragment = "agents-metawork/.claude/agents/foundation-worker.md"
