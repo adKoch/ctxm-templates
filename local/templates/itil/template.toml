@@ -1,5 +1,5 @@
 [template]
-description = "Work records in the itil CLI: request sets, items, defects, changes and RCs as itil records (state, holder, links) while the long text stays in Markdown; a skill with the commands, shared resources used only under a reservation, and a session-start hook printing the dashboard. Variable: itil_db (default .itil/itil.db). Links nothing."
+description = "Work records in the itil CLI: state, holder and links of work kept as itil records while the long text stays in Markdown; a skill with the commands, shared resources used only under a reservation, and a session-start hook printing the dashboard. One database in the main checkout, set as ITIL_DB for every session, worktrees too. Variable: itil_db (relative to the project root, default .itil/itil.db). Links nothing; agents-itil maps the agents' workflow onto it."
 
 [variables]
 itil_db = ".itil/itil.db"
@@ -26,6 +26,7 @@ render = true
 fragment = "itil/.claude/settings.json"
 target = ".claude/settings.json"
 merge-type = "json-merge"
+render = true
 
 [[entry]]
 fragment = "itil/.gitignore"

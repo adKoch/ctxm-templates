@@ -1,4 +1,7 @@
 {
+  "env": {
+    "ITIL_DB": "{{ project.path }}/{{ itil_db }}"
+  },
   "hooks": {
     "SessionStart": [
       {

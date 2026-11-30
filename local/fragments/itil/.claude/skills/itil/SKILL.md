@@ -5,14 +5,15 @@ description: How to use the itil CLI in this project - the dashboard, creating, 
 # Using itil
 
 `itil` is a local ITSM tool: records of typed kinds in one SQLite file, with a workflow per type, links, saved views
-and a dashboard. In this project the database is `{{ itil_db }}`; run every command as `ITIL_DB={{ itil_db }} itil …`
-from the project root (or pass `--db`). Add `--json` whenever an agent or script reads the output: one JSON object on
-stdout, errors as one JSON object on stderr.
+and a dashboard. In this project the database is `{{ project.path }}/{{ itil_db }}`, in the main checkout: the
+project's `.claude/settings.json` sets `ITIL_DB` to it for every session, a worktree's too, so run `itil …` as it is.
+Outside a Claude Code session, pass `--db {{ project.path }}/{{ itil_db }}`. Add `--json` whenever an agent or script
+reads the output: one JSON object on stdout, errors as one JSON object on stderr.
 
 ## Setup (once)
 - `itil` is installed once per user and runs from the host, not from the project's dev shell. Check: `itil --version`.
-- A new project: `itil --db {{ itil_db }} db init` creates the database with the ITIL pack (types, views, dashboard).
-  Each person once: `itil --db {{ itil_db }} db set me <user>`, so `mine` and reservations know who "me" is.
+- A new project: `itil db init` creates the database with the ITIL pack (types, views, dashboard). Each person once:
+  `itil db set me <user>`, so `mine` and reservations know who "me" is.
 
 ## Exit codes
 `0` done · `1` refused (unknown record, a rule broken, a bad value — nothing was saved) · `2` usage error (the command
