@@ -6,3 +6,9 @@ fragment = "itil/CLAUDE.md"
 target = "CLAUDE.md"
 merge-type = "markdown-merge"
 render = true
+
+[[entry]]
+fragment = "itil/.claude/skills/itil/SKILL.md"
+target = ".claude/skills/itil/SKILL.md"
+merge-type = "markdown-merge"
+render = true
