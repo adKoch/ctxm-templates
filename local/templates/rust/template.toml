@@ -2,7 +2,7 @@
 description = "Rust on top of coding: workspace settings, rustfmt and clippy, no unwrap or panic in product code, error enums per concern, test placement. Links coding."
 
 [[entry]]
-link = "coding@0.1.0"
+link = "coding"
 
 [[entry]]
 fragment = "rust/.claude/agents/foundation-worker.md"
