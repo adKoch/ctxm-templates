@@ -18,3 +18,8 @@ fragment = "itil/.claude/hooks/itil-session.sh"
 target = ".claude/hooks/itil-session.sh"
 merge-type = "replace"
 render = true
+
+[[entry]]
+fragment = "itil/.claude/settings.json"
+target = ".claude/settings.json"
+merge-type = "json-merge"
