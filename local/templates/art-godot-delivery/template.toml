@@ -5,7 +5,7 @@ description = "Delivering an art studio's models to a Godot game: accepted .glb 
 marker_prefix = "art_"
 
 [[entry]]
-link = "art-studio"
+link = "art-studio@0.1.0"
 
 [[entry]]
 fragment = "art-godot-delivery/CLAUDE.md"
