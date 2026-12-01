@@ -1,0 +1,20 @@
+[template]
+description = "Releases in itil records: a release record per version through its states, small items linked to the release they ship in, release-tester defects as problems, patch releases from merged smallfixes. Links release-planning and agents-itil."
+
+[[entry]]
+link = "release-planning@0.2.0"
+
+[[entry]]
+link = "agents-itil"
+
+[[entry]]
+fragment = "release-itil/CLAUDE.md"
+target = "CLAUDE.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "release-itil/.claude/agents/release-tester.md"
+target = ".claude/agents/release-tester.md"
+merge-type = "markdown-merge"
+render = true
