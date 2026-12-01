@@ -1,5 +1,5 @@
 [template]
-description = "Delivering an art studio's models to a Godot game: accepted .glb files in ready/ under the project's contract, part names kept as nodes where the game needs them and mapped where meshes are joined, markers under their parts, a check-ready script for the facts (loads, names, scale, budget), looks judged in the game's look. Variable: marker_prefix (default art_). Links art-studio."
+description = "Delivering an art studio's models to a Godot game: accepted .glb files in ready/ under the project's contract, part names kept as nodes where the game needs them and mapped where meshes are joined, prefixed markers as extras keys or child nodes, a check-ready script reading a ready block in the piece README (loads, names, markers, size, budget), looks judged in the game's look. Variable: marker_prefix (default art_). Links art-studio."
 
 [variables]
 marker_prefix = "art_"
