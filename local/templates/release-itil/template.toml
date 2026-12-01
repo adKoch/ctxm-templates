@@ -5,7 +5,7 @@ description = "Releases in itil records: a release record per version through it
 link = "release-planning@0.2.0"
 
 [[entry]]
-link = "agents-itil"
+link = "agents-itil@0.2.0"
 
 [[entry]]
 fragment = "release-itil/CLAUDE.md"
