@@ -1,0 +1,17 @@
+[template]
+description = "The game's feel in itil records: request sets with feel requirements tagged until the owner played them, play-session notes as problems or new requests linked to the release, their fixes resolving them. Links game-code, release-itil and godot-itil."
+
+[[entry]]
+link = "game-code@0.1.1"
+
+[[entry]]
+link = "release-itil"
+
+[[entry]]
+link = "godot-itil"
+
+[[entry]]
+fragment = "game-itil/CLAUDE.md"
+target = "CLAUDE.md"
+merge-type = "markdown-merge"
+render = true
