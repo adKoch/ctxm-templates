@@ -1,0 +1,14 @@
+[template]
+description = "Godot's shared resources in itil: timing runs (benchmarks, frame-time probes) and runs that open a window or the game, each reserved before it starts. Links godot and itil."
+
+[[entry]]
+link = "godot@0.1.1"
+
+[[entry]]
+link = "itil@0.2.0"
+
+[[entry]]
+fragment = "godot-itil/CLAUDE.md"
+target = "CLAUDE.md"
+merge-type = "markdown-merge"
+render = true
