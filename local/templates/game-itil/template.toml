@@ -5,10 +5,10 @@ description = "The game's feel in itil records: request sets with feel requireme
 link = "game-code@0.1.1"
 
 [[entry]]
-link = "release-itil"
+link = "release-itil@0.1.0"
 
 [[entry]]
-link = "godot-itil"
+link = "godot-itil@0.1.0"
 
 [[entry]]
 fragment = "game-itil/CLAUDE.md"
