@@ -17,12 +17,6 @@ How the agents' work maps onto records. Main creates every record and makes ever
 - **Group inspection:** its fix item is a `task` tagged `group-fix`, linked `relates_to` each item the inspector read.
 - **Waiting on the owner:** tag `owner` on the record that waits, untagged when they answer; the question itself
   stays in the discussion or progress notes.
-- **With releases** (release-planning): one `release` record per version, titled `v<x.y.z>`, created with the
-  release plan; every request set assigned to it is linked `relates_to` it. `built` when the release scope is merged,
-  `tested` when the final test passes, `deployed` when the owner approves and `v<x.y.z>` is tagged, `closed` once the
-  changelog is out. Each RC record (`ctxm/releases/`) names the release key. Small items merged since the last release
-  are the `direct` and `smallfix` tasks done since then; link each `relates_to` the release it ships in. Milestone and
-  final tests are not records: their defects are problems.
 - Proposals stay Markdown files in `ctxm/proposals/`; a proposal placed in a request or sweep item names its key.
 - Agents are given the key of their record with their task name; they read it, never move it.
 
