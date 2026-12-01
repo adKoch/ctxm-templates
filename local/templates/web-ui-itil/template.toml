@@ -1,0 +1,14 @@
+[template]
+description = "The browser UI's shared resources in itil: fixed ports of a dev server or a server under test, and the real browser used for checks the emulated DOM cannot make, each reserved before use. Links web-ui and itil."
+
+[[entry]]
+link = "web-ui@0.1.2"
+
+[[entry]]
+link = "itil@0.2.0"
+
+[[entry]]
+fragment = "web-ui-itil/CLAUDE.md"
+target = "CLAUDE.md"
+merge-type = "markdown-merge"
+render = true
