@@ -2,10 +2,10 @@
 description = "Releases in itil records: a release record per version through its states, small items linked to the release they ship in, release-tester defects as problems, patch releases from merged smallfixes. Links release-planning and agents-itil."
 
 [[entry]]
-link = "release-planning@0.2.0"
+link = "release-planning@0.3.0"
 
 [[entry]]
-link = "agents-itil@0.2.0"
+link = "agents-itil@0.2.1"
 
 [[entry]]
 fragment = "release-itil/CLAUDE.md"
