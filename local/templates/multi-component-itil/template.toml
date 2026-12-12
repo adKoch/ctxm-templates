@@ -2,7 +2,7 @@
 description = "Shared resources of a system of components in itil: fixed ports of component servers, shared test databases and external sandboxes, each reserved before an integration run uses it. Links multi-component and itil."
 
 [[entry]]
-link = "multi-component@0.1.2"
+link = "multi-component@0.1.3"
 
 [[entry]]
 link = "itil@0.2.0"
