@@ -2,7 +2,7 @@
 description = "Systems of several components on top of coding: hexagonal core with ports, inward dependencies, contracts as checked documents, shared vocabulary, versioned contract changes, tests on each side. Links coding."
 
 [[entry]]
-link = "coding@0.1.2"
+link = "coding@0.1.3"
 
 [[entry]]
 fragment = "multi-component/.claude/agents/foundation-worker.md"
