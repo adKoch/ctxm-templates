@@ -13,10 +13,11 @@ Assumed: game logic runs headless and deterministically from a seed.
 Read by: release-tester, problem-solver, reviewer
 
 ## Feel and tuning
-Must cover: where tunable values live, per lever; how a play session is handed off and how the owner reports it; how
-a note becomes a change.
+Must cover: where tunable values live, per lever; the owner's feel intent, taste and tuning history per lever (why
+values sit where they do, what felt wrong); how a play session is handed off and how the owner reports it; how a note
+becomes a change.
 Assumed: tuning a value needs no code change.
-Read by: main, planner, problem-solver
+Read by: main, planner, librarian, problem-solver
 
 ## Art handover
 Must cover: where assets arrive, naming, scale, import settings, placeholders until art exists.
