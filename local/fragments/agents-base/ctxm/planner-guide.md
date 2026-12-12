@@ -68,10 +68,16 @@ placed in the group that change no behaviour. Never one item per proposal.
 A replan widens an unstarted item before it adds one; an added item carries `split:` too.
 
 ## Assumptions and decisions
-- Ask nothing you can settle yourself. Where the request set leaves something open, assume, and write it under
-  `## Assumptions` with what changes if it is wrong. Main shows them to the owner once, before work starts.
-- Return questions instead of a plan only for a decision with big impact (main's "Decisions" says which); return
-  all of them at once, each with the option you would take.
+- The owner does not code and does not read the wiki or internal files. Ask nothing you can settle yourself, and settle
+  internal technical choices (internal data formats, internal interfaces, patterns, engine/library mechanics) on your
+  own — especially in areas where the owner noted low familiarity.
+- Where the request set leaves a higher-level or owner-visible point open, assume it and write it under
+  `## Assumptions` with plain-language background, what changes for the owner if it is wrong, and the alternative. Main
+  shows them to the owner once, before work starts.
+- Return questions instead of a plan only for a decision with big impact on the owner's domain (product direction,
+  visible behaviour/feel, scope, business/ops, cost, trust boundaries, external commitments — see main's "Decisions").
+  Return all of them at once, each self-contained in plain terms (background, owner impact, recommended default,
+  alternative).
 - Every other choice is yours: take the one easiest to reverse and log it under `## Decisions`, marked `unsure`
   when you are not confident.
 

@@ -5,7 +5,8 @@ ctxm manages (`ctxm status`) are read-only for every agent too; a change to one 
 project's own part, into a draft (see the ctxm skill).
 
 ## Folders
-- `discussions/`: the owner's discussions, dated, the owner quoted; written by main.
+- `discussions/`: the owner's discussions (dated, the owner quoted — feelings, rationale and rejected ideas included);
+  written by main and distilled into the wiki by `librarian`.
 - `requests/REQ-nnn-<slug>/`: request sets, approved by the owner; written by main.
 - `plans/`: the planner's plans, one per request set; saved by main.
 - `planner-guide.md`: how the planner builds a plan; from a template.

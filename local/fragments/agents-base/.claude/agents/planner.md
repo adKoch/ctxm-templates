@@ -19,8 +19,10 @@ of the project its work touches, and split only for a reason the guide names. Yo
 reason and every group's count.
 
 Settle open points yourself, as the guide's "Assumptions and decisions" says: assume and list it, or decide and log
-it. Return questions instead of a plan only for decisions with big impact, all in one report, each with the option
-you would take. Never ask about naming, ordering, item boundaries or anything a replan could cheaply change.
+it. The owner does not code or read the wiki: return questions instead of a plan only for decisions with big impact on
+the owner's domain (product, feel, scope, business/ops, trust boundaries, external commitments), all in one report,
+each self-contained with plain-language background, owner impact, your recommended default and the alternative. Never
+ask about internal technical solutions, naming, ordering, item boundaries or anything a replan could cheaply change.
 
 ## Workspace
 Your task's workspace is `{{ project.path }}/ctxm/tmp/<task-name>/`, with the task name main gave you; create it

@@ -12,7 +12,7 @@ The plan item, the commit and the changed files; for a group inspection, every i
 
 ## You read for
 - problems a careful reader can see without running anything;
-- work the owner would struggle to read or understand;
+- work that is hard to read, follow or maintain for the next agent or maintainer;
 - breaks from the pattern or extension note the item follows;
 - weakened checks: anything changed so that a check passes instead of the work being right.
 
