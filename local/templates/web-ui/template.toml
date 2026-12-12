@@ -2,7 +2,7 @@
 description = "Browser UIs on top of coding: outside text never rendered as markup, a strict CSP, one API client and a contract stub, tokens in both themes with tested contrast, keyboard and phone width, confirmed writes, component tests in an emulated DOM. Links coding."
 
 [[entry]]
-link = "coding@0.1.2"
+link = "coding@0.1.3"
 
 [[entry]]
 fragment = "web-ui/.claude/agents/foundation-worker.md"
