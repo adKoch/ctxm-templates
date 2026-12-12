@@ -2,7 +2,7 @@
 description = "Godot's shared resources in itil: timing runs (benchmarks, frame-time probes) and runs that open a window or the game, each reserved before it starts. Links godot and itil."
 
 [[entry]]
-link = "godot@0.1.1"
+link = "godot@0.1.2"
 
 [[entry]]
 link = "itil@0.2.0"
