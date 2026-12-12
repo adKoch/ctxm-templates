@@ -2,7 +2,7 @@
 description = "Godot 4 (.NET / C#) with xUnit and JSON scripted scenarios on top of coding: pure C# rules core free of Godot deps, fixed ticks and seeded RNG, typed commands, MultiMesh hot loops, dotnet test pyramid, worktree builds. Links coding."
 
 [[entry]]
-link = "coding@0.1.2"
+link = "coding@0.1.3"
 
 [[entry]]
 fragment = "godot-csharp/.claude/agents/foundation-worker.md"
