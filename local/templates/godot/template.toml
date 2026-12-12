@@ -2,7 +2,7 @@
 description = "Godot 4 with GDScript and GUT on top of coding: a rules core free of the scene tree, fixed steps and seeds, typed GDScript, gdtoolkit limits, headless GUT runs, worktree imports. Links coding."
 
 [[entry]]
-link = "coding@0.1.2"
+link = "coding@0.1.3"
 
 [[entry]]
 fragment = "godot/.claude/agents/foundation-worker.md"
