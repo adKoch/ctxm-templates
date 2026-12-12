@@ -1,5 +1,5 @@
 [template]
-description = "The librarian: keeps the project's docs in a wiki from the outlines of applied templates. Adds a Docs section to each role and main's Librarian section. The wiki's folder, index and limits are set per project: wiki_path, wiki_index, wiki_page_words, wiki_folder_items. Links agents-base."
+description = "The librarian: owns the project's extensive wiki as its sole deep reader and filter for other roles, keeping outlines, architecture, domain knowledge, owner intent/discussions, decisions and lessons organized and linked. Adds a Docs section to each role and main's Librarian section. The wiki's folder, index and page/folder limits are set per project: wiki_path, wiki_index, wiki_page_words, wiki_folder_items. Links agents-base."
 
 [variables]
 model_standard = "claude-sonnet-5-5"
