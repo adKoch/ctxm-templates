@@ -2,7 +2,7 @@
 description = "Network-facing work in itil: loopback servers on fixed ports and abuse-case runs reserved, boundary items tagged, the owner's boundary decisions tagged owner. Links network-security and itil."
 
 [[entry]]
-link = "network-security@0.2.0"
+link = "network-security@0.2.1"
 
 [[entry]]
 link = "itil@0.2.0"
