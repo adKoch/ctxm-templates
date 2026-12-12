@@ -2,7 +2,7 @@
 description = "The agents' work in itil records: request sets, items, direct work, rounds, defects, group-inspection fixes and releases mapped onto itil types and states; main creates and moves every record, the other roles read and reserve shared resources; progress.md keeps only decisions and the next step. Links agents-base and itil."
 
 [[entry]]
-link = "agents-base@0.3.0"
+link = "agents-base@0.4.0"
 
 [[entry]]
 link = "itil@0.2.0"
