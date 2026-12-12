@@ -2,7 +2,7 @@
 description = "Godot (C#) shared resources in itil: timing runs (benchmarks, frame-time probes) and runs that open a window or the game, each reserved before it starts. Links godot-csharp and itil."
 
 [[entry]]
-link = "godot-csharp@0.1.0"
+link = "godot-csharp@0.1.1"
 
 [[entry]]
 link = "itil@0.2.0"
