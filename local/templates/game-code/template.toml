@@ -2,10 +2,10 @@
 description = "Game design for a Godot game with releases: interaction levers as the game's behaviours, feel requirements and play sessions, replays and probes, art handover. Links release-planning and godot."
 
 [[entry]]
-link = "release-planning@0.2.0"
+link = "release-planning@0.3.0"
 
 [[entry]]
-link = "godot@0.1.1"
+link = "godot@0.1.2"
 
 [[entry]]
 fragment = "game-code/.claude/agents/foundation-worker.md"
