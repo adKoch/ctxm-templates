@@ -2,13 +2,13 @@
 description = "The game's feel in itil records: request sets with feel requirements tagged until the owner played them, play-session notes as problems or new requests linked to the release, their fixes resolving them. Links game-code, release-itil and godot-itil."
 
 [[entry]]
-link = "game-code@0.1.1"
+link = "game-code@0.1.2"
 
 [[entry]]
-link = "release-itil@0.1.0"
+link = "release-itil@0.1.1"
 
 [[entry]]
-link = "godot-itil@0.1.0"
+link = "godot-itil@0.1.1"
 
 [[entry]]
 fragment = "game-itil/CLAUDE.md"
