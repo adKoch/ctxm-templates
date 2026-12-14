@@ -1,9 +1,14 @@
 [template]
+format = 2
 description = "A Nix flake as the only toolchain: pinned inputs, every step a script that enters the dev shell, time budgets, artifacts built by nix build. Rules and an outline only; links nothing."
 
+[variables]
+agent_dir = ".claude"
+instructions_file = "CLAUDE.md"
+
 [[entry]]
-fragment = "nix/.claude/rules/nix.md"
-target = ".claude/rules/nix.md"
+fragment = "nix/rules/nix.md"
+target = "{{ agent_dir }}/rules/nix.md"
 merge-type = "markdown-merge"
 render = true
 
