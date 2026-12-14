@@ -5,10 +5,11 @@ description: How to use the itil CLI in this project - the dashboard, creating, 
 # Using itil
 
 `itil` is a local ITSM tool: records of typed kinds in one SQLite file, with a workflow per type, links, saved views
-and a dashboard. In this project the database is `{{ project.path }}/{{ itil_db }}`, in the main checkout: the
-project's `.claude/settings.json` sets `ITIL_DB` to it for every session, a worktree's too, so run `itil …` as it is.
-Outside a Claude Code session, pass `--db {{ project.path }}/{{ itil_db }}`. Add `--json` whenever an agent or script
-reads the output: one JSON object on stdout, errors as one JSON object on stderr.
+and a dashboard. In this project the database is `{{ project.path }}/{{ itil_db }}`, in the main checkout:
+`{{ agent_dir }}/settings.json` sets `ITIL_DB` to it for sessions that load it, a worktree's too, so run `itil …` as it
+is. Outside such a session (or in an agent that does not read `{{ agent_dir }}/settings.json`), pass
+`--db {{ project.path }}/{{ itil_db }}`. Add `--json` whenever an agent or script reads the output: one JSON object on
+stdout, errors as one JSON object on stderr.
 
 ## Setup (once)
 - `itil` is installed once per user and runs from the host, not from the project's dev shell. Check: `itil --version`.

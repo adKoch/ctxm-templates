@@ -1,0 +1,6 @@
+[preset]
+description = "ChatGPT / Codex paths (AGENTS.md, .codex/)"
+
+[variables]
+agent_dir = ".codex"
+instructions_file = "AGENTS.md"

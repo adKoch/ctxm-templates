@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# itil at session start (Claude Code SessionStart hook): prints the project's dashboard into the session's context,
+# itil at session start (SessionStart hook): prints the project's dashboard into the session's context,
 # or one line saying why it cannot. Never fails the session. The database is the main checkout's, also when the
 # session runs in a worktree.
 set -u

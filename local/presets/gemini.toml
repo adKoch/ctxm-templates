@@ -1,0 +1,6 @@
+[preset]
+description = "Gemini / Antigravity paths (GEMINI.md, .gemini/)"
+
+[variables]
+agent_dir = ".gemini"
+instructions_file = "GEMINI.md"

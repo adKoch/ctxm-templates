@@ -1,7 +1,9 @@
 ## Work records (itil)
 - The project's work state lives in an `itil` database at `{{ project.path }}/{{ itil_db }}`, in the main checkout
-  (ignored by git). Every session gets `ITIL_DB` set to it from `.claude/settings.json`, worktree sessions too, so run
-  `itil …` as it is and never give another `--db`. How to use it: the `itil` skill.
+  (ignored by git). Sessions that read `{{ agent_dir }}/settings.json` get `ITIL_DB` set to it automatically, worktree
+  sessions too, so run `itil …` as it is and never give another `--db`; if your agent does not load `ITIL_DB` from
+  `{{ agent_dir }}/settings.json`, pass `--db {{ project.path }}/{{ itil_db }}` (or export `ITIL_DB`). How to use it:
+  the `itil` skill.
 - Records track **state**: what is open, who holds it, what it depends on. Long text (requests, plans, findings) stays
   in Markdown files; a record's description names its file, and the file names its record key. Name records by key
   everywhere: commits, Markdown, messages.

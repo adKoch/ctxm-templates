@@ -1,0 +1,6 @@
+[preset]
+description = "Claude Code paths (CLAUDE.md, .claude/)"
+
+[variables]
+agent_dir = ".claude"
+instructions_file = "CLAUDE.md"
