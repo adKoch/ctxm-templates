@@ -1,0 +1,25 @@
+[template]
+format = 2
+description = "Constraint-driven project management (via negativa): qualitative stakeholder intent steers the work while evolving negative metrics (guardrails) with a red line and safety margin bound what must not happen, paired with a reactive discovery and audit-refactor loop. Supports claude, gemini, and chatgpt presets (variables: instructions_file, agent_dir). Links nothing; guardrails-itil enforces it with the itil CLI."
+
+[variables]
+agent_dir = ".claude"
+instructions_file = "CLAUDE.md"
+
+[[entry]]
+fragment = "guardrails/instructions.md"
+target = "{{ instructions_file }}"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "guardrails/rules/guardrails.md"
+target = "{{ agent_dir }}/rules/guardrails.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "guardrails/skills/guardrails/SKILL.md"
+target = "{{ agent_dir }}/skills/guardrails/SKILL.md"
+merge-type = "markdown-merge"
+render = true
