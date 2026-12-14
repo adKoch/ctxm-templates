@@ -1,0 +1,182 @@
+[[traits]]
+key = "guardrail_bounds"
+name = "Guardrail bounds"
+description = "Two-zone negative metric thresholds (red line and safety margin) and live measurement state."
+version = 1
+origin = "custom"
+
+[[traits.fields]]
+name = "violation_when"
+kind = "enum"
+required = true
+values = ["above", "below"]
+
+[[traits.fields]]
+name = "red_line"
+kind = "number"
+
+[[traits.fields]]
+name = "safety_margin"
+kind = "number"
+
+[[traits.fields]]
+name = "current_value"
+kind = "number"
+
+[[traits.fields]]
+name = "unit"
+kind = "text"
+
+[[traits.fields]]
+name = "zone"
+kind = "enum"
+values = ["unmeasured", "safe", "warning", "breached"]
+
+[[types]]
+key = "guardrail"
+name = "Guardrail"
+prefix = "GRD"
+trait_keys = ["guardrail_bounds"]
+
+[[types.own_fields]]
+name = "measurement"
+kind = "markdown"
+
+[[types.own_fields]]
+name = "rationale"
+kind = "markdown"
+
+[[types.own_fields]]
+name = "superseded_by"
+kind = "record_reference"
+
+[types.workflow]
+states = ["proposed", "active", "needs_audit", "retired"]
+
+[types.workflow.categories]
+proposed = "new"
+active = "active"
+needs_audit = "waiting"
+retired = "done"
+
+[[types.workflow.transitions]]
+from = "proposed"
+to = "active"
+
+[[types.workflow.transitions]]
+from = "proposed"
+to = "retired"
+
+[[types.workflow.transitions]]
+from = "active"
+to = "needs_audit"
+
+[[types.workflow.transitions]]
+from = "active"
+to = "retired"
+
+[[types.workflow.transitions]]
+from = "needs_audit"
+to = "active"
+
+[[types.workflow.transitions]]
+from = "needs_audit"
+to = "retired"
+
+[types.required_on]
+active = ["red_line", "safety_margin", "measurement", "rationale"]
+retired = ["rationale"]
+
+[[types]]
+key = "misfit"
+name = "Misfit"
+prefix = "MIS"
+trait_keys = []
+
+[[types.own_fields]]
+name = "observed_behavior"
+kind = "markdown"
+required = true
+
+[[types.own_fields]]
+name = "expected_boundary"
+kind = "markdown"
+
+[[types.own_fields]]
+name = "disposition_notes"
+kind = "markdown"
+
+[types.workflow]
+states = ["open", "encoded", "dismissed"]
+
+[types.workflow.categories]
+open = "new"
+encoded = "done"
+dismissed = "cancelled"
+
+[[types.workflow.transitions]]
+from = "open"
+to = "encoded"
+
+[[types.workflow.transitions]]
+from = "open"
+to = "dismissed"
+
+[[types.workflow.transitions]]
+from = "dismissed"
+to = "open"
+
+[types.required_on]
+dismissed = ["disposition_notes"]
+
+[[views]]
+key = "guardrails_breached"
+name = "Breached guardrails"
+description = "Active or pending-audit guardrails past their red line (hard gate)."
+columns = [{ field = "current_value" }, { field = "red_line" }, { field = "unit" }, { builtin = "scope" }]
+
+[views.query]
+types = ["guardrail"]
+states = ["active", "needs_audit"]
+
+[[views.query.conditions]]
+test = { eq = "breached" }
+
+[views.query.conditions.on]
+field = "zone"
+
+[[views]]
+key = "guardrails_warning"
+name = "Warning guardrails"
+description = "Guardrails between their safety margin and red line (drift alert)."
+columns = [{ field = "current_value" }, { field = "safety_margin" }, { field = "red_line" }, { field = "unit" }, { builtin = "scope" }]
+
+[views.query]
+types = ["guardrail"]
+states = ["active", "needs_audit"]
+
+[[views.query.conditions]]
+test = { eq = "warning" }
+
+[views.query.conditions.on]
+field = "zone"
+
+[[views]]
+key = "guardrails_needs_audit"
+name = "Guardrails needing audit"
+description = "Guardrails flagged for review after a new guardrail was discovered in their scope."
+columns = [{ field = "zone" }, { builtin = "scope" }]
+
+[views.query]
+types = ["guardrail"]
+states = ["needs_audit"]
+
+[[views]]
+key = "misfits_open"
+name = "Open misfits"
+description = "Discovered failure modes not yet encoded as a guardrail or dismissed."
+columns = [{ builtin = "scope" }]
+
+[views.query]
+types = ["misfit"]
+states = ["open"]

@@ -1,0 +1,31 @@
+[template]
+format = 2
+description = "Guardrails enforced in itil records: guardrail (GRD) and misfit (MIS) record types with two-zone thresholds, scopes and links for reactive scope audits, saved views for breached/warning/needs-audit gates, and a ready-to-import itil pack. Supports claude, gemini, and chatgpt presets (variables: instructions_file, agent_dir). Links guardrails and itil."
+
+[variables]
+agent_dir = ".claude"
+instructions_file = "CLAUDE.md"
+
+[[entry]]
+link = "guardrails@0.1.0"
+
+[[entry]]
+link = "itil@0.3.0"
+
+[[entry]]
+fragment = "guardrails-itil/instructions.md"
+target = "{{ instructions_file }}"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "guardrails-itil/skills/guardrails-itil/SKILL.md"
+target = "{{ agent_dir }}/skills/guardrails-itil/SKILL.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "guardrails-itil/skills/guardrails-itil/guardrails-pack.toml"
+target = "{{ agent_dir }}/skills/guardrails-itil/guardrails-pack.toml"
+merge-type = "replace"
+render = false
