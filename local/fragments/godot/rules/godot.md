@@ -2,7 +2,7 @@
 paths: ["**/*.gd", "**/*.tscn", "**/*.tres", "**/project.godot", "**/gdlintrc", "**/.gdformatrc"]
 ---
 # Godot 4, GDScript, GUT
-On top of `.claude/rules/clean-code.md`.
+On top of `{{ agent_dir }}/rules/clean-code.md`.
 
 ## Core and view
 1. Game state and rules live in classes extending `RefCounted` or `Resource` that never reach the scene tree, input,
