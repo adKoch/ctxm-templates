@@ -1,7 +1,10 @@
 [template]
+format = 2
 description = "The librarian: owns the project's extensive wiki as its sole deep reader and filter for other roles, keeping outlines, architecture, domain knowledge, owner intent/discussions, decisions and lessons organized and linked. Adds a Docs section to each role and main's Librarian section. The wiki's folder, index and page/folder limits are set per project: wiki_path, wiki_index, wiki_page_words, wiki_folder_items. Links agents-base."
 
 [variables]
+agent_dir = ".claude"
+instructions_file = "CLAUDE.md"
 model_standard = "claude-sonnet-5-5"
 wiki_path = "ctxm/wiki"
 wiki_index = "ctxm/wiki/README.md"
@@ -9,53 +12,53 @@ wiki_page_words = "800"
 wiki_folder_items = "10"
 
 [[entry]]
-link = "agents-base@0.4.0"
+link = "agents-base@0.5.0"
 
 [[entry]]
-fragment = "agents-metawork/.claude/agents/foundation-worker.md"
-target = ".claude/agents/foundation-worker.md"
+fragment = "agents-metawork/agents/foundation-worker.md"
+target = "{{ agent_dir }}/agents/foundation-worker.md"
 merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "agents-metawork/.claude/agents/inspector.md"
-target = ".claude/agents/inspector.md"
+fragment = "agents-metawork/agents/inspector.md"
+target = "{{ agent_dir }}/agents/inspector.md"
 merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "agents-metawork/.claude/agents/librarian.md"
-target = ".claude/agents/librarian.md"
+fragment = "agents-metawork/agents/librarian.md"
+target = "{{ agent_dir }}/agents/librarian.md"
 merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "agents-metawork/.claude/agents/planner.md"
-target = ".claude/agents/planner.md"
+fragment = "agents-metawork/agents/planner.md"
+target = "{{ agent_dir }}/agents/planner.md"
 merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "agents-metawork/.claude/agents/problem-solver.md"
-target = ".claude/agents/problem-solver.md"
+fragment = "agents-metawork/agents/problem-solver.md"
+target = "{{ agent_dir }}/agents/problem-solver.md"
 merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "agents-metawork/.claude/agents/reviewer.md"
-target = ".claude/agents/reviewer.md"
+fragment = "agents-metawork/agents/reviewer.md"
+target = "{{ agent_dir }}/agents/reviewer.md"
 merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "agents-metawork/.claude/agents/standard-worker.md"
-target = ".claude/agents/standard-worker.md"
+fragment = "agents-metawork/agents/standard-worker.md"
+target = "{{ agent_dir }}/agents/standard-worker.md"
 merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "agents-metawork/CLAUDE.md"
-target = "CLAUDE.md"
+fragment = "agents-metawork/instructions.md"
+target = "{{ instructions_file }}"
 merge-type = "markdown-merge"
 render = true
 
