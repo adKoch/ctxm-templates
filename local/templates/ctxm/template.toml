@@ -1,22 +1,29 @@
 [template]
+format = 2
 description = "Using ctxm in a project: managed files read-only, project-specific parts in the project's own layer through a draft, only main writes with the owner's approval, a skill with the commands (drafts, several templates, taking one out), and a guard hook that refuses edits to managed files and reports at once when the ctxm setup changed."
 
+[variables]
+agent_dir = ".claude"
+instructions_file = "CLAUDE.md"
+
 [[entry]]
-fragment = "ctxm/CLAUDE.md"
-target = "CLAUDE.md"
+fragment = "ctxm/instructions.md"
+target = "{{ instructions_file }}"
 merge-type = "markdown-merge"
 
 [[entry]]
-fragment = "ctxm/.claude/skills/ctxm/SKILL.md"
-target = ".claude/skills/ctxm/SKILL.md"
+fragment = "ctxm/skills/ctxm/SKILL.md"
+target = "{{ agent_dir }}/skills/ctxm/SKILL.md"
 merge-type = "markdown-merge"
 
 [[entry]]
-fragment = "ctxm/.claude/hooks/ctxm-guard.sh"
-target = ".claude/hooks/ctxm-guard.sh"
+fragment = "ctxm/hooks/ctxm-guard.sh"
+target = "{{ agent_dir }}/hooks/ctxm-guard.sh"
 merge-type = "replace"
 
 [[entry]]
-fragment = "ctxm/.claude/settings.json"
-target = ".claude/settings.json"
+fragment = "ctxm/settings.json"
+target = "{{ agent_dir }}/settings.json"
 merge-type = "json-merge"
+
+render = true

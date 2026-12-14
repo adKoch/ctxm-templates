@@ -4,7 +4,7 @@
 #   post: after a tool call, reports managed files that changed and a broken ctxm state, once per new finding.
 set -u
 mode="${1:-}"
-project="${CLAUDE_PROJECT_DIR:-$PWD}"
+project="${CLAUDE_PROJECT_DIR:-${GEMINI_PROJECT_DIR:-$PWD}}"
 state_file="$project/ctxm/tmp/.ctxm-guard"
 
 managed_states() {
