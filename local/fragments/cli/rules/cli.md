@@ -1,5 +1,5 @@
 # Command-line tools
-On top of `.claude/rules/clean-code.md`.
+On top of `{{ agent_dir }}/rules/clean-code.md`.
 
 ## Output
 1. Exit codes are a small fixed table (for example 0 ok, 1 error, 2 a state the user must act on, 3 aborted by the
