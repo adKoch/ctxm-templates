@@ -2,7 +2,7 @@
 paths: ["**/*.cs", "**/*.csproj", "**/*.sln", "**/*.tscn", "**/*.tres", "**/project.godot"]
 ---
 # Godot 4 (.NET / C#), xUnit, JSON Scenarios
-On top of `.claude/rules/clean-code.md`.
+On top of `{{ agent_dir }}/rules/clean-code.md`.
 
 ## Core and view
 1. Game state and rules live in a pure C# class library (`*.Core`) with **zero `Godot.*` references**—never touching the
