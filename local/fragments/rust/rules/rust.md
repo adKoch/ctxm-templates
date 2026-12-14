@@ -2,7 +2,7 @@
 paths: ["**/*.rs", "**/Cargo.toml", "**/clippy.toml", "**/rustfmt.toml"]
 ---
 # Rust
-On top of `.claude/rules/clean-code.md`.
+On top of `{{ agent_dir }}/rules/clean-code.md`.
 
 ## Workspace and tools
 1. Edition, version and licence are set once in `[workspace.package]`, dependency versions once in
