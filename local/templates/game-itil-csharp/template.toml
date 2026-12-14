@@ -1,17 +1,22 @@
 [template]
+format = 2
 description = "The game's feel in itil records for Godot 4 (C#): request sets with feel requirements tagged until the owner played them, play-session notes as problems or new requests linked to the release, their fixes resolving them. Links game-code-csharp, release-itil and godot-csharp-itil."
 
-[[entry]]
-link = "game-code-csharp@0.1.1"
+[variables]
+agent_dir = ".claude"
+instructions_file = "CLAUDE.md"
 
 [[entry]]
-link = "release-itil@0.1.1"
+link = "game-code-csharp@0.2.0"
 
 [[entry]]
-link = "godot-csharp-itil@0.1.1"
+link = "release-itil@0.2.0"
 
 [[entry]]
-fragment = "game-itil/CLAUDE.md"
-target = "CLAUDE.md"
+link = "godot-csharp-itil@0.2.0"
+
+[[entry]]
+fragment = "game-itil/instructions.md"
+target = "{{ instructions_file }}"
 merge-type = "markdown-merge"
 render = true
