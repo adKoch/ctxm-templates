@@ -1,14 +1,19 @@
 [template]
+format = 2
 description = "Godot's shared resources in itil: timing runs (benchmarks, frame-time probes) and runs that open a window or the game, each reserved before it starts. Links godot and itil."
 
-[[entry]]
-link = "godot@0.1.2"
+[variables]
+agent_dir = ".claude"
+instructions_file = "CLAUDE.md"
 
 [[entry]]
-link = "itil@0.2.0"
+link = "godot@0.2.0"
 
 [[entry]]
-fragment = "godot-itil/CLAUDE.md"
-target = "CLAUDE.md"
+link = "itil@0.3.0"
+
+[[entry]]
+fragment = "godot-itil/instructions.md"
+target = "{{ instructions_file }}"
 merge-type = "markdown-merge"
 render = true
