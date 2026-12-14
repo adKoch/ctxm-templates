@@ -1,42 +1,47 @@
 [template]
+format = 2
 description = "Browser UIs on top of coding: outside text never rendered as markup, a strict CSP, one API client and a contract stub, tokens in both themes with tested contrast, keyboard and phone width, confirmed writes, component tests in an emulated DOM. Links coding."
 
-[[entry]]
-link = "coding@0.1.3"
+[variables]
+agent_dir = ".claude"
+instructions_file = "CLAUDE.md"
 
 [[entry]]
-fragment = "web-ui/.claude/agents/foundation-worker.md"
-target = ".claude/agents/foundation-worker.md"
+link = "coding@0.2.0"
+
+[[entry]]
+fragment = "web-ui/agents/foundation-worker.md"
+target = "{{ agent_dir }}/agents/foundation-worker.md"
 merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "web-ui/.claude/agents/inspector.md"
-target = ".claude/agents/inspector.md"
+fragment = "web-ui/agents/inspector.md"
+target = "{{ agent_dir }}/agents/inspector.md"
 merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "web-ui/.claude/agents/planner.md"
-target = ".claude/agents/planner.md"
+fragment = "web-ui/agents/planner.md"
+target = "{{ agent_dir }}/agents/planner.md"
 merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "web-ui/.claude/agents/reviewer.md"
-target = ".claude/agents/reviewer.md"
+fragment = "web-ui/agents/reviewer.md"
+target = "{{ agent_dir }}/agents/reviewer.md"
 merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "web-ui/.claude/agents/standard-worker.md"
-target = ".claude/agents/standard-worker.md"
+fragment = "web-ui/agents/standard-worker.md"
+target = "{{ agent_dir }}/agents/standard-worker.md"
 merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "web-ui/.claude/rules/web-ui.md"
-target = ".claude/rules/web-ui.md"
+fragment = "web-ui/rules/web-ui.md"
+target = "{{ agent_dir }}/rules/web-ui.md"
 merge-type = "markdown-merge"
 render = true
 

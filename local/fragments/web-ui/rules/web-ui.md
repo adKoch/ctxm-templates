@@ -1,5 +1,5 @@
 # Web user interfaces
-On top of `.claude/rules/clean-code.md`. For the browser code of a single-page UI (for example Svelte or TypeScript).
+On top of `{{ agent_dir }}/rules/clean-code.md`. For the browser code of a single-page UI (for example Svelte or TypeScript).
 
 ## Safety
 1. Text from outside (names, file content, server messages) is shown as text, never as markup: no `{@html}`,
