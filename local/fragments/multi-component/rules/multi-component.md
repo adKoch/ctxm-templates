@@ -1,5 +1,5 @@
 # Systems of several components
-On top of `.claude/rules/clean-code.md`.
+On top of `{{ agent_dir }}/rules/clean-code.md`.
 
 ## Boundaries
 1. Hexagonal: the core holds the model and the logic and knows no adapter. It reaches outside only through ports
