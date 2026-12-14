@@ -1,20 +1,23 @@
 [template]
+format = 2
 description = "Delivering an art studio's models to a Godot game: accepted .glb files in ready/ under the project's contract, part names kept as nodes where the game needs them and mapped where meshes are joined, prefixed markers as extras keys or child nodes, a check-ready script reading a ready block in the piece README (loads, names, markers, size, budget), looks judged in the game's look. Variable: marker_prefix (default art_). Links art-studio."
 
 [variables]
+agent_dir = ".claude"
+instructions_file = "CLAUDE.md"
 marker_prefix = "art_"
 
 [[entry]]
-link = "art-studio@0.1.0"
+link = "art-studio@0.2.0"
 
 [[entry]]
-fragment = "art-godot-delivery/CLAUDE.md"
-target = "CLAUDE.md"
+fragment = "art-godot-delivery/instructions.md"
+target = "{{ instructions_file }}"
 merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "art-godot-delivery/.claude/agents/art-batch.md"
-target = ".claude/agents/art-batch.md"
+fragment = "art-godot-delivery/agents/art-batch.md"
+target = "{{ agent_dir }}/agents/art-batch.md"
 merge-type = "markdown-merge"
 render = true
