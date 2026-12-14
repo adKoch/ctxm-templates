@@ -1,60 +1,65 @@
 [template]
+format = 2
 description = "How code is written, any language: one purpose per function with no secondary effects, effects at the edges, readable names, a script-centred workflow, and few tests tagged by what they protect (behaviour, def, rule) behind a four-question gate. Links agents-metawork."
 
-[[entry]]
-link = "agents-metawork@0.2.0"
+[variables]
+agent_dir = ".claude"
+instructions_file = "CLAUDE.md"
 
 [[entry]]
-fragment = "coding/.claude/agents/foundation-worker.md"
-target = ".claude/agents/foundation-worker.md"
+link = "agents-metawork@0.3.0"
+
+[[entry]]
+fragment = "coding/agents/foundation-worker.md"
+target = "{{ agent_dir }}/agents/foundation-worker.md"
 merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "coding/.claude/agents/inspector.md"
-target = ".claude/agents/inspector.md"
+fragment = "coding/agents/inspector.md"
+target = "{{ agent_dir }}/agents/inspector.md"
 merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "coding/.claude/agents/librarian.md"
-target = ".claude/agents/librarian.md"
+fragment = "coding/agents/librarian.md"
+target = "{{ agent_dir }}/agents/librarian.md"
 merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "coding/.claude/agents/planner.md"
-target = ".claude/agents/planner.md"
+fragment = "coding/agents/planner.md"
+target = "{{ agent_dir }}/agents/planner.md"
 merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "coding/.claude/agents/problem-solver.md"
-target = ".claude/agents/problem-solver.md"
+fragment = "coding/agents/problem-solver.md"
+target = "{{ agent_dir }}/agents/problem-solver.md"
 merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "coding/.claude/agents/reviewer.md"
-target = ".claude/agents/reviewer.md"
+fragment = "coding/agents/reviewer.md"
+target = "{{ agent_dir }}/agents/reviewer.md"
 merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "coding/.claude/agents/standard-worker.md"
-target = ".claude/agents/standard-worker.md"
+fragment = "coding/agents/standard-worker.md"
+target = "{{ agent_dir }}/agents/standard-worker.md"
 merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "coding/CLAUDE.md"
-target = "CLAUDE.md"
+fragment = "coding/instructions.md"
+target = "{{ instructions_file }}"
 merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "coding/.claude/rules/clean-code.md"
-target = ".claude/rules/clean-code.md"
+fragment = "coding/rules/clean-code.md"
+target = "{{ agent_dir }}/rules/clean-code.md"
 merge-type = "markdown-merge"
 render = true
 

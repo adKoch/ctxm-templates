@@ -1,5 +1,5 @@
 ## Coding
-- Code rules are in `.claude/rules/clean-code.md`; the project's wiki points to it and never copies it.
+- Code rules are in `{{ agent_dir }}/rules/clean-code.md`; the project's wiki points to it and never copies it.
 - **Behaviours** are the things a user does in one interaction. They are glossary terms; a new, merged or retired
   behaviour enters only with an approved request set. Put the behaviours of the librarian's doc map into the request
   set; a role that needs one the set does not name comes back to you.
