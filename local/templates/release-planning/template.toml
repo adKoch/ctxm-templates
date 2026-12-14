@@ -1,18 +1,23 @@
 [template]
+format = 2
 description = "Release-based planning: one plan per release, milestones ending in the release-tester's milestone test, the final test, RC records with an acceptance checklist, SemVer tags. Links agents-metawork."
 
-[[entry]]
-link = "agents-metawork@0.2.0"
+[variables]
+agent_dir = ".claude"
+instructions_file = "CLAUDE.md"
 
 [[entry]]
-fragment = "release-planning/.claude/agents/release-tester.md"
-target = ".claude/agents/release-tester.md"
+link = "agents-metawork@0.3.0"
+
+[[entry]]
+fragment = "release-planning/agents/release-tester.md"
+target = "{{ agent_dir }}/agents/release-tester.md"
 merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "release-planning/.claude/agents/inspector.md"
-target = ".claude/agents/inspector.md"
+fragment = "release-planning/agents/inspector.md"
+target = "{{ agent_dir }}/agents/inspector.md"
 merge-type = "markdown-merge"
 render = true
 
@@ -29,7 +34,7 @@ merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "release-planning/CLAUDE.md"
-target = "CLAUDE.md"
+fragment = "release-planning/instructions.md"
+target = "{{ instructions_file }}"
 merge-type = "markdown-merge"
 render = true
