@@ -1,14 +1,19 @@
 [template]
+format = 2
 description = "Network-facing work in itil: loopback servers on fixed ports and abuse-case runs reserved, boundary items tagged, the owner's boundary decisions tagged owner. Links network-security and itil."
 
-[[entry]]
-link = "network-security@0.2.1"
+[variables]
+agent_dir = ".claude"
+instructions_file = "CLAUDE.md"
 
 [[entry]]
-link = "itil@0.2.0"
+link = "network-security@0.3.0"
 
 [[entry]]
-fragment = "network-security-itil/CLAUDE.md"
-target = "CLAUDE.md"
+link = "itil@0.3.0"
+
+[[entry]]
+fragment = "network-security-itil/instructions.md"
+target = "{{ instructions_file }}"
 merge-type = "markdown-merge"
 render = true
