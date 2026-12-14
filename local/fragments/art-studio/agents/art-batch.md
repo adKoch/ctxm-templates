@@ -13,9 +13,9 @@ and its folder.
 ## You make
 - Only your piece, only in its folder: its README (what it is, the parts list: one line per part with its name, what
   it is and its size; its size in triangles and parts) and its source (`make.py` or the files that made it).
-- In **named parts** (CLAUDE.md, "Named parts"): each part built by its own function, named the same in the model and
+- In **named parts** ({{ instructions_file }}, "Named parts"): each part built by its own function, named the same in the model and
   the README, so it can be viewed alone and exploded in its place.
-- Follow CLAUDE.md's "Sources and references": no copied geometry or images.
+- Follow {{ instructions_file }}'s "Sources and references": no copied geometry or images.
 
 ## You check
 Build it and render it with the project's scripts inside `nix develop`, look at the images and fix what is plainly

@@ -1,25 +1,28 @@
 [template]
+format = 2
 description = "An art studio for one game: the main session works directly and the owner is the only judge of looks; work built in named parts, each viewable alone; one artifact per piece or series updated in place with the owner's markup notes; one art-batch agent per piece of a series; references without geometry; decisions and short notes. Variables: game_name, game_repo (default ../source), model_batch. Links ctxm and nix."
 
 [variables]
+agent_dir = ".claude"
+instructions_file = "CLAUDE.md"
 game_name = "the game"
 game_repo = "../source"
 model_batch = "claude-opus-5-5"
 
 [[entry]]
-link = "ctxm@0.2.0"
+link = "ctxm@0.3.0"
 
 [[entry]]
-link = "nix@0.1.0"
+link = "nix@0.2.0"
 
 [[entry]]
-fragment = "art-studio/CLAUDE.md"
-target = "CLAUDE.md"
+fragment = "art-studio/instructions.md"
+target = "{{ instructions_file }}"
 merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-fragment = "art-studio/.claude/agents/art-batch.md"
-target = ".claude/agents/art-batch.md"
+fragment = "art-studio/agents/art-batch.md"
+target = "{{ agent_dir }}/agents/art-batch.md"
 merge-type = "markdown-merge"
 render = true
