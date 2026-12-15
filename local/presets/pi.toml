@@ -1,0 +1,6 @@
+[preset]
+description = "Pi coding agent paths (AGENTS.md, .pi/)"
+
+[variables]
+agent_dir = ".pi"
+instructions_file = "AGENTS.md"

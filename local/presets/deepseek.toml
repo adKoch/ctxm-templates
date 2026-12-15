@@ -1,0 +1,9 @@
+[preset]
+description = "DeepSeek model tier assignments (tinfoil/deepseek-v4-1-flash)"
+
+[variables]
+model_foundation = "tinfoil/deepseek-v4-1-flash"
+model_standard = "tinfoil/deepseek-v4-1-flash"
+model_strong = "tinfoil/deepseek-v4-1-flash"
+model_inspector = "tinfoil/deepseek-v4-1-flash"
+model_batch = "tinfoil/deepseek-v4-1-flash"

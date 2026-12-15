@@ -1,0 +1,6 @@
+[preset]
+description = "OpenCode paths (AGENTS.md, .opencode/)"
+
+[variables]
+agent_dir = ".opencode"
+instructions_file = "AGENTS.md"
