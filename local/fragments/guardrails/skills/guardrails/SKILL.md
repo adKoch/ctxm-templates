@@ -21,22 +21,28 @@ Unless another template (such as `guardrails-itil`) maps guardrails onto a track
 ## 2. Capturing a newly discovered misfit
 Whenever an output or outcome is unacceptable despite all existing guardrails being `safe`:
 1. Record the **misfit**: what was observed, why it is unacceptable, what change or activity revealed it, and its scope.
-2. Decide with the owner whether this is a one-off anomaly (dismiss with rationale) or a recurring failure mode to
-   encode as a guardrail.
+2. Triage agent-side whether it is a one-off anomaly (dismiss with rationale) or a recurring failure mode to encode as
+   a guardrail.
 
 ## 3. Encoding a new guardrail & running the mandatory audit
 Before marking a new guardrail `active`:
 1. Specify **scope**, **measurement**, **direction** (`below` or `above`), **red line**, **safety margin**, and
    **rationale**.
-2. List every existing `active` guardrail in the same scope (and any scope known to trade off against it).
-3. Audit each related guardrail:
-   - Does the new metric reveal that an existing guardrail is actually two distinct concerns? **Split** it.
-   - Does the new metric make an older guardrail redundant? **Merge or retire** the older one.
-   - Do two guardrails now pull in opposite directions so the feasible region is too narrow? **Recalibrate** thresholds
-     with the owner and document the trade-off.
-4. Activate the new guardrail and update the register.
+2. **Run the measurement once** to establish a real baseline value; never activate an unbaselined guardrail.
+3. Have a **checker role** (independent of the blocked worker) verify that the measurement reflects the real failure
+   mode and the thresholds are grounded in the baseline or a hard system limit.
+4. List every existing `active` guardrail in the same scope (and any scope known to trade off against it) and audit:
+   - **Split** an existing guardrail that conflates two distinct concerns.
+   - **Merge or retire** a guardrail made redundant by the new one.
+   - **Recalibrate** conflicting thresholds and document the trade-off (escalate to the owner in plain language only if
+     the conflict is a genuine product trade-off).
+5. Activate the new guardrail and update the register.
 
-## 4. Recalibrating or retiring a guardrail
-- Propose the change to the owner with: current thresholds, proposed thresholds, evidence of why the old boundary is
-  wrong or obsolete, and any conflicting guardrails.
+## 4. Handling metric incidents (recalibrating, fixing, or retiring)
+- **Valid breach:** fix the product, not the threshold, and re-measure back into `safe` or `warning`.
+- **Broken, flaky, or nonsensical metric:** log a metric incident and **quarantine** the guardrail in audit state so it
+  does not falsely block unrelated work. Diagnose and fix the measurement, or propose a recalibration/retirement with
+  evidence; a checker role verifies the change before returning it to `active` or `retired`.
+- **Conflicting or dead guardrails:** move conflicting or persistently unmeasured guardrails to audit; prune or fix
+  agent-side and escalate only genuine product trade-offs to the owner in plain language.
 - Record the decision and rationale in the guardrail's history; never delete past guardrails silently.
