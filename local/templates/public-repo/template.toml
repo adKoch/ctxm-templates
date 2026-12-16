@@ -1,0 +1,31 @@
+[template]
+format = 2
+description = "A repo strangers can read: the signals that show it is alive (a pushed last commit, released tags that exist on the remote, a README first screen, a quickstart run from a fresh clone, answered issues) with their maximum age, a licensed tree, and no claim that ages. Rules, a skill with the checks, and an inspector hunk. Links nothing; release-planning sets the cadence it assumes."
+
+[variables]
+agent_dir = ".claude"
+instructions_file = "CLAUDE.md"
+
+[[entry]]
+fragment = "public-repo/instructions.md"
+target = "{{ instructions_file }}"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "public-repo/rules/public-repo.md"
+target = "{{ agent_dir }}/rules/public-repo.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "public-repo/skills/public-repo/SKILL.md"
+target = "{{ agent_dir }}/skills/public-repo/SKILL.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "public-repo/agents/inspector.md"
+target = "{{ agent_dir }}/agents/inspector.md"
+merge-type = "markdown-merge"
+render = true
