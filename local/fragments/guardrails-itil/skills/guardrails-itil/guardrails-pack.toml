@@ -132,12 +132,12 @@ dismissed = ["disposition_notes"]
 [[views]]
 key = "guardrails_breached"
 name = "Breached guardrails"
-description = "Active or pending-audit guardrails past their red line (hard gate)."
+description = "Active guardrails past their red line (hard gate; quarantined metrics live in guardrails_needs_audit)."
 columns = [{ field = "current_value" }, { field = "red_line" }, { field = "unit" }, { builtin = "scope" }]
 
 [views.query]
 types = ["guardrail"]
-states = ["active", "needs_audit"]
+states = ["active"]
 
 [[views.query.conditions]]
 test = { eq = "breached" }
