@@ -17,6 +17,9 @@ comm -13 <(git ls-remote --tags origin | awk '{print $2}' | sed 's|refs/tags/||'
          <(git tag | sort -u)              # tags that never reached the remote
 gh repo view --json pushedAt,visibility,licenseInfo   # last push, visibility, license
 gh issue list --state open --limit 50      # issues waiting for an answer
+gh api "repos/{owner}/{repo}/private-vulnerability-reporting"   # must be enabled if SECURITY.md links advisories
+gh api "repos/{owner}/{repo}" --jq '.security_and_analysis'     # secret_scanning & push_protection
+gh api "repos/{owner}/{repo}/vulnerability-alerts" -i | head -1 # 204 = Dependabot alerts enabled
 ```
 
 Then, for every version named in a template, README or doc: does its tag appear in `git ls-remote --tags origin`? A

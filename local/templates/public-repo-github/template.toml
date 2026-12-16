@@ -1,0 +1,56 @@
+[template]
+format = 2
+description = "GitHub community and problem-reporting layer for a public repository: SECURITY.md, CONTRIBUTING.md, issue templates (bug report, feature request, Discussions/Security links), PR template, and an instructions section naming the repo URL and where to report problems. Variables: project_name, repo_url, supported_version, license_name, agent_dir, instructions_file. Links public-repo."
+
+[variables]
+agent_dir = ".claude"
+instructions_file = "CLAUDE.md"
+project_name = "my-project"
+repo_url = "https://github.com/owner/repo"
+supported_version = "0.1.x"
+license_name = "Apache License, Version 2.0"
+
+[[entry]]
+fragment = "public-repo-github/instructions.md"
+target = "{{ instructions_file }}"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "public-repo-github/SECURITY.md"
+target = "SECURITY.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "public-repo-github/CONTRIBUTING.md"
+target = "CONTRIBUTING.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "public-repo-github/.github/ISSUE_TEMPLATE/config.yml"
+target = ".github/ISSUE_TEMPLATE/config.yml"
+merge-type = "replace"
+render = true
+
+[[entry]]
+fragment = "public-repo-github/.github/ISSUE_TEMPLATE/bug_report.yml"
+target = ".github/ISSUE_TEMPLATE/bug_report.yml"
+merge-type = "replace"
+render = true
+
+[[entry]]
+fragment = "public-repo-github/.github/ISSUE_TEMPLATE/feature_request.yml"
+target = ".github/ISSUE_TEMPLATE/feature_request.yml"
+merge-type = "replace"
+render = true
+
+[[entry]]
+fragment = "public-repo-github/.github/PULL_REQUEST_TEMPLATE.md"
+target = ".github/PULL_REQUEST_TEMPLATE.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+link = "public-repo@0.2.0"

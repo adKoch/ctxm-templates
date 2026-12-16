@@ -4,4 +4,5 @@ say what this is, for whom and how to run it; a documented command never run fro
 tag is not on the remote; a version named in a template, badge or doc that no pushed tag resolves; a table or version
 list edited by hand instead of regenerated; a claim that ages ("actively maintained", dates, "coming soon"); a tree
 without a license or a README that does not name it; a link or image that does not resolve; a secret or a private name
-entering the tree or its history. Say what could not be checked without the remote.
+entering the tree or its history; missing `SECURITY.md` or overly broad `permissions:` in CI workflows. Say what could
+not be checked without the remote.

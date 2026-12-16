@@ -3,3 +3,6 @@ contact_links:
   - name: Workflow Discussions & Q&A
     url: https://github.com/adKoch/ctxm-templates/discussions
     about: Discuss AI workflows, showcase setups, or ask questions about templates and presets.
+  - name: Security Vulnerability Report
+    url: https://github.com/adKoch/ctxm-templates/security/advisories/new
+    about: Report a security issue in a template, hook, or fragment privately.

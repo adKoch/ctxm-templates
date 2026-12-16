@@ -42,7 +42,7 @@ Templates use `ctxm` format 2: tool-specific paths (`agent_dir`, `instructions_f
 - **Engineering rules** (`coding`, `rust`, `cli`, `multi-component`, `network-security`, `nix`, `web-ui`) — language-agnostic clean code, Rust, CLI contracts, multi-component architecture, loopback/network security, Nix flakes, and browser UIs.
 - **ITIL work-tracking layers** (`itil`, `agents-itil`, `release-itil`, `guardrails-itil`, `multi-component-itil`, `network-security-itil`, `web-ui-itil`, `godot-itil`, `godot-csharp-itil`, `game-itil`, `game-itil-csharp`) — pairs agent workflows and shared-resource reservations with [`itil-mngr`](https://github.com/adKoch/itil-mngr).
 - **Game & art workflows** (`godot`, `godot-csharp`, `game-code`, `game-code-csharp`, `art-studio`, `art-godot-delivery`) — Godot 4 (GDScript and C#/.NET), feel/play-session loops, and 3D art delivery.
-- **Public presence** (`public-repo`) — auditable signals, rules, and stranger-test checks for public repositories.
+- **Public presence** (`public-repo`, `public-repo-github`) — auditable signals, security hygiene, stranger-test checks, and parameterized GitHub community/reporting files (`SECURITY.md`, `CONTRIBUTING.md`, issue/PR templates).
 
 Run `ctxm templates` for the live list and `ctxm show <template>` for each template's entries, links, and released versions.
 
@@ -56,6 +56,7 @@ Run `ctxm templates` for the live list and `ctxm show <template>` for each templ
 
 - **Discuss workflows & ideas:** [GitHub Discussions](https://github.com/adKoch/ctxm-templates/discussions) — share how you structure AI workflows, ask questions, or propose new template patterns.
 - **Report a bug or broken template:** [GitHub Issues](https://github.com/adKoch/ctxm-templates/issues).
+- **Report a security issue:** see [SECURITY.md](SECURITY.md) (private [GitHub Security Advisories](https://github.com/adKoch/ctxm-templates/security/advisories/new)).
 - **Contribute:** see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License

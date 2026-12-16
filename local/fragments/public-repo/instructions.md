@@ -23,6 +23,9 @@
   "coming soon". A finished repo says so and is archived.
 - **A public tree without a license is all rights reserved.** The license is present before the repo is flipped, and the
   README names it.
+- **Public security hygiene:** keep `SECURITY.md` in the root, enable private vulnerability reporting (so advisory links
+  work), secret scanning with push protection, and dependency vulnerability alerts, and use minimal `permissions:` in CI
+  workflows.
 - **The stranger test** precedes any push that touches a README, docs, a release or the license: a fresh clone in a
   temporary directory, only the documented commands, then the first screen read as someone who has never seen the repo.
 - Full rules: `{{ agent_dir }}/rules/public-repo.md`. Procedure and commands: the `public-repo` skill.

@@ -11,3 +11,7 @@
 - A shared resource (a test database, a port, a device, a runner) is used only under a reservation: `itil reserve`
   before, `itil release` after. Exit code 3 means someone else holds it: wait or say so, never use it anyway.
 - Never edit or delete the database file directly, and never set `ITIL_NOW` outside tests.
+- `itil` is maintained in a dedicated public repository (`https://github.com/adKoch/itil-mngr`). If you hit a bug or
+  missing behavior in the `itil` tool itself, do not silently work around it: report it at
+  `https://github.com/adKoch/itil-mngr/issues` (workflow questions at `.../discussions`, security issues privately at
+  `.../security/advisories/new`).
