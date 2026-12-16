@@ -8,7 +8,7 @@ instructions_file = "CLAUDE.md"
 marker_prefix = "art_"
 
 [[entry]]
-link = "art-studio@0.2.0"
+link = "art-studio@0.2.1"
 
 [[entry]]
 fragment = "art-godot-delivery/instructions.md"

@@ -13,7 +13,7 @@ link = "game-code@0.2.0"
 link = "release-itil@0.2.0"
 
 [[entry]]
-link = "godot-itil@0.2.0"
+link = "godot-itil@0.2.1"
 
 [[entry]]
 fragment = "game-itil/instructions.md"
