@@ -7,7 +7,7 @@ agent_dir = ".claude"
 instructions_file = "CLAUDE.md"
 
 [[entry]]
-link = "release-planning@0.4.0"
+link = "release-planning@0.4.1"
 
 [[entry]]
 link = "agents-itil@0.3.2"

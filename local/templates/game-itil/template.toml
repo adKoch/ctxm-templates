@@ -10,7 +10,7 @@ instructions_file = "CLAUDE.md"
 link = "game-code@0.2.0"
 
 [[entry]]
-link = "release-itil@0.2.1"
+link = "release-itil@0.2.2"
 
 [[entry]]
 link = "godot-itil@0.2.1"
