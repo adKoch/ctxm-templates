@@ -38,6 +38,36 @@ This repository dogfoods `ctxm` on itself with both the `gemini` and `claude` pr
 
 Templates use `ctxm` format 2: tool-specific paths (`agent_dir`, `instructions_file`) and model tiers are variables filled by composable presets in `local/presets/` (`claude`, `gemini`, `chatgpt`, `opencode`, `pi`, `deepseek`), so the same workflow applies cleanly to different AI coding tools — or several side by side in one repo.
 
+### How the 3 repos work together
+
+```mermaid
+flowchart LR
+  subgraph Lib["ctxm-templates (this library)"]
+    T["Templates & fragments\n(ctxm, itil, agents-base, coding,\nrust, cli, web-ui, public-repo, ...)"]
+    P["Presets\n(claude, gemini, chatgpt,\nopencode, pi, deepseek)"]
+  end
+
+  CTXM["ctxm CLI & Web UI\n(format-aware 3-way merge)"]
+  ITIL["itil-mngr CLI\n(local SQLite work & reservations)"]
+
+  subgraph Repo["Your Project Repository"]
+    OUT["CLAUDE.md / GEMINI.md / AGENTS.md\n.claude/ / .gemini/ / .codex/\nrules, skills, hooks, agents"]
+    DB["Local itil DB\n(requests, tasks, defects, reservations)"]
+  end
+
+  T --> CTXM
+  P --> CTXM
+  CTXM -->|"ctxm apply / update"| OUT
+  ITIL -->|"itil status / reserve"| DB
+  OUT -. "*-itil templates" .-> ITIL
+```
+
+1. **[`ctxm`](https://github.com/adKoch/ctxm)** renders and 3-way merges templates + presets from this library into any project repository while keeping project-specific rules in an isolated `.ctxm/own/` layer.
+2. **`ctxm-templates`** (this repo) holds the reusable building blocks — engineering rules, multi-agent roles, public-repo hygiene, and ITIL process layers.
+3. **[`itil-mngr`](https://github.com/adKoch/itil-mngr)** backs the `*-itil` templates with a local SQLite database for structured work records (requests, tasks, defects, releases) and shared-resource reservations across concurrent agent sessions.
+
+### Template families
+
 - **Core & agent workflows** (`ctxm`, `agents-base`, `agents-metawork`, `release-planning`, `guardrails`) — managed-file guard hooks, multi-role agent teams (planner, workers, inspector, reviewer, problem-solver, librarian), release planning, and engineering guardrails.
 - **Engineering rules** (`coding`, `rust`, `cli`, `multi-component`, `network-security`, `nix`, `web-ui`) — language-agnostic clean code, Rust, CLI contracts, multi-component architecture, loopback/network security, Nix flakes, and browser UIs.
 - **ITIL work-tracking layers** (`itil`, `agents-itil`, `release-itil`, `guardrails-itil`, `multi-component-itil`, `network-security-itil`, `web-ui-itil`, `godot-itil`, `godot-csharp-itil`, `game-itil`, `game-itil-csharp`) — pairs agent workflows and shared-resource reservations with [`itil-mngr`](https://github.com/adKoch/itil-mngr).
