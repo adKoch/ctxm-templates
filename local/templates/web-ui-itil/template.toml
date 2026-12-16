@@ -10,7 +10,7 @@ instructions_file = "CLAUDE.md"
 link = "web-ui@0.2.0"
 
 [[entry]]
-link = "itil@0.3.0"
+link = "itil@0.4.0"
 
 [[entry]]
 fragment = "web-ui-itil/instructions.md"

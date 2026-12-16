@@ -10,7 +10,7 @@ instructions_file = "CLAUDE.md"
 link = "guardrails@0.1.0"
 
 [[entry]]
-link = "itil@0.3.0"
+link = "itil@0.4.0"
 
 [[entry]]
 fragment = "guardrails-itil/instructions.md"

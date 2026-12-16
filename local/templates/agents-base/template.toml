@@ -72,4 +72,4 @@ target = ".gitignore"
 merge-type = "append-unique"
 
 [[entry]]
-link = "ctxm@0.3.0"
+link = "ctxm@0.4.0"

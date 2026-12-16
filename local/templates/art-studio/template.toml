@@ -10,7 +10,7 @@ game_repo = "../source"
 model_batch = "claude-opus-5-5"
 
 [[entry]]
-link = "ctxm@0.3.0"
+link = "ctxm@0.4.0"
 
 [[entry]]
 link = "nix@0.2.0"
