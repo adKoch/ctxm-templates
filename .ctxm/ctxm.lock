@@ -1,0 +1,152 @@
+version = 9
+ctxm_version = "0.9.0"
+folders = [".claude", ".claude/agents", ".claude/hooks", ".claude/rules", ".claude/skills", ".claude/skills/ctxm", ".claude/skills/public-repo", ".gemini", ".gemini/agents", ".gemini/hooks", ".gemini/rules", ".gemini/skills", ".gemini/skills/ctxm", ".gemini/skills/public-repo"]
+
+[values]
+
+[[templates]]
+name = "ctxm"
+source = "local"
+version = "0.3.0"
+commit = "f06ded63e2776a2b99b54ebb0513b3ec39ff62ed"
+presets = ["gemini"]
+
+[[templates]]
+name = "ctxm"
+source = "local"
+version = "0.3.0"
+commit = "f06ded63e2776a2b99b54ebb0513b3ec39ff62ed"
+presets = ["claude"]
+
+[[templates]]
+name = "public-repo"
+source = "local"
+version = "0.1.0"
+commit = "ed7b1990a8acd43b06cef18a4caf911d92b74fe1"
+presets = ["gemini"]
+
+[[templates]]
+name = "public-repo"
+source = "local"
+version = "0.1.0"
+commit = "ed7b1990a8acd43b06cef18a4caf911d92b74fe1"
+presets = ["claude"]
+
+[[files]]
+path = ".claude/agents/inspector.md"
+templates = ["public-repo(claude)"]
+merge_type = "markdown-merge"
+executable = false
+base = false
+
+[[files]]
+path = ".claude/hooks/ctxm-guard.sh"
+templates = ["ctxm(claude)"]
+merge_type = "replace"
+executable = false
+base = false
+
+[[files]]
+path = ".claude/rules/public-repo.md"
+templates = ["public-repo(claude)"]
+merge_type = "markdown-merge"
+executable = false
+base = false
+
+[[files]]
+path = ".claude/rules/template-authoring.md"
+templates = ["."]
+merge_type = "markdown-merge"
+executable = false
+base = false
+
+[[files]]
+path = ".claude/settings.json"
+templates = ["ctxm(claude)"]
+merge_type = "json-merge"
+executable = false
+base = false
+
+[[files]]
+path = ".claude/skills/ctxm/SKILL.md"
+templates = ["ctxm(claude)"]
+merge_type = "markdown-merge"
+executable = false
+base = false
+
+[[files]]
+path = ".claude/skills/public-repo/SKILL.md"
+templates = ["public-repo(claude)"]
+merge_type = "markdown-merge"
+executable = false
+base = false
+
+[[files]]
+path = ".gemini/agents/inspector.md"
+templates = ["public-repo(gemini)"]
+merge_type = "markdown-merge"
+executable = false
+base = false
+
+[[files]]
+path = ".gemini/hooks/ctxm-guard.sh"
+templates = ["ctxm(gemini)"]
+merge_type = "replace"
+executable = false
+base = false
+
+[[files]]
+path = ".gemini/rules/public-repo.md"
+templates = ["public-repo(gemini)"]
+merge_type = "markdown-merge"
+executable = false
+base = false
+
+[[files]]
+path = ".gemini/rules/template-authoring.md"
+templates = ["."]
+merge_type = "markdown-merge"
+executable = false
+base = false
+
+[[files]]
+path = ".gemini/settings.json"
+templates = ["ctxm(gemini)"]
+merge_type = "json-merge"
+executable = false
+base = false
+
+[[files]]
+path = ".gemini/skills/ctxm/SKILL.md"
+templates = ["ctxm(gemini)"]
+merge_type = "markdown-merge"
+executable = false
+base = false
+
+[[files]]
+path = ".gemini/skills/public-repo/SKILL.md"
+templates = ["public-repo(gemini)"]
+merge_type = "markdown-merge"
+executable = false
+base = false
+
+[[files]]
+path = ".gitignore"
+templates = ["."]
+merge_type = "append-unique"
+executable = false
+base = false
+
+[[files]]
+path = "CLAUDE.md"
+templates = ["ctxm(claude)", "public-repo(claude)", "."]
+merge_type = "markdown-merge"
+executable = false
+base = false
+
+[[files]]
+path = "GEMINI.md"
+templates = ["ctxm(gemini)", "public-repo(gemini)", "."]
+merge_type = "markdown-merge"
+executable = false
+base = false

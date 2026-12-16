@@ -1,0 +1,18 @@
+name: Template or preset suggestion
+description: Propose a new template, preset, or improvement to an existing workflow
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Proposal
+      description: What workflow, rule set, or tool preset would you like to add or improve?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Use case
+      description: How does this fit into an AI-assisted workflow or combine with existing templates?
+    validations:
+      required: false

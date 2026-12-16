@@ -1,0 +1,27 @@
+name: Template bug or broken reference
+description: Report a rendering issue, broken link, or defect in a template, fragment, or preset
+labels: ["bug"]
+body:
+  - type: input
+    id: template
+    attributes:
+      label: Template or preset name
+      placeholder: e.g. public-repo@0.1.0, presets/gemini.toml
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue and include any ctxm error output.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ctxm show ...
+        2. ctxm apply ...
+    validations:
+      required: false

@@ -1,0 +1,26 @@
+version = 1
+
+[[own]]
+target = "GEMINI.md"
+merge_type = "markdown-merge"
+render = false
+
+[[own]]
+target = "CLAUDE.md"
+merge_type = "markdown-merge"
+render = false
+
+[[own]]
+target = ".gemini/rules/template-authoring.md"
+merge_type = "markdown-merge"
+render = false
+
+[[own]]
+target = ".claude/rules/template-authoring.md"
+merge_type = "markdown-merge"
+render = false
+
+[[own]]
+target = ".gitignore"
+merge_type = "append-unique"
+render = false
