@@ -10,7 +10,7 @@ instructions_file = "CLAUDE.md"
 link = "release-planning@0.4.0"
 
 [[entry]]
-link = "agents-itil@0.3.1"
+link = "agents-itil@0.3.2"
 
 [[entry]]
 fragment = "release-itil/instructions.md"
