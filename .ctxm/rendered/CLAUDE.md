@@ -7,6 +7,10 @@
 - `.ctxm/` is ctxm's own state: never touch it. `ctxm/` is the agents' folder.
 - Only main runs ctxm commands that write (`apply`, `update`, `unapply`, `resolve`, `draft`), always after showing the
   owner the plan or the draft; every other role only reads (`status`, `diff`, `draft show`). How: the `ctxm` skill.
+- `ctxm` is maintained in a dedicated public repository (`https://github.com/adKoch/ctxm`; template library at
+  `https://github.com/adKoch/ctxm-templates`). If you hit a bug or missing behavior in `ctxm` itself, do not silently
+  work around it: report it at `https://github.com/adKoch/ctxm/issues` (workflow questions at `.../discussions`,
+  security issues privately at `.../security/advisories/new`).
 
 ## Public presence
 - Strangers read this repo: colleagues, friends, and people deciding whether to trust or hire the owner. What they can
@@ -33,6 +37,9 @@
   "coming soon". A finished repo says so and is archived.
 - **A public tree without a license is all rights reserved.** The license is present before the repo is flipped, and the
   README names it.
+- **Public security hygiene:** keep `SECURITY.md` in the root, enable private vulnerability reporting (so advisory links
+  work), secret scanning with push protection, and dependency vulnerability alerts, and use minimal `permissions:` in CI
+  workflows.
 - **The stranger test** precedes any push that touches a README, docs, a release or the license: a fresh clone in a
   temporary directory, only the documented commands, then the first screen read as someone who has never seen the repo.
 - Full rules: `.claude/rules/public-repo.md`. Procedure and commands: the `public-repo` skill.

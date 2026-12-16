@@ -31,3 +31,6 @@ the machine; the commands are in the `public-repo` skill.
     finished. Both are honest; a stale page is not.
 14. **The set stays one set.** Repos that belong together name each other in one line, so a reader arriving at any one
     of them finds the rest.
+15. **Public security hygiene is enabled, not assumed.** Keep `SECURITY.md` in the root; enable private vulnerability
+    reporting (otherwise `.../security/advisories/new` links fail), secret scanning with push protection, and dependency
+    vulnerability alerts; and set minimal `permissions:` in CI workflows.

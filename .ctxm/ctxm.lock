@@ -7,29 +7,29 @@ folders = [".claude", ".claude/agents", ".claude/hooks", ".claude/rules", ".clau
 [[templates]]
 name = "ctxm"
 source = "local"
-version = "0.3.0"
-commit = "f06ded63e2776a2b99b54ebb0513b3ec39ff62ed"
+version = "0.4.0"
+commit = "546a0602e59347254fa1877ea5fe3f6adc03c712"
 presets = ["gemini"]
 
 [[templates]]
 name = "ctxm"
 source = "local"
-version = "0.3.0"
-commit = "f06ded63e2776a2b99b54ebb0513b3ec39ff62ed"
+version = "0.4.0"
+commit = "546a0602e59347254fa1877ea5fe3f6adc03c712"
 presets = ["claude"]
 
 [[templates]]
 name = "public-repo"
 source = "local"
-version = "0.1.0"
-commit = "ed7b1990a8acd43b06cef18a4caf911d92b74fe1"
+version = "0.2.0"
+commit = "0349b6608089069bad13da1c0144055492a1683a"
 presets = ["gemini"]
 
 [[templates]]
 name = "public-repo"
 source = "local"
-version = "0.1.0"
-commit = "ed7b1990a8acd43b06cef18a4caf911d92b74fe1"
+version = "0.2.0"
+commit = "0349b6608089069bad13da1c0144055492a1683a"
 presets = ["claude"]
 
 [[files]]
