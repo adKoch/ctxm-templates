@@ -7,13 +7,13 @@ agent_dir = ".claude"
 instructions_file = "CLAUDE.md"
 
 [[entry]]
-link = "game-code-csharp@0.2.1"
+link = "game-code-csharp@0.2.2"
 
 [[entry]]
 link = "release-itil@0.2.3"
 
 [[entry]]
-link = "godot-csharp-itil@0.2.1"
+link = "godot-csharp-itil@0.2.2"
 
 [[entry]]
 fragment = "game-itil/instructions.md"
