@@ -1,6 +1,6 @@
 [template]
 format = 2
-description = "Delivering an art studio's models to a Godot game: accepted .glb files in ready/ under the project's contract, part names kept as nodes where the game needs them and mapped where meshes are joined, prefixed markers as extras keys or child nodes, a check-ready script reading a ready block in the piece README (loads, names, markers, size, budget), looks judged in the game's look. Variable: marker_prefix (default art_). Links art-studio."
+description = "Iterative delivery of an art studio's 2D and 3D assets to a Godot game: milestone promotion into ready/ (never final—re-iteration preserves the game contract by default), part names kept as nodes where the game needs them and mapped when meshes join or parts subdivide for feedback, prefixed markers as extras keys or child nodes, scripts/check-ready.sh reading a ready block in the piece README (loads, names, markers, clips, size, budget), in-game look renders read from game_repo, and revisioned ready/index/ manifests. Variables: marker_prefix (default art_); inherits game_name, game_repo, model_batch from art-studio. Links art-studio."
 
 [variables]
 agent_dir = ".claude"
@@ -8,7 +8,7 @@ instructions_file = "CLAUDE.md"
 marker_prefix = "art_"
 
 [[entry]]
-link = "art-studio@0.2.1"
+link = "art-studio@0.3.0"
 
 [[entry]]
 fragment = "art-godot-delivery/instructions.md"
@@ -17,7 +17,19 @@ merge-type = "markdown-merge"
 render = true
 
 [[entry]]
+fragment = "art-godot-delivery/rules/art-godot-delivery.md"
+target = "{{ agent_dir }}/rules/art-godot-delivery.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
 fragment = "art-godot-delivery/agents/art-batch.md"
 target = "{{ agent_dir }}/agents/art-batch.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "art-godot-delivery/ctxm/outlines/art-godot-delivery.md"
+target = "ctxm/outlines/art-godot-delivery.md"
 merge-type = "markdown-merge"
 render = true
