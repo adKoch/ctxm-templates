@@ -10,7 +10,7 @@ instructions_file = "CLAUDE.md"
 link = "release-planning@0.4.1"
 
 [[entry]]
-link = "godot@0.2.0"
+link = "godot@0.2.1"
 
 [[entry]]
 fragment = "game-code/agents/foundation-worker.md"

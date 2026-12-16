@@ -7,10 +7,10 @@ agent_dir = ".claude"
 instructions_file = "CLAUDE.md"
 
 [[entry]]
-link = "game-code@0.2.0"
+link = "game-code@0.2.1"
 
 [[entry]]
-link = "release-itil@0.2.2"
+link = "release-itil@0.2.3"
 
 [[entry]]
 link = "godot-itil@0.2.1"
