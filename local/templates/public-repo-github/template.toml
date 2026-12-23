@@ -53,4 +53,4 @@ merge-type = "markdown-merge"
 render = true
 
 [[entry]]
-link = "public-repo@0.2.0"
+link = "public-repo@0.3.0"
