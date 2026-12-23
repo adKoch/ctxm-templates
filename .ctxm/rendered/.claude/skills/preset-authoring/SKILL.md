@@ -24,7 +24,7 @@ Keep tool-path presets and model-tier presets composable (for example `-p claude
 
 ### 1. Google Antigravity CLI (`antigravity-cli`) & App (`antigravity-app`)
 
-- **Preset values:** `agent_dir = ".agents"`, `instructions_file = "GEMINI.md"`, `tool_format = "antigravity"`, `hooks_file = "hooks.json"`, model tiers `pro` / `flash`.
+- **Preset values:** `agent_dir = ".agents"`, `instructions_file = "GEMINI.md"`, `tool_format = "antigravity"`, `hooks_file = "hooks.json"`, and explicit Carbon/Neon model tiers (see table below).
 - **Root instructions:** `GEMINI.md` or `AGENTS.md` (and `.agents/GEMINI.md` / `.agents/AGENTS.md`) are always active without frontmatter.
 - **Skills:** `.agents/skills/<name>/SKILL.md` (scanned one level deep). Requires YAML frontmatter with `name` and `description`.
 - **Rules (`.agents/rules/*.md`):**
@@ -65,7 +65,13 @@ Keep tool-path presets and model-tier presets composable (for example `-p claude
 - **Custom subagents (`.agents/agents/<name>.md` or `<name>/agent.md`):**
   - Requires YAML frontmatter with `name` and `description` (files without frontmatter — such as section-only hunks applied without a base agent template — are ignored).
   - `tools` must be a YAML list of exact Antigravity tool names (`read_file`, `edit_file`, `write_file`, `run_command`, `send_message`). **Never** put Claude Code tool names (`Read, Grep, Glob`) in Antigravity subagent `tools`: unmapped tool names can hang the subagent.
-  - Supported model tiers: `inherit`, `flash`, `pro`.
+  - **Model tier mapping (explicit Carbon / Neon split):** Do not collapse everything into `pro` / `flash` (otherwise `pro` uses only Neon and never distinguishes Carbon from Neon). Map the standard tier variables explicitly using the exact `invoke_subagent` `Model` names, and instruct `main` to pass each role's `model:` value explicitly to `invoke_subagent` (not `inherit`):
+
+    | Claude tier (template default) | Antigravity model | Preset variable(s) | Roles |
+    | --- | --- | --- | --- |
+    | `fable` (`claude-fable-5-2`) | `Gemini Carbon (High)` | `model_foundation` | `foundation-worker` |
+    | `opus` (`claude-opus-5-5`) | `Gemini Neon (High)` | `model_strong`, `model_inspector`, `model_batch` | `planner`, `problem-solver`, `inspector`, `art-batch` |
+    | `sonnet` (`claude-sonnet-5-5`) | `Gemini Neon (Medium)` | `model_standard` | `standard-worker`, `reviewer`, `librarian`, `release-tester` |
 
 ### 2. Claude Code (`claude`)
 

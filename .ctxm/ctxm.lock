@@ -7,39 +7,43 @@ folders = [".agents", ".agents/agents", ".agents/hooks", ".agents/rules", ".agen
 [[templates]]
 name = "ctxm"
 source = "local"
-version = "0.4.0"
-commit = "546a0602e59347254fa1877ea5fe3f6adc03c712"
+version = "0.5.0"
+commit = "4360451d397053838215d5d79edc02dea3caf48e"
 presets = ["claude"]
 
 [[templates]]
 name = "public-repo"
 source = "local"
-version = "0.2.0"
-commit = "0349b6608089069bad13da1c0144055492a1683a"
+version = "0.3.0"
+commit = "24551cea8a87626675a7462e2305baa2e623717b"
 presets = ["claude"]
 
 [[templates]]
 name = "ctxm"
 source = "local"
-commit = "048548c9677398c160d31c7a6ad6e7220e811ac3"
+version = "0.5.0"
+commit = "4360451d397053838215d5d79edc02dea3caf48e"
 presets = ["antigravity-cli"]
 
 [[templates]]
 name = "public-repo"
 source = "local"
-commit = "048548c9677398c160d31c7a6ad6e7220e811ac3"
+version = "0.3.0"
+commit = "24551cea8a87626675a7462e2305baa2e623717b"
 presets = ["antigravity-cli"]
 
 [[templates]]
 name = "preset-authoring"
 source = "local"
-commit = "048548c9677398c160d31c7a6ad6e7220e811ac3"
+version = "0.1.1"
+commit = "da01a1c5cc6e53e462e9a7f8e0ae95f9b92efdab"
 presets = ["antigravity-cli"]
 
 [[templates]]
 name = "preset-authoring"
 source = "local"
-commit = "048548c9677398c160d31c7a6ad6e7220e811ac3"
+version = "0.1.1"
+commit = "da01a1c5cc6e53e462e9a7f8e0ae95f9b92efdab"
 presets = ["claude"]
 
 [[files]]
