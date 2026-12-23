@@ -1,0 +1,13 @@
+{
+  "ctxm-guard": {
+    "PreToolUse": [
+      {
+        "matcher": "edit_file|write_file",
+        "hooks": [{ "type": "command", "command": "bash \"/home/adam/projects/ctxm-templates/.agents/hooks/ctxm-guard.sh\" pre" }]
+      }
+    ],
+    "PreInvocation": [
+      { "type": "command", "command": "bash \"/home/adam/projects/ctxm-templates/.agents/hooks/ctxm-guard.sh\" post" }
+    ]
+  }
+}

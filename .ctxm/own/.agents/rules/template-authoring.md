@@ -1,6 +1,10 @@
+---
+trigger: always_on
+description: Rules for authoring format-2 ctxm templates, composable presets, versioned links, and clean library releases.
+---
 # Template Authoring Rules
 
-1. **Format 2 manifests.** Every template uses `format = 2` with `[variables]` for tool-specific paths (`agent_dir`, `instructions_file`) so presets (`claude`, `gemini`, `chatgpt`, `opencode`, `pi`, `deepseek`) work without duplicating templates.
+1. **Format 2 manifests.** Every template uses `format = 2` with `[variables]` for tool-specific paths (`agent_dir`, `instructions_file`) so presets (`claude`, `gemini`, `chatgpt`, `opencode`, `pi`, `deepseek`, `antigravity-cli`, `antigravity-app`) work without duplicating templates.
 2. **Composable presets live in `local/presets/`.** Keep tool-path and model-tier presets in `local/presets/<name>.toml` rather than hardcoding tool names inside fragments.
 3. **Explicit versioned links.** Every `link = "<name>@<version>"` pins a released version whose tag exists on `origin`. Never link to an unreleased template or a local-only tag.
 4. **Clean library status.** `ctxm library status` must report `no warnings` before pushing: no unreleased templates, no templates modified since their latest release without a follow-up release, and no links to outdated versions.

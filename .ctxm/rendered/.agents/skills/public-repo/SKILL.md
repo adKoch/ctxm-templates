@@ -4,7 +4,7 @@ description: How to keep a public repo readable by strangers - auditing the visi
 ---
 # Using public-repo
 
-The rules are in `.gemini/rules/public-repo.md`. This is how to check them and what to do with what you find.
+The rules are in `.agents/rules/public-repo.md`. This is how to check them and what to do with what you find.
 
 ## 1. Audit the signals
 Run these in the repo; read-only, safe at any time.

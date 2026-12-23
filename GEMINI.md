@@ -42,7 +42,12 @@
   workflows.
 - **The stranger test** precedes any push that touches a README, docs, a release or the license: a fresh clone in a
   temporary directory, only the documented commands, then the first screen read as someone who has never seen the repo.
-- Full rules: `.gemini/rules/public-repo.md`. Procedure and commands: the `public-repo` skill.
+- Full rules: `.agents/rules/public-repo.md`. Procedure and commands: the `public-repo` skill.
+
+## Preset authoring
+- When adding or updating a tool preset in `local/presets/` or adapting a template's rules, hooks, or subagents for another AI coding tool (`antigravity-cli`, `antigravity-app`, `claude`, `gemini`, `chatgpt`, `opencode`, `pi`), use the `preset-authoring` skill.
+- Every variable referenced in a fragment or `target` expression must have a safe default in the template's `[variables]` table (MiniJinja runs in strict mode).
+- Verify both existing and new presets with `ctxm show <template> -p <preset>`, a dry-run apply in a temporary directory, and `ctxm library status` (`no warnings`).
 
 ## This repository: ctxm-templates
 

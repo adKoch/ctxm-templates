@@ -44,6 +44,11 @@
   temporary directory, only the documented commands, then the first screen read as someone who has never seen the repo.
 - Full rules: `.claude/rules/public-repo.md`. Procedure and commands: the `public-repo` skill.
 
+## Preset authoring
+- When adding or updating a tool preset in `local/presets/` or adapting a template's rules, hooks, or subagents for another AI coding tool (`antigravity-cli`, `antigravity-app`, `claude`, `gemini`, `chatgpt`, `opencode`, `pi`), use the `preset-authoring` skill.
+- Every variable referenced in a fragment or `target` expression must have a safe default in the template's `[variables]` table (MiniJinja runs in strict mode).
+- Verify both existing and new presets with `ctxm show <template> -p <preset>`, a dry-run apply in a temporary directory, and `ctxm library status` (`no warnings`).
+
 ## This repository: ctxm-templates
 
 This repository is a [`ctxm`](https://github.com/adKoch/ctxm) template library — a collection of combinable agent workflows, coding rules, ITIL process layers, and presets — and it dogfoods `ctxm` on itself with both the `gemini` and `claude` presets side by side.
