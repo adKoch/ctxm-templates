@@ -8,7 +8,7 @@ instructions_file = "CLAUDE.md"
 tool_format = "claude"
 
 [[entry]]
-link = "coding@0.2.1"
+link = "coding@0.3.0"
 
 [[entry]]
 fragment = "web-ui/agents/foundation-worker.md"
