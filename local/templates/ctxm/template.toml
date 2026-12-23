@@ -5,6 +5,8 @@ description = "Using ctxm in a project: managed files read-only, project-specifi
 [variables]
 agent_dir = ".claude"
 instructions_file = "CLAUDE.md"
+tool_format = "claude"
+hooks_file = "settings.json"
 
 [[entry]]
 fragment = "ctxm/instructions.md"
@@ -23,7 +25,6 @@ merge-type = "replace"
 
 [[entry]]
 fragment = "ctxm/settings.json"
-target = "{{ agent_dir }}/settings.json"
+target = "{{ agent_dir }}/{{ hooks_file }}"
 merge-type = "json-merge"
-
 render = true

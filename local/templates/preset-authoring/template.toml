@@ -1,0 +1,18 @@
+[template]
+format = 2
+description = "Authoring and maintaining ctxm tool presets and multi-tool templates: a skill documenting discovery paths, rule frontmatter, hook schemas, and subagent conventions for Antigravity (CLI & App), Claude Code, Gemini CLI, Codex/ChatGPT, OpenCode, and Pi."
+
+[variables]
+agent_dir = ".claude"
+instructions_file = "CLAUDE.md"
+
+[[entry]]
+fragment = "preset-authoring/instructions.md"
+target = "{{ instructions_file }}"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "preset-authoring/skills/preset-authoring/SKILL.md"
+target = "{{ agent_dir }}/skills/preset-authoring/SKILL.md"
+merge-type = "markdown-merge"

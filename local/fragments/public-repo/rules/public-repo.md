@@ -1,4 +1,8 @@
-# Public Repo (rules a stranger could audit)
+{% if tool_format == "antigravity" %}---
+trigger: always_on
+description: Public repository hygiene rules — pushed commits and tags, README first screen, fresh-clone quickstart, license, security hygiene, and no aging claims.
+---
+{% endif %}# Public Repo (rules a stranger could audit)
 
 These rules assume the repo is public and read by people who will not run it first. Each one is checkable from outside
 the machine; the commands are in the `public-repo` skill.

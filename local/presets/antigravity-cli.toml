@@ -4,6 +4,8 @@ description = "Google Antigravity CLI (agy) paths (.agents/, GEMINI.md) and mode
 [variables]
 agent_dir = ".agents"
 instructions_file = "GEMINI.md"
+tool_format = "antigravity"
+hooks_file = "hooks.json"
 model_foundation = "pro"
 model_standard = "flash"
 model_strong = "pro"

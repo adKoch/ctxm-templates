@@ -1,4 +1,17 @@
-{
+{% if tool_format == "antigravity" %}{
+  "ctxm-guard": {
+    "PreToolUse": [
+      {
+        "matcher": "edit_file|write_file",
+        "hooks": [{ "type": "command", "command": "bash \"{{ project.path }}/{{ agent_dir }}/hooks/ctxm-guard.sh\" pre" }]
+      }
+    ],
+    "PreInvocation": [
+      { "type": "command", "command": "bash \"{{ project.path }}/{{ agent_dir }}/hooks/ctxm-guard.sh\" post" }
+    ]
+  }
+}
+{% else %}{
   "hooks": {
     "PreToolUse": [
       {
@@ -14,3 +27,4 @@
     ]
   }
 }
+{% endif %}

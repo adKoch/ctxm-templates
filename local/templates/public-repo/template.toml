@@ -5,6 +5,7 @@ description = "A repo strangers can read: the signals that show it is alive (a p
 [variables]
 agent_dir = ".claude"
 instructions_file = "CLAUDE.md"
+tool_format = "claude"
 
 [[entry]]
 fragment = "public-repo/instructions.md"
