@@ -9,7 +9,7 @@ tool_format = "claude"
 marker_prefix = "art_"
 
 [[entry]]
-link = "art-studio@0.3.0"
+link = "art-studio@0.4.0"
 
 [[entry]]
 fragment = "art-godot-delivery/instructions.md"
