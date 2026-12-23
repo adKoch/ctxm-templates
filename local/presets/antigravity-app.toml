@@ -1,0 +1,11 @@
+[preset]
+description = "Google Antigravity App paths (.agents/, GEMINI.md) and model tiers (pro/flash)"
+
+[variables]
+agent_dir = ".agents"
+instructions_file = "GEMINI.md"
+model_foundation = "pro"
+model_standard = "flash"
+model_strong = "pro"
+model_inspector = "pro"
+model_batch = "pro"
