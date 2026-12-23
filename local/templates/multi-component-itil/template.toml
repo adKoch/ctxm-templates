@@ -7,10 +7,10 @@ agent_dir = ".claude"
 instructions_file = "CLAUDE.md"
 
 [[entry]]
-link = "multi-component@0.2.1"
+link = "multi-component@0.3.0"
 
 [[entry]]
-link = "itil@0.4.0"
+link = "itil@0.5.0"
 
 [[entry]]
 fragment = "multi-component-itil/instructions.md"

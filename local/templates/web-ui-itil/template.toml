@@ -7,10 +7,10 @@ agent_dir = ".claude"
 instructions_file = "CLAUDE.md"
 
 [[entry]]
-link = "web-ui@0.2.1"
+link = "web-ui@0.3.0"
 
 [[entry]]
-link = "itil@0.4.0"
+link = "itil@0.5.0"
 
 [[entry]]
 fragment = "web-ui-itil/instructions.md"
