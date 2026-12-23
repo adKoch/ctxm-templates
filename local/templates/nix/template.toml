@@ -5,6 +5,7 @@ description = "A Nix flake as the only toolchain: pinned inputs, every step a sc
 [variables]
 agent_dir = ".claude"
 instructions_file = "CLAUDE.md"
+tool_format = "claude"
 
 [[entry]]
 fragment = "nix/rules/nix.md"

@@ -1,4 +1,8 @@
-# Network security
+{% if tool_format == "antigravity" %}---
+trigger: always_on
+description: Network security rules — trust boundaries, input validation, auth, secrets, and transport security.
+---
+{% endif %}# Network security
 A **trust boundary** is any place data or authority crosses between parties: a network request, a browser page,
 another local process or user, an uploaded or fetched file, a remote or subscribed source, a path from outside.
 Anything crossing one is hostile until checked.

@@ -1,4 +1,8 @@
-# Clean code
+{% if tool_format == "antigravity" %}---
+trigger: always_on
+description: Clean code rules — functions, structure, naming, error handling, and tests.
+---
+{% endif %}# Clean code
 Write code that reads top to bottom like prose. These rules cover product code, test code and scripts. Numbers are
 defaults; a language template may tighten them, never loosen them.
 

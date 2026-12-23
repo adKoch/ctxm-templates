@@ -6,6 +6,8 @@ description = "Work records in the itil CLI: state, holder and links of work kep
 itil_db = ".itil/itil.db"
 agent_dir = ".claude"
 instructions_file = "CLAUDE.md"
+tool_format = "claude"
+hooks_file = "settings.json"
 
 [[entry]]
 fragment = "itil/instructions.md"
@@ -27,7 +29,7 @@ render = true
 
 [[entry]]
 fragment = "itil/settings.json"
-target = "{{ agent_dir }}/settings.json"
+target = "{{ agent_dir }}/{{ hooks_file }}"
 merge-type = "json-merge"
 render = true
 

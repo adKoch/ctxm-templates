@@ -5,6 +5,7 @@ description = "Rust on top of coding: workspace settings, rustfmt and clippy, no
 [variables]
 agent_dir = ".claude"
 instructions_file = "CLAUDE.md"
+tool_format = "claude"
 
 [[entry]]
 link = "coding@0.2.1"

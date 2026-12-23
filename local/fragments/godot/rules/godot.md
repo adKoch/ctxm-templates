@@ -1,7 +1,11 @@
+{% if tool_format == "antigravity" %}---
+trigger: always_on
+description: Godot 4, GDScript, and GUT coding rules.
 ---
+{% else %}---
 paths: ["**/*.gd", "**/*.tscn", "**/*.tres", "**/project.godot", "**/gdlintrc", "**/.gdformatrc"]
 ---
-# Godot 4, GDScript, GUT
+{% endif %}# Godot 4, GDScript, GUT
 On top of `{{ agent_dir }}/rules/clean-code.md`.
 
 ## Core and view

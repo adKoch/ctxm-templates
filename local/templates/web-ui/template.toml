@@ -5,6 +5,7 @@ description = "Browser UIs on top of coding: outside text never rendered as mark
 [variables]
 agent_dir = ".claude"
 instructions_file = "CLAUDE.md"
+tool_format = "claude"
 
 [[entry]]
 link = "coding@0.2.1"

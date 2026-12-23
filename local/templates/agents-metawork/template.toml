@@ -5,6 +5,7 @@ description = "The librarian: owns the project's extensive wiki as its sole deep
 [variables]
 agent_dir = ".claude"
 instructions_file = "CLAUDE.md"
+tool_format = "claude"
 model_standard = "claude-sonnet-5-5"
 wiki_path = "ctxm/wiki"
 wiki_index = "ctxm/wiki/README.md"

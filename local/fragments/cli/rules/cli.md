@@ -1,4 +1,8 @@
-# Command-line tools
+{% if tool_format == "antigravity" %}---
+trigger: always_on
+description: Command-line tool rules — exit codes, output streams, arguments, and error reporting.
+---
+{% endif %}# Command-line tools
 On top of `{{ agent_dir }}/rules/clean-code.md`.
 
 ## Output

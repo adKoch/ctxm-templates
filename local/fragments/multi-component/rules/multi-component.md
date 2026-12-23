@@ -1,4 +1,8 @@
-# Systems of several components
+{% if tool_format == "antigravity" %}---
+trigger: always_on
+description: Multi-component architecture rules — hexagonal boundaries, ports and adapters, contracts, and failure handling.
+---
+{% endif %}# Systems of several components
 On top of `{{ agent_dir }}/rules/clean-code.md`.
 
 ## Boundaries

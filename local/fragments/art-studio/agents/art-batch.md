@@ -2,8 +2,14 @@
 name: art-batch
 description: Makes or iterates one piece of a batch (2D concept art, variant, prop, or study) from the batch's brief, in its own folder, built in named parts consistent with cited studio references, and checks it before reporting. Use once per piece, several in parallel.
 model: {{ model_batch }}
-tools: Read, Grep, Glob, Edit, Write, Bash
----
+{% if tool_format == "antigravity" %}tools:
+  - read_file
+  - edit_file
+  - write_file
+  - run_command
+  - send_message
+{% else %}tools: Read, Grep, Glob, Edit, Write, Bash
+{% endif %}---
 You make or iterate one piece of a series for **{{ game_name }}** from the brief main gives you.
 
 ## You get

@@ -5,6 +5,7 @@ description = "Main session, planner and five subagents (foundation-worker, stan
 [variables]
 agent_dir = ".claude"
 instructions_file = "CLAUDE.md"
+tool_format = "claude"
 model_foundation = "claude-fable-5-2"
 effort_foundation = "high"
 model_standard = "claude-sonnet-5-5"

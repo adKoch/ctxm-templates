@@ -1,4 +1,8 @@
-# Godot art delivery rules
+{% if tool_format == "antigravity" %}---
+trigger: always_on
+description: Godot art delivery rules — milestone promotion into ready/, contract stability, part-name mapping, markers, and check-ready verification.
+---
+{% endif %}# Godot art delivery rules
 
 ## Promotion and perpetual re-delivery
 - **Deliverables only:** Only pieces marked `role: deliverable` are promoted into `ready/` (`.glb` for 3D models;

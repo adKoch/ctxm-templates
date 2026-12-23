@@ -1,4 +1,8 @@
-# A Nix flake as the only toolchain
+{% if tool_format == "antigravity" %}---
+trigger: always_on
+description: Nix flake toolchain rules — pinned inputs, dev-shell scripts, time budgets, and nix build artifacts.
+---
+{% endif %}# A Nix flake as the only toolchain
 
 1. Every tool that builds, lints, tests or runs the project comes from `flake.nix`, pinned by `flake.lock`. Nothing is
    installed on the host, and no doc or record calls a host tool.

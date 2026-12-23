@@ -5,6 +5,7 @@ description = "Release-based planning: one plan per release, milestones ending i
 [variables]
 agent_dir = ".claude"
 instructions_file = "CLAUDE.md"
+tool_format = "claude"
 
 [[entry]]
 link = "agents-metawork@0.3.1"

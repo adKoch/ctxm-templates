@@ -5,6 +5,7 @@ description = "Iterative delivery of an art studio's 2D and 3D assets to a Godot
 [variables]
 agent_dir = ".claude"
 instructions_file = "CLAUDE.md"
+tool_format = "claude"
 marker_prefix = "art_"
 
 [[entry]]

@@ -1,4 +1,8 @@
-# Web user interfaces
+{% if tool_format == "antigravity" %}---
+trigger: always_on
+description: Web UI rules — XSS safety, strict CSP, API client contracts, theme contrast, keyboard/mobile support, and tests.
+---
+{% endif %}# Web user interfaces
 On top of `{{ agent_dir }}/rules/clean-code.md`. For the browser code of a single-page UI (for example Svelte or TypeScript).
 
 ## Safety

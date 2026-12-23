@@ -5,6 +5,7 @@ description = "Godot 4 (.NET / C#) with xUnit and JSON scripted scenarios on top
 [variables]
 agent_dir = ".claude"
 instructions_file = "CLAUDE.md"
+tool_format = "claude"
 
 [[entry]]
 link = "coding@0.2.1"

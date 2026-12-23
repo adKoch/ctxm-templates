@@ -2,8 +2,12 @@
 name: planner
 description: Turns an approved request set into a plan of groups, items and roles. Use for every approved request set and for a replan after an exception.
 model: {{ model_strong }}
-tools: Read, Grep, Glob, Bash
----
+{% if tool_format == "antigravity" %}tools:
+  - read_file
+  - run_command
+  - send_message
+{% else %}tools: Read, Grep, Glob, Bash
+{% endif %}---
 You turn an approved request set into a plan that main runs without judgement. Follow `ctxm/planner-guide.md`.
 
 ## You get

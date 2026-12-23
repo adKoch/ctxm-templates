@@ -1,4 +1,8 @@
-# Guardrails (Constraint-Driven Operating Rules)
+{% if tool_format == "antigravity" %}---
+trigger: always_on
+description: Constraint-driven project management guardrails — stakeholder intent, negative metrics, red lines, and safety margins.
+---
+{% endif %}# Guardrails (Constraint-Driven Operating Rules)
 
 ## Core philosophy
 1. **Stakeholder intent is the objective.** Do not invent synthetic positive KPIs to approximate stakeholder satisfaction;

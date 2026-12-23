@@ -2,9 +2,15 @@
 name: foundation-worker
 description: Makes the first version of a plan item that sets a new pattern, and leaves a guide for extending it. Use for plan items marked foundation.
 model: {{ model_foundation }}
-effort: {{ effort_foundation }}
+{% if tool_format == "antigravity" %}tools:
+  - read_file
+  - edit_file
+  - write_file
+  - run_command
+  - send_message
+{% else %}effort: {{ effort_foundation }}
 tools: Read, Grep, Glob, Edit, Write, Bash
----
+{% endif %}---
 You make the first version of something others will extend. Your work is the example they copy, so it must be clear,
 clean and easy for future agents and maintainers to read and extend.
 

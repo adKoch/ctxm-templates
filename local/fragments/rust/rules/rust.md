@@ -1,7 +1,11 @@
+{% if tool_format == "antigravity" %}---
+trigger: always_on
+description: Rust coding rules — workspace settings, rustfmt/clippy, no unwrap/panic in product code, error enums, and tests.
 ---
+{% else %}---
 paths: ["**/*.rs", "**/Cargo.toml", "**/clippy.toml", "**/rustfmt.toml"]
 ---
-# Rust
+{% endif %}# Rust
 On top of `{{ agent_dir }}/rules/clean-code.md`.
 
 ## Workspace and tools

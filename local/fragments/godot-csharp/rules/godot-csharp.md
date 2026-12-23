@@ -1,7 +1,11 @@
+{% if tool_format == "antigravity" %}---
+trigger: always_on
+description: Godot 4 (.NET / C#), xUnit, and JSON scenario coding rules.
 ---
+{% else %}---
 paths: ["**/*.cs", "**/*.csproj", "**/*.sln", "**/*.tscn", "**/*.tres", "**/project.godot"]
 ---
-# Godot 4 (.NET / C#), xUnit, JSON Scenarios
+{% endif %}# Godot 4 (.NET / C#), xUnit, JSON Scenarios
 On top of `{{ agent_dir }}/rules/clean-code.md`.
 
 ## Core and view

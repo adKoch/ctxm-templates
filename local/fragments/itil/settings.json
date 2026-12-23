@@ -1,4 +1,14 @@
-{
+{% if tool_format == "antigravity" %}{
+  "itil-session": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "bash \"{{ project.path }}/{{ agent_dir }}/hooks/itil-session.sh\""
+      }
+    ]
+  }
+}
+{% else %}{
   "env": {
     "ITIL_DB": "{{ project.path }}/{{ itil_db }}"
   },
@@ -10,3 +20,4 @@
     ]
   }
 }
+{% endif %}

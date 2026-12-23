@@ -5,6 +5,7 @@ description = "An iterative art studio for one game (2D concept art and 3D model
 [variables]
 agent_dir = ".claude"
 instructions_file = "CLAUDE.md"
+tool_format = "claude"
 game_name = "the game"
 game_repo = "../source"
 model_batch = "claude-opus-5-5"

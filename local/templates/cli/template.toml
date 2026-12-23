@@ -5,6 +5,7 @@ description = "Command-line tools on top of coding: exit-code table, stdout and 
 [variables]
 agent_dir = ".claude"
 instructions_file = "CLAUDE.md"
+tool_format = "claude"
 
 [[entry]]
 link = "coding@0.2.1"

@@ -5,6 +5,7 @@ description = "Godot 4 with GDScript and GUT on top of coding: a rules core free
 [variables]
 agent_dir = ".claude"
 instructions_file = "CLAUDE.md"
+tool_format = "claude"
 
 [[entry]]
 link = "coding@0.2.1"

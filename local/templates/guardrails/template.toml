@@ -5,6 +5,7 @@ description = "Constraint-driven project management (via negativa): qualitative 
 [variables]
 agent_dir = ".claude"
 instructions_file = "CLAUDE.md"
+tool_format = "claude"
 
 [[entry]]
 fragment = "guardrails/instructions.md"

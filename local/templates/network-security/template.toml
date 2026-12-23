@@ -5,6 +5,7 @@ description = "Network-facing code on top of coding: trust boundaries, input val
 [variables]
 agent_dir = ".claude"
 instructions_file = "CLAUDE.md"
+tool_format = "claude"
 
 [[entry]]
 link = "coding@0.2.1"

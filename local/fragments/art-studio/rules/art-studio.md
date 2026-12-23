@@ -1,4 +1,8 @@
-# Art studio rules
+{% if tool_format == "antigravity" %}---
+trigger: always_on
+description: Art studio rules — 2D/3D roles and lifecycle, named parts, feedback-driven subdivision, interactive viewer, batches, and references.
+---
+{% endif %}# Art studio rules
 
 ## 2D and 3D pieces, roles and lifecycle
 - **Media:** Both **2D concept art** (turnarounds, style sheets, colour/material studies, paintovers, sprites/textures)
