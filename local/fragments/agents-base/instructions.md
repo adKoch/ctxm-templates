@@ -20,7 +20,7 @@ do the work yourself.
   it only by telling you, and you record their words.
 
 ## Roles
-What to call each role for.
+What to call each role for.{% if tool_format == "antigravity" %} When invoking any subagent via `invoke_subagent`, pass the exact `model:` value from its `{{ agent_dir }}/agents/<role>.md` frontmatter as `Model` (do not leave `Model` at `inherit`).{% endif %}
 
 ### planner
 An approved full-lane request set, or a replan after an exception.

@@ -1,13 +1,13 @@
 [preset]
-description = "Google Antigravity App paths (.agents/, GEMINI.md) and model tiers (pro/flash)"
+description = "Google Antigravity App paths (.agents/, GEMINI.md) and model tiers (Carbon/Neon)"
 
 [variables]
 agent_dir = ".agents"
 instructions_file = "GEMINI.md"
 tool_format = "antigravity"
 hooks_file = "hooks.json"
-model_foundation = "pro"
-model_standard = "flash"
-model_strong = "pro"
-model_inspector = "pro"
-model_batch = "pro"
+model_foundation = "Gemini Carbon (High)"
+model_standard = "Gemini Neon (Medium)"
+model_strong = "Gemini Neon (High)"
+model_inspector = "Gemini Neon (High)"
+model_batch = "Gemini Neon (High)"
