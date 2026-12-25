@@ -1,0 +1,39 @@
+[template]
+format = 2
+description = "Tripo3D generative 3D asset workflows for AI agents: Tripo Studio MCP (OAuth with personal subscription credits) and Tripo Developer API v3 / tripo-cli (separate API credits), credit-budget guardrails, strict generate-segment-retopo-rig-retarget pipeline ordering, immediate local archival before 7-day expiry, and Blender normalization before game import. Composes cleanly on top of art-studio / art-godot-delivery or standalone. Links nothing."
+
+[variables]
+agent_dir = ".claude"
+instructions_file = "CLAUDE.md"
+tool_format = "claude"
+tripo_output_dir = ".cache/tripo"
+
+[[entry]]
+fragment = "tripo3d/instructions.md"
+target = "{{ instructions_file }}"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "tripo3d/rules/tripo3d.md"
+target = "{{ agent_dir }}/rules/tripo3d.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "tripo3d/skills/tripo3d/SKILL.md"
+target = "{{ agent_dir }}/skills/tripo3d/SKILL.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "tripo3d/ctxm/outlines/tripo3d.md"
+target = "ctxm/outlines/tripo3d.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "tripo3d/.gitignore"
+target = ".gitignore"
+merge-type = "append-unique"
+render = true
