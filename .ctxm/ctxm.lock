@@ -7,8 +7,8 @@ folders = [".agents", ".agents/agents", ".agents/hooks", ".agents/rules", ".agen
 [[templates]]
 name = "ctxm"
 source = "local"
-version = "0.5.0"
-commit = "4360451d397053838215d5d79edc02dea3caf48e"
+version = "0.5.1"
+commit = "b0e1ce3ad0485784e4602d92d63e0113afcde6ae"
 presets = ["claude"]
 
 [[templates]]
@@ -21,8 +21,8 @@ presets = ["claude"]
 [[templates]]
 name = "ctxm"
 source = "local"
-version = "0.5.0"
-commit = "4360451d397053838215d5d79edc02dea3caf48e"
+version = "0.5.1"
+commit = "b0e1ce3ad0485784e4602d92d63e0113afcde6ae"
 presets = ["antigravity-cli"]
 
 [[templates]]
@@ -35,15 +35,15 @@ presets = ["antigravity-cli"]
 [[templates]]
 name = "preset-authoring"
 source = "local"
-version = "0.1.1"
-commit = "da01a1c5cc6e53e462e9a7f8e0ae95f9b92efdab"
+version = "0.1.2"
+commit = "ca17d1b3b43cb963252e1ce9194e0a8b6affc51e"
 presets = ["antigravity-cli"]
 
 [[templates]]
 name = "preset-authoring"
 source = "local"
-version = "0.1.1"
-commit = "da01a1c5cc6e53e462e9a7f8e0ae95f9b92efdab"
+version = "0.1.2"
+commit = "ca17d1b3b43cb963252e1ce9194e0a8b6affc51e"
 presets = ["claude"]
 
 [[files]]
@@ -160,7 +160,7 @@ base = false
 
 [[files]]
 path = ".gitignore"
-templates = ["."]
+templates = ["ctxm(claude)", "ctxm(antigravity-cli)", "."]
 merge_type = "append-unique"
 executable = false
 base = false

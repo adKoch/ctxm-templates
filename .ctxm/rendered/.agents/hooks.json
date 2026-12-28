@@ -3,11 +3,11 @@
     "PreToolUse": [
       {
         "matcher": "edit_file|write_file",
-        "hooks": [{ "type": "command", "command": "bash \"/home/adam/projects/ctxm-templates/.agents/hooks/ctxm-guard.sh\" pre" }]
+        "hooks": [{ "type": "command", "command": "bash ./hooks/ctxm-guard.sh pre" }]
       }
     ],
     "PreInvocation": [
-      { "type": "command", "command": "bash \"/home/adam/projects/ctxm-templates/.agents/hooks/ctxm-guard.sh\" post" }
+      { "type": "command", "command": "bash ./hooks/ctxm-guard.sh post" }
     ]
   }
 }

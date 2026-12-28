@@ -31,10 +31,19 @@ resolve_project() {
     return
   fi
   if [ "$proto" = "antigravity" ] && command -v jq >/dev/null 2>&1; then
-    local p
-    p="$(printf '%s' "$input" | jq -r '.workspacePaths[0] // .cwd // empty' 2>/dev/null || true)"
-    if [ -n "$p" ]; then
-      printf '%s' "$p"
+    local cwd_p ws_p
+    cwd_p="$(printf '%s' "$input" | jq -r '.cwd // empty' 2>/dev/null || true)"
+    ws_p="$(printf '%s' "$input" | jq -r '.workspacePaths[0] // empty' 2>/dev/null || true)"
+    if [ -n "$cwd_p" ] && [ -d "$cwd_p/.ctxm" ]; then
+      printf '%s' "$cwd_p"
+      return
+    fi
+    if [ -n "$ws_p" ] && [ -d "$ws_p/.ctxm" ]; then
+      printf '%s' "$ws_p"
+      return
+    fi
+    if [ -n "${cwd_p:-$ws_p}" ]; then
+      printf '%s' "${cwd_p:-$ws_p}"
       return
     fi
   fi
