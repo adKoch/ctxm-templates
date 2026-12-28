@@ -7,10 +7,10 @@ agent_dir = ".claude"
 instructions_file = "CLAUDE.md"
 
 [[entry]]
-link = "release-planning@0.5.1"
+link = "release-planning@0.5.2"
 
 [[entry]]
-link = "godot@0.3.1"
+link = "godot@0.3.2"
 
 [[entry]]
 fragment = "game-code/agents/foundation-worker.md"
