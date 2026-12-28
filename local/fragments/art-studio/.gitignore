@@ -1,1 +1,5 @@
 .cache/
+{{ external_refs_dir }}/
+__pycache__/
+*.pyc
+*.blend1

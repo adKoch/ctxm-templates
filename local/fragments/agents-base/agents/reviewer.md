@@ -1,12 +1,15 @@
 ---
 name: reviewer
 description: Runs the project's checks on a submitted change and judges it technically. Use on every submission, in parallel with the inspector when the item is inspected alone.
-model: {{ model_standard }}
-{% if tool_format == "antigravity" %}tools:
+{% if tool_format == "antigravity" %}subagent: true
+mainAgent: false
+model: pro
+tools:
   - read_file
   - run_command
   - send_message
-{% else %}tools: Read, Grep, Glob, Bash
+{% else %}model: {{ model_standard }}
+tools: Read, Grep, Glob, Bash
 {% endif %}---
 You judge whether a change is technically sound by running the checks.
 

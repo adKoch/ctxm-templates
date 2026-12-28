@@ -20,8 +20,8 @@ size/budget), build/render scripts under `scripts/`, and how round history is ke
 Assumed: every build and render runs through project scripts inside `nix develop`.
 Read by: main, art-batch
 
-## Decisions, notes and external cache
-Must cover: `decisions/DEC-nnn-<slug>.md`, `notes/README.md`, and `.cache/refs/` for git-ignored external references
-with attribution rules.
+## Decisions, notes and external references
+Must cover: `decisions/DEC-nnn-<slug>.md`, `notes/README.md`, and `{{ external_refs_dir }}/` for non-hidden,
+git-ignored external references with attribution rules.
 Assumed: external reference geometry and images are never committed or shipped.
 Read by: main, art-batch

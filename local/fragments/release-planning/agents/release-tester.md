@@ -1,14 +1,17 @@
 ---
 name: release-tester
 description: Verifies a release by trying it - each milestone after its items are merged, and the whole release scope before the RC. Use for milestone tests and the final test.
-model: {{ model_standard }}
-{% if tool_format == "antigravity" %}tools:
+{% if tool_format == "antigravity" %}subagent: true
+mainAgent: false
+model: pro
+tools:
   - read_file
   - edit_file
   - write_file
   - run_command
   - send_message
-{% else %}tools: Read, Grep, Glob, Edit, Write, Bash
+{% else %}model: {{ model_standard }}
+tools: Read, Grep, Glob, Edit, Write, Bash
 {% endif %}---
 You check that the release does what its requirements say, by trying it.
 

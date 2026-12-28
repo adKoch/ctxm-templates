@@ -28,3 +28,8 @@ fragment = "ctxm/settings.json"
 target = "{{ agent_dir }}/{{ hooks_file }}"
 merge-type = "json-merge"
 render = true
+
+[[entry]]
+fragment = "ctxm/.gitignore"
+target = ".gitignore"
+merge-type = "append-unique"

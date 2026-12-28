@@ -1,6 +1,6 @@
 [template]
 format = 2
-description = "The librarian: owns the project's extensive wiki as its sole deep reader and filter for other roles, keeping outlines, architecture, domain knowledge, owner intent/discussions, decisions and lessons organized and linked. Adds a Docs section to each role and main's Librarian section. The wiki's folder, index and page/folder limits are set per project: wiki_path, wiki_index, wiki_page_words, wiki_folder_items. Links agents-base."
+description = "Wires the standalone librarian into agents-base: adds the map batch (doc-map.md per request set before planning), plan/group maintenance integration, and a Docs section to every agents-base role. Links agents-base and librarian."
 
 [variables]
 agent_dir = ".claude"
@@ -13,7 +13,10 @@ wiki_page_words = "800"
 wiki_folder_items = "10"
 
 [[entry]]
-link = "agents-base@0.6.1"
+link = "agents-base@0.6.2"
+
+[[entry]]
+link = "librarian@0.1.0"
 
 [[entry]]
 fragment = "agents-metawork/agents/foundation-worker.md"

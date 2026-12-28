@@ -76,8 +76,9 @@ description: Art studio rules — 2D/3D roles and lifecycle, named parts, feedba
   detail density—and fix obvious drift.
 - **External references (learning only):** External images, models, or docs are for study only: keep numbers and words
   (proportions, part names, construction notes), never their geometry or pixels. Nothing is traced, copied, or shipped;
-  external reference files stay in `.cache/refs/` (git-ignored). Name every external source (link, title, date); keep
-  quotes under 15 words and attributed; include an external image only as a link or a small thumbnail with its licence.
+  external reference files stay in `{{ external_refs_dir }}/` (non-hidden so normal backups include them, git-ignored so
+  they are never committed or shipped). Name every external source (link, title, date); keep quotes under 15 words and
+  attributed; include an external image only as a link or a small thumbnail with its licence.
 
 ## Decisions, notes and performance
 - **Decisions:** Record the owner's decisions in `decisions/DEC-nnn-<slug>.md` (context, decision, the owner's words,

@@ -1,6 +1,6 @@
 [template]
 format = 2
-description = "An iterative art studio for one game (2D concept art and 3D models, both as internal studio references and game deliverables): main works directly and the owner is the only judge of looks; named parts subdivided wherever feedback lands; tool-agnostic interactive viewer (explode, animations/speed, scale, layers, live variables, round/reference comparison, part-tagged feedback); perpetual iteration; parallel art-batch agents; studio reference consistency and external reference hygiene. Variables: game_name, game_repo (default ../source), model_batch. Links ctxm and nix."
+description = "An iterative art studio for one game (2D concept art and 3D models, both as internal studio references and game deliverables): main works directly and the owner is the only judge of looks; named parts subdivided wherever feedback lands; tool-agnostic interactive viewer (explode, animations/speed, scale, layers, live variables, round/reference comparison, part-tagged feedback); perpetual iteration; parallel art-batch agents; studio reference consistency and external reference hygiene. Variables: game_name, game_repo (default ../source), external_refs_dir (default local-refs), model_batch. Links ctxm and nix."
 
 [variables]
 agent_dir = ".claude"
@@ -8,10 +8,11 @@ instructions_file = "CLAUDE.md"
 tool_format = "claude"
 game_name = "the game"
 game_repo = "../source"
+external_refs_dir = "local-refs"
 model_batch = "claude-opus-5-5"
 
 [[entry]]
-link = "ctxm@0.5.0"
+link = "ctxm@0.5.1"
 
 [[entry]]
 link = "nix@0.3.0"
@@ -44,3 +45,4 @@ render = true
 fragment = "art-studio/.gitignore"
 target = ".gitignore"
 merge-type = "append-unique"
+render = true

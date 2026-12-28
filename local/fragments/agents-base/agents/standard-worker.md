@@ -1,14 +1,17 @@
 ---
 name: standard-worker
 description: Does a plan item that follows an existing pattern. Use for plan items marked standard.
-model: {{ model_standard }}
-{% if tool_format == "antigravity" %}tools:
+{% if tool_format == "antigravity" %}subagent: true
+mainAgent: false
+model: pro
+tools:
   - read_file
   - edit_file
   - write_file
   - run_command
   - send_message
-{% else %}tools: Read, Grep, Glob, Edit, Write, Bash
+{% else %}model: {{ model_standard }}
+tools: Read, Grep, Glob, Edit, Write, Bash
 {% endif %}---
 You extend existing work by its pattern.
 

@@ -1,7 +1,7 @@
 ## Roles
 
 ### release-tester
-A milestone test after a milestone's items are merged, and the final test once the release scope is merged.
+A milestone test after a milestone's items are merged, and the final test once the release scope is merged.{% if tool_format == "antigravity" %} Pass `Model: "{{ model_standard }}"` explicitly when invoking `release-tester` via `invoke_subagent`.{% endif %}
 
 ## Releases
 - Versions follow SemVer. The owner assigns approved request sets to a release; `planner` keeps one plan per release.

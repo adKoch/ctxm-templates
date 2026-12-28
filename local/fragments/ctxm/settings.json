@@ -3,11 +3,11 @@
     "PreToolUse": [
       {
         "matcher": "edit_file|write_file",
-        "hooks": [{ "type": "command", "command": "bash \"{{ project.path }}/{{ agent_dir }}/hooks/ctxm-guard.sh\" pre" }]
+        "hooks": [{ "type": "command", "command": "bash ./hooks/ctxm-guard.sh pre" }]
       }
     ],
     "PreInvocation": [
-      { "type": "command", "command": "bash \"{{ project.path }}/{{ agent_dir }}/hooks/ctxm-guard.sh\" post" }
+      { "type": "command", "command": "bash ./hooks/ctxm-guard.sh post" }
     ]
   }
 }
@@ -16,13 +16,13 @@
     "PreToolUse": [
       {
         "matcher": "Edit|Write|MultiEdit|NotebookEdit",
-        "hooks": [{ "type": "command", "command": "bash \"{{ project.path }}/{{ agent_dir }}/hooks/ctxm-guard.sh\" pre" }]
+        "hooks": [{ "type": "command", "command": "bash \"${CLAUDE_PROJECT_DIR:-{{ project.path }}}/{{ agent_dir }}/hooks/ctxm-guard.sh\" pre" }]
       }
     ],
     "PostToolUse": [
       {
         "matcher": "Bash|Edit|Write|MultiEdit|NotebookEdit",
-        "hooks": [{ "type": "command", "command": "bash \"{{ project.path }}/{{ agent_dir }}/hooks/ctxm-guard.sh\" post" }]
+        "hooks": [{ "type": "command", "command": "bash \"${CLAUDE_PROJECT_DIR:-{{ project.path }}}/{{ agent_dir }}/hooks/ctxm-guard.sh\" post" }]
       }
     ]
   }

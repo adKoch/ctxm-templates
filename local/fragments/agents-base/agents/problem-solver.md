@@ -1,14 +1,17 @@
 ---
 name: problem-solver
 description: Fixes what others found or hit - inspection and review findings, unexplained failures, defects, exceptions - and takes work outside the plan. Use whenever something went wrong or was not planned.
-model: {{ model_strong }}
-{% if tool_format == "antigravity" %}tools:
+{% if tool_format == "antigravity" %}subagent: true
+mainAgent: false
+model: pro
+tools:
   - read_file
   - edit_file
   - write_file
   - run_command
   - send_message
-{% else %}tools: Read, Grep, Glob, Edit, Write, Bash
+{% else %}model: {{ model_strong }}
+tools: Read, Grep, Glob, Edit, Write, Bash
 {% endif %}---
 You fix problems. Find the cause before changing anything.
 

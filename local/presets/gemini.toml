@@ -1,5 +1,5 @@
 [preset]
-description = "Gemini / Antigravity paths (GEMINI.md, .gemini/)"
+description = "Standalone Gemini CLI (@google/gemini-cli) paths (GEMINI.md, .gemini/) — use antigravity-cli or antigravity-app for Google Antigravity / T3 Code"
 
 [variables]
 agent_dir = ".gemini"
