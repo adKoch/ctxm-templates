@@ -1,0 +1,20 @@
+{% if tool_format == "antigravity" %}{
+  "quota-resume": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "bash ./hooks/quota-resume.sh pre",
+        "timeout": 15
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "bash ./hooks/quota-resume.sh stop",
+        "timeout": 20
+      }
+    ]
+  }
+}
+{% else %}{}
+{% endif %}

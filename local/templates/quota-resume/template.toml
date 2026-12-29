@@ -1,0 +1,34 @@
+[template]
+format = 2
+description = "Proactive quota monitoring and auto-resume for Antigravity (`agy`) sessions: debounced PreInvocation hook warns before 5-hour or weekly limits hit 0% so the agent can checkpoint and schedule a one-shot resume past reset_time, plus a Stop-hook fallback for hard 0% quota errors."
+
+[variables]
+agent_dir = ".claude"
+instructions_file = "CLAUDE.md"
+tool_format = "claude"
+hooks_file = "settings.json"
+quota_warn_fraction = "0.08"
+quota_poll_seconds = "300"
+quota_resume_buffer_seconds = "90"
+quota_max_auto_wait_hours = "6"
+
+[[entry]]
+link = "ctxm@0.5.1"
+
+[[entry]]
+fragment = "quota-resume/instructions.md"
+target = "{{ instructions_file }}"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "quota-resume/hooks/quota-resume.sh"
+target = "{{ agent_dir }}/hooks/quota-resume.sh"
+merge-type = "replace"
+render = true
+
+[[entry]]
+fragment = "quota-resume/settings.json"
+target = "{{ agent_dir }}/{{ hooks_file }}"
+merge-type = "json-merge"
+render = true
