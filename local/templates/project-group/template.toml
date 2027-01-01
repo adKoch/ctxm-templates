@@ -1,0 +1,37 @@
+[template]
+format = 2
+description = "Top-level umbrella workspace above nested sub-project repositories: plain-language design and cross-project decision space, upstream canon contract (DESIGN.md, ROADMAP.md, DECISIONS.md vs scratch DISCUSSIONS.md), newest-first YYYY-MM / YYYY-MM-DD chronological logs, and read-only boundary toward nested sub-repos unless explicitly asked. Variables: group_name, subprojects (default 'source, art'), worktrees_dir (default 'worktrees'), design_doc, roadmap_doc, decisions_doc, discussions_doc. Links ctxm."
+
+[variables]
+agent_dir = ".claude"
+instructions_file = "CLAUDE.md"
+tool_format = "claude"
+hooks_file = "settings.json"
+group_name = "this project group"
+subprojects = "source, art"
+worktrees_dir = "worktrees"
+design_doc = "DESIGN.md"
+roadmap_doc = "ROADMAP.md"
+decisions_doc = "DECISIONS.md"
+discussions_doc = "DISCUSSIONS.md"
+
+[[entry]]
+link = "ctxm@0.5.1"
+
+[[entry]]
+fragment = "project-group/instructions.md"
+target = "{{ instructions_file }}"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "project-group/rules/project-group.md"
+target = "{{ agent_dir }}/rules/project-group.md"
+merge-type = "markdown-merge"
+render = true
+
+[[entry]]
+fragment = "project-group/.gitignore"
+target = ".gitignore"
+merge-type = "append-unique"
+render = true
